@@ -483,6 +483,345 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a293fc12c8b",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Who was awarded the Silver Peacock for Best Director at IFFI 2026 for the film 'Visitation'?",
+   "options": [
+    "Volker Schlöndorff",
+    "Tiago Guedes",
+    "Rishab Shetty",
+    "Bérangère Thouin"
+   ],
+   "answer": 0,
+   "explain": "At IFFI 2026, Volker Schlöndorff was awarded the Silver Peacock for Best Director for the film 'Visitation'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343286",
+   "verified": false,
+   "why": [
+    "Volker Schlöndorff won the Silver Peacock for Best Director for 'Visitation'.",
+    "Tiago Guedes won the Golden Peacock for the film 'Aqui'.",
+    "Rishab Shetty won the Silver Peacock for Best Actor (Male).",
+    "Bérangère Thouin won the award for Best Debut Feature Film Director."
+   ]
+  },
+  {
+   "id": "afdea491df7",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the 57th International Film Festival of India (IFFI):\n1. The Golden Peacock award for Best Film was won by the film 'Aqui'.\n2. The film 'Aqui' was directed by Tiago Guedes.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "At the 57th IFFI, Tiago Guedes' film 'Aqui' won the prestigious Golden Peacock award for Best Film. Hence, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343273",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements 1 and 2 accurately state facts from the news headline.",
+    "Neither is incorrect because both statements are factual."
+   ]
+  },
+  {
+   "id": "a276659e11f",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "At the 57th IFFI, who won the 'Silver Peacock' award for Best Actor (Male) for 'Kantara: A Legend - Chapter 1'?",
+   "options": [
+    "Rishab Shetty",
+    "Aditya Suhas Jambhale",
+    "Vishal Chaturvedi",
+    "G. Kishan Reddy"
+   ],
+   "answer": 0,
+   "explain": "Rishab Shetty won the Silver Peacock award for Best Actor (Male) at the 57th IFFI for his role in 'Kantara: A Legend - Chapter 1'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343252",
+   "verified": false,
+   "why": [
+    "Rishab Shetty won the Silver Peacock for Best Actor (Male).",
+    "Aditya Suhas Jambhale was honoured at the closing ceremony, not as Best Actor.",
+    "Vishal Chaturvedi won the Best Debut Director award.",
+    "G. Kishan Reddy is a Union Minister mentioned in another event."
+   ]
+  },
+  {
+   "id": "a9f8c38793d",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "The film 'The River Train', which won the Silver Peacock - Special Jury Award at IFFI, belongs to which country?",
+   "options": [
+    "Brazil",
+    "Argentina",
+    "Spain",
+    "Germany"
+   ],
+   "answer": 1,
+   "explain": "Argentina's film 'The River Train' won the Silver Peacock - Special Jury Award at the festival.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343248",
+   "verified": false,
+   "why": [
+    "Brazil is incorrect.",
+    "Argentina is the country whose film 'The River Train' won the award.",
+    "Spain is incorrect.",
+    "Germany is incorrect."
+   ]
+  },
+  {
+   "id": "addbca1e891",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB"
+   ],
+   "q": "Maya O'Rourke won the Silver Peacock award for Best Actress for which of the following films?",
+   "options": [
+    "The Meltdown",
+    "Visitation",
+    "The River Train",
+    "The Golden Age"
+   ],
+   "answer": 0,
+   "explain": "Maya O'Rourke received the Silver Peacock (Rajat Mayur) award for Best Actress for the film 'The Meltdown'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343253",
+   "verified": false,
+   "why": [
+    "'The Meltdown' is the film for which Maya O'Rourke won the award.",
+    "'Visitation' is the film directed by Volker Schlöndorff.",
+    "'The River Train' is an Argentine film that won the Special Jury Award.",
+    "'The Golden Age' won the award for Best Debut Feature Film Director."
+   ]
+  },
+  {
+   "id": "a42329093d7",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the 57th IFFI awards:\n1. Bérangère Thouin was awarded the Silver Peacock for Best Debut Feature Film Director.\n2. The award was presented for the film 'The Golden Age'.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "At the 57th IFFI, Bérangère Thouin was conferred the Silver Peacock award for Best Debut Feature Film Director for 'The Golden Age'. Therefore, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343234",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also true.",
+    "Statement 2 is correct, but Statement 1 is also true.",
+    "Both statements accurately reflect the information given in the headline.",
+    "Neither is incorrect because both statements are true."
+   ]
+  },
+  {
+   "id": "a11c3ec2b96",
+   "date": "2026-11-28",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which edition of the India International Trade Fair (IITF) 2026 recently concluded at Bharat Mandapam, New Delhi?",
+   "options": [
+    "40th",
+    "45th",
+    "50th",
+    "57th"
+   ],
+   "answer": 1,
+   "explain": "The 45th India International Trade Fair (IITF) 2026 concluded at Bharat Mandapam in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343256",
+   "verified": false,
+   "why": [
+    "40th is incorrect.",
+    "45th is the edition mentioned in the headline.",
+    "50th is incorrect.",
+    "57th refers to the edition of IFFI, not IITF."
+   ]
+  },
+  {
+   "id": "a45c2b12fc0",
+   "date": "2026-11-28",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the Autumn Term-2026 Passing Out Parade:\n1. It was reviewed by President Droupadi Murmu.\n2. The parade took place at the Indian Naval Academy located in Ezhimala.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "President Droupadi Murmu reviewed the Passing Out Parade of Autumn Term-2026 held at the Indian Naval Academy in Ezhimala. Thus, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343258",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements 1 and 2 are factually stated in the headline.",
+    "Neither is incorrect as both statements are factually correct."
+   ]
+  },
+  {
+   "id": "a2b2f96215f",
+   "date": "2026-11-28",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In which city was the 'Vishwa Kalyan Mahotsav' organized on the occasion of the 60th Shashtipurti Mahotsav of Goswami 108 Shri Dwarkeshlalji Maharajshri?",
+   "options": [
+    "Ahmedabad",
+    "Vadodara",
+    "Surat",
+    "New Delhi"
+   ],
+   "answer": 1,
+   "explain": "Union Minister Amit Shah addressed the 'Vishwa Kalyan Mahotsav' organized in Vadodara via video conferencing.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343191",
+   "verified": false,
+   "why": [
+    "Ahmedabad is not the host city.",
+    "Vadodara is where the 'Vishwa Kalyan Mahotsav' was organized.",
+    "Surat is not mentioned.",
+    "New Delhi is not the venue of this mahotsav."
+   ]
+  },
+  {
+   "id": "a2a5550a3da",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "For which work did Dr. Vishal Chaturvedi win the Best Debut Director award at the 57th IFFI?",
+   "options": [
+    "Kantara: A Legend - Chapter 1",
+    "The Meltdown",
+    "Hanuman Ansh",
+    "Made in India: A Titan Story"
+   ],
+   "answer": 2,
+   "explain": "Dr. Vishal Chaturvedi won the Best Debut Director award at the 57th IFFI for 'Hanuman Ansh'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343243",
+   "verified": false,
+   "why": [
+    "'Kantara: A Legend - Chapter 1' is associated with Rishab Shetty.",
+    "'The Meltdown' is associated with Maya O'Rourke.",
+    "'Hanuman Ansh' is the work for which Dr. Vishal Chaturvedi won the award.",
+    "'Made in India: A Titan Story' won the Best Web Series (OTT) award."
+   ]
+  },
+  {
+   "id": "a2f047062a5",
+   "date": "2026-11-28",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which web series won the Best Web Series (OTT) Award 2026 at the 57th IFFI?",
+   "options": [
+    "Made in India: A Titan Story",
+    "Hanuman Ansh",
+    "The River Train",
+    "Visitation"
+   ],
+   "answer": 0,
+   "explain": "'Made in India: A Titan Story' won the Best Web Series (OTT) Award 2026 at the 57th IFFI.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343232",
+   "verified": false,
+   "why": [
+    "'Made in India: A Titan Story' won the Best Web Series (OTT) Award.",
+    "'Hanuman Ansh' earned Dr. Vishal Chaturvedi the Best Debut Director award.",
+    "'The River Train' is a film that won the Special Jury Award.",
+    "'Visitation' is a film that won Best Director."
+   ]
+  },
+  {
+   "id": "a488f6e1e6b",
+   "date": "2026-11-28",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the 'Hyderabad Walks for Nasha Mukt Bharat' padayatra:\n1. The padayatra covered a distance of approximately 40 kilometres over three days.\n2. It concluded at Jubilee Hills in Hyderabad, Telangana.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Minister G. Kishan Reddy led the three-day, approximately 40-kilometre padayatra 'Hyderabad Walks for Nasha Mukt Bharat', which concluded at Jubilee Hills in Hyderabad, Telangana. Hence, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343241",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements 1 and 2 are directly supported by the headline.",
+    "Neither is incorrect because both statements are true according to the news."
+   ]
+  },
+  {
    "id": "d637f333f6e",
    "date": "2026-11-27",
    "subject": "Quant",
@@ -7764,5 +8103,5 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-11-28"
+ "drafted_on": "2026-11-29"
 };
