@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d4fc87d7498",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The volume of a cylinder with radius 7 cm and height 15 cm (pi = 22/7) is (cu cm):",
+   "options": [
+    "2310",
+    "3465",
+    "4620",
+    "2772"
+   ],
+   "answer": 0,
+   "explain": "V = 22/7 x 7^2 x 15 = 2310.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd1f35d2e7f",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 4 numbers is 36. If one number, 46, is removed, the average of the remaining numbers is:",
+   "options": [
+    "34.67",
+    "37",
+    "36",
+    "32.67"
+   ],
+   "answer": 3,
+   "explain": "Sum = 144; remaining sum = 98; average = 32.67.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d754f0f0772",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bus travelling at 54 km/h covers how many kilometres in 3 hours?",
+   "options": [
+    "162",
+    "130",
+    "146",
+    "324"
+   ],
+   "answer": 0,
+   "explain": "Distance = 54 x 3 = 162 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d579878ecad",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader sells two articles at the same price, one at a profit of 10% and the other at a loss of 10%. His overall result is a:",
+   "options": [
+    "loss of 10%",
+    "profit of 1%",
+    "loss of 1%",
+    "no profit, no loss"
+   ],
+   "answer": 2,
+   "explain": "Loss % = (x^2)/100 = 1%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d71672cac68",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 15 and 30 is:",
+   "options": [
+    "15",
+    "25",
+    "16",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "HCF(15,30) = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de99cbf0add",
+   "date": "2026-11-29",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 414 is divided by 13?",
+   "options": [
+    "11",
+    "0",
+    "1",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "414 = 13 x 31 + 11.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd80ac6bbb0",
+   "date": "2026-11-29",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a certain code, each letter is moved 4 place(s) forward. How is STUDY written in that code?",
+   "options": [
+    "YZAJE",
+    "VWXGB",
+    "XYZID",
+    "WXYHC"
+   ],
+   "answer": 3,
+   "explain": "Move every letter 4 step(s) ahead: S T U D Y gives W X Y H C.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dffb5d3f4e4",
+   "date": "2026-11-29",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code language, every letter is shifted 4 place(s) backward. What is the code for SALARY?",
+   "options": [
+    "OWHWNU",
+    "PXIXOV",
+    "MUFULS",
+    "NVGVMT"
+   ],
+   "answer": 0,
+   "explain": "Move each letter 4 step(s) back: SALARY becomes OWHWNU.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddaabf5ac93",
+   "date": "2026-11-29",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sohan is taller than Mohan. Mohan is taller than Ram. Ram is taller than Gopal. Gopal is taller than Shyam. Who is the shortest?",
+   "options": [
+    "Sohan",
+    "Mohan",
+    "Ram",
+    "Shyam"
+   ],
+   "answer": 3,
+   "explain": "The order is Sohan > Mohan > Ram > Gopal > Shyam, so Shyam is the shortest.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4e227a7c70",
+   "date": "2026-11-29",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, R = 3, Q = 1, P = 6, S = 9. What is the code for RPS?",
+   "options": [
+    "369",
+    "139",
+    "913",
+    "396"
+   ],
+   "answer": 0,
+   "explain": "Replace each letter with its number: 3 6 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d6be15116d0",
    "date": "2026-11-28",
