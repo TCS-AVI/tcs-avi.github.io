@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d9d7c0ddf04",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two trains of total length 200 m run in opposite directions at 80 km/h and 40 km/h. The time they take to cross each other is (in seconds):",
+   "options": [
+    "8",
+    "6",
+    "1",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Relative speed = 120 km/h = 33.33 m/s; time = 200/33.33 = 6 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2bf54de7a3",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The two perpendicular sides of a right-angled triangle are 16 cm and 30 cm. The hypotenuse is (cm):",
+   "options": [
+    "46",
+    "33",
+    "35",
+    "34"
+   ],
+   "answer": 3,
+   "explain": "sqrt(256+900) = 34.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d63fae877b7",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 8000 gives simple interest of Rs 1440 in 3 years. The rate of interest per annum is:",
+   "options": [
+    "4%",
+    "6%",
+    "10%",
+    "8%"
+   ],
+   "answer": 1,
+   "explain": "r = 1440 x 100/(8000 x 3) = 6%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfa2ede2cf9",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 147 is:",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "147 = 7^2 x 3^1; factors = (2+1)(1+1) = 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d099c0e0b42",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 5:6 = 15:x, then x equals:",
+   "options": [
+    "18",
+    "23",
+    "28",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "x = 6 x 15/5 = 18.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d20dd07b621",
+   "date": "2026-11-30",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 6 students is 24 years. When a new student joins, the average increases by 3 year(s). The age of the new student is:",
+   "options": [
+    "47",
+    "46",
+    "44",
+    "45"
+   ],
+   "answer": 3,
+   "explain": "New age = 24 + 3 x 7 = 45.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5b64923317",
+   "date": "2026-11-30",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rita says, 'Sunil is my mother's brother's son.' How is Sunil related to Rita?",
+   "options": [
+    "Uncle",
+    "Brother",
+    "Nephew",
+    "Cousin"
+   ],
+   "answer": 3,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d43fd510627",
+   "date": "2026-11-30",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Amit is the brother of Seema. Seema is the daughter of Sunil. How is Amit related to Sunil?",
+   "options": [
+    "Father",
+    "Son",
+    "Brother",
+    "Nephew"
+   ],
+   "answer": 1,
+   "explain": "Amit is the brother of Sunil's daughter Seema, so Amit is Sunil's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d734c28f1f3",
+   "date": "2026-11-30",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next letter in the series: G, J, M, P, S, ?",
+   "options": [
+    "W",
+    "V",
+    "U",
+    "X"
+   ],
+   "answer": 1,
+   "explain": "Each letter moves 3 step(s) forward in the alphabet, so after S comes V.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d76f8b151bb",
+   "date": "2026-11-30",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In the arrangement D R O W Y, which letter is the 4th from the left?",
+   "options": [
+    "R",
+    "W",
+    "O",
+    "D"
+   ],
+   "answer": 1,
+   "explain": "Count 4 places from the left: W.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d4fc87d7498",
    "date": "2026-11-29",
