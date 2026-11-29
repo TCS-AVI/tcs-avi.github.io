@@ -483,6 +483,263 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a4669985354",
+   "date": "2026-11-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Prime Minister Narendra Modi recently attended the concluding ceremony of the birth centenary celebrations of which Bharat Ratna recipient?",
+   "options": [
+    "Dr. Bhupen Hazarika",
+    "Lata Mangeshkar",
+    "Pandit Ravi Shankar",
+    "Nanaji Deshmukh"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Narendra Modi attended the concluding event of the birth centenary celebrations of Bharat Ratna Dr. Bhupen Hazarika.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343614",
+   "verified": false,
+   "why": [
+    "Correct, explicitly mentioned in the headline as Bharat Ratna Dr. Bhupen Hazarika.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a9d5ded045a",
+   "date": "2026-11-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Student delegates visited historical sites of Kashi on the second day of which edition of Kashi Tamil Sangamam?",
+   "options": [
+    "Kashi Tamil Sangamam 5.0",
+    "Kashi Tamil Sangamam 4.0",
+    "Kashi Tamil Sangamam 3.0",
+    "Kashi Tamil Sangamam 2.0"
+   ],
+   "answer": 0,
+   "explain": "The headline reports that student delegates visited historical sites of Kashi on the second day of Kashi Tamil Sangamam 5.0.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343586",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly specifies Kashi Tamil Sangamam 5.0.",
+    "Incorrect, the headline states it is the 5.0 edition.",
+    "Incorrect, the headline specifies version 5.0.",
+    "Incorrect, the headline specifies version 5.0."
+   ]
+  },
+  {
+   "id": "aa26d9471d1",
+   "date": "2026-11-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Competitions based on which classical text were held at Namo Ghat with participation from more than 100 students?",
+   "options": [
+    "Tirukkural",
+    "Silappatikaram",
+    "Manimekalai",
+    "Tolkappiyam"
+   ],
+   "answer": 0,
+   "explain": "Over 100 students participated in competitions based on 'Tirukkural' held at Namo Ghat.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343568",
+   "verified": false,
+   "why": [
+    "Correct, explicitly identified as Tirukkural in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ae643c16f33",
+   "date": "2026-11-29",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the bird walk organized by the National Zoological Park:\n1. It was the 23rd edition of the Sunday Bird Walk.\n2. Over 350 birds belonging to 44 species were recorded during the event.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The National Zoological Park organized its 23rd Sunday Bird Walk to promote citizen science and conservation awareness. During this event, 44 bird species and more than 350 birds were recorded.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343570",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements accurately reflect the facts stated in the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "a8b1f974a3f",
+   "date": "2026-11-29",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "India showcased its manufacturing prowess and diverse product portfolio at the 21st International Fair held in Lomé, which is located in which country?",
+   "options": [
+    "Togo",
+    "Ghana",
+    "Benin",
+    "Senegal"
+   ],
+   "answer": 0,
+   "explain": "India participated and showcased its manufacturing capabilities and product portfolio at the 21st Lomé International Fair held in Togo.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343504",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly mentions Togo as the host country.",
+    "Incorrect, Togo is specified in the headline, not Ghana.",
+    "Incorrect, Togo is specified in the headline, not Benin.",
+    "Incorrect, Togo is specified in the headline, not Senegal."
+   ]
+  },
+  {
+   "id": "a1614ed729c",
+   "date": "2026-11-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Indian Railways has recently approved the Final Location Survey for the Kakdwip-Gangasagar new rail line in which state?",
+   "options": [
+    "West Bengal",
+    "Odisha",
+    "Jharkhand",
+    "Assam"
+   ],
+   "answer": 0,
+   "explain": "Indian Railways approved the Final Location Survey for the Kakdwip-Gangasagar new rail line project located in West Bengal.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343456",
+   "verified": false,
+   "why": [
+    "Correct, West Bengal is directly mentioned in the headline.",
+    "Incorrect, the project is located in West Bengal.",
+    "Incorrect, the project is located in West Bengal.",
+    "Incorrect, the project is located in West Bengal."
+   ]
+  },
+  {
+   "id": "a6487910561",
+   "date": "2026-11-29",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Defence Institute of Advanced Technology (DIAT):\n1. It is situated in Pune.\n2. Defence Minister Rajnath Singh addressed its 15th convocation ceremony.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Defence Minister Rajnath Singh addressed the 15th convocation of the Defence Institute of Advanced Technology (DIAT), which is situated in Pune.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343455",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements match the details given in the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "ab4810cf404",
+   "date": "2026-11-29",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which organization's pavilion won the Bronze medal at the India International Trade Fair 2026?",
+   "options": [
+    "EPFO",
+    "ESIC",
+    "NITI Aayog",
+    "ISRO"
+   ],
+   "answer": 0,
+   "explain": "The EPFO pavilion bagged the Bronze medal at the India International Trade Fair 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343425",
+   "verified": false,
+   "why": [
+    "Correct, EPFO pavilion is stated as the bronze medal winner in the headline.",
+    "Incorrect, the headline states EPFO won the medal.",
+    "Incorrect, the headline mentions EPFO.",
+    "Incorrect, the headline mentions EPFO."
+   ]
+  },
+  {
+   "id": "a4f1c0f4e05",
+   "date": "2026-11-29",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Consider the following statements:\n1. India's first Olympic film was launched by Union Sports Minister Dr. Mansukh Mandaviya.\n2. The launch took place on the occasion of the 100th 'Fit India Sundays on Cycle'.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Sports Minister Dr. Mansukh Mandaviya launched India's first Olympic film on the historic occasion of the 100th edition of 'Fit India Sundays on Cycle'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343428",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also factually aligned with the headline.",
+    "Incorrect, statement 1 is also factually aligned with the headline.",
+    "Correct, both statements are explicitly supported by the headline.",
+    "Incorrect, both statements are correct based on the headline."
+   ]
+  },
+  {
    "id": "d6be15116d0",
    "date": "2026-11-28",
    "subject": "Quant",
@@ -8343,5 +8600,5 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-11-29"
+ "drafted_on": "2026-11-30"
 };
