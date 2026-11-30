@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d9076beb3ae",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A train 150 m long runs at 90 km/h. The time taken to cross a pole is (in seconds):",
+   "options": [
+    "7",
+    "6",
+    "1",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Speed = 90 x 5/18 m/s; time = 150/(25) = 6 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de7b517c9c0",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The roots of x^2 - 8x + 7 = 0 are:",
+   "options": [
+    "2 and 7",
+    "1 and 7",
+    "-1 and -7",
+    "1 and 8"
+   ],
+   "answer": 1,
+   "explain": "Sum = 8, product = 7, so roots are 1 and 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dbdaaa8b408",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 12 + 8 x 10 - 2:",
+   "options": [
+    "45",
+    "135",
+    "99",
+    "90"
+   ],
+   "answer": 3,
+   "explain": "Multiply first: 80; then 12 + 80 - 2 = 90.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d63d1737ac7",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 686 is:",
+   "options": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "686 = 7^3 x 2^1; factors = (3+1)(1+1) = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d18e5052113",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The LCM of 6 and 10 is:",
+   "options": [
+    "30",
+    "35",
+    "29",
+    "25"
+   ],
+   "answer": 0,
+   "explain": "LCM = 6 x 10/HCF = 30.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8e478a0228",
+   "date": "2026-12-01",
+   "subject": "Quant",
+   "topic": "Mixed",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In how many ways can 3 students be chosen from a group of 10?",
+   "options": [
+    "120",
+    "108",
+    "240",
+    "96"
+   ],
+   "answer": 0,
+   "explain": "C(10,3) = 120.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd86c4caf96",
+   "date": "2026-12-01",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row of 38 students, Sonu is 16th from the left. What is his position from the right?",
+   "options": [
+    "24th",
+    "22th",
+    "21th",
+    "23th"
+   ],
+   "answer": 3,
+   "explain": "Position from right = 38 - 16 + 1 = 23.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd4c15ef160",
+   "date": "2026-12-01",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "One number in this series is wrong. Find it: 3, 5, 7, 9, 10, 13",
+   "options": [
+    "10",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "The series adds 2 each time, so the term at that place should be 11, not 10.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1902a63dca",
+   "date": "2026-12-01",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Thursday, what day of the week will it be after 6 days?",
+   "options": [
+    "Thursday",
+    "Monday",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "answer": 3,
+   "explain": "Thursday plus 6 day(s) is Wednesday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0ebabafc83",
+   "date": "2026-12-01",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "How many vowels are there in the word LEARN?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "Vowels in LEARN: E, A (2).",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d9d7c0ddf04",
    "date": "2026-11-30",
