@@ -243,6 +243,212 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "acb7e2b933c",
+   "date": "2026-12-01",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "What is the primary objective of the 'Samavesh' ('समावेश') initiative launched to assist citizens?",
+   "options": [
+    "Bringing together portals of key social welfare schemes to simplify access to services",
+    "Providing direct financial assistance to agricultural laborers",
+    "Creating a unified cyber-defense mechanism for government portals",
+    "Offering free higher education scholarships for students"
+   ],
+   "answer": 0,
+   "explain": "According to the official press release, 'Samavesh' brings together the portals of key social welfare schemes. Its main goal is to make access to services easier for citizens.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344044",
+   "verified": false,
+   "why": [
+    "Correct; headline states it brings together portals of major social welfare schemes to ease access to services.",
+    "Incorrect; direct financial assistance for agricultural laborers is not mentioned.",
+    "Incorrect; cyber-defense mechanism is not mentioned.",
+    "Incorrect; free higher education scholarships are not mentioned."
+   ]
+  },
+  {
+   "id": "a9f99836348",
+   "date": "2026-12-01",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Where did Commerce Secretary Shri Rajesh Agrawal inaugurate the Kimberley Process Plenary 2026?",
+   "options": [
+    "New Delhi",
+    "Chennai",
+    "Doha",
+    "Prayagraj"
+   ],
+   "answer": 0,
+   "explain": "Commerce Secretary Shri Rajesh Agrawal inaugurated the Kimberley Process Plenary 2026. The inauguration took place in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343991",
+   "verified": false,
+   "why": [
+    "Correct; the event was inaugurated in New Delhi.",
+    "Incorrect; Chennai hosted the Internet Governance Forum.",
+    "Incorrect; Doha hosted the ITU Plenipotentiary Conference.",
+    "Incorrect; Prayagraj was visited by a student delegation."
+   ]
+  },
+  {
+   "id": "acc28394fc7",
+   "date": "2026-12-01",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The joint cyber exercise 'CyberX-2026' was launched under the auspices of which organization?",
+   "options": [
+    "Headquarters Integrated Defence Staff",
+    "Department of Commerce",
+    "National Human Rights Commission",
+    "National Book Trust"
+   ],
+   "answer": 0,
+   "explain": "'CyberX-2026' is a joint cyber exercise. It was launched under the auspices of Headquarters Integrated Defence Staff.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343945",
+   "verified": false,
+   "why": [
+    "Correct; headline explicitly states HQ Integrated Defence Staff organized/auspiced it.",
+    "Incorrect; Department of Commerce conducted Special Campaign 6.",
+    "Incorrect; NHRC is a human rights body.",
+    "Incorrect; National Book Trust organized student activities at Namo Ghat."
+   ]
+  },
+  {
+   "id": "a1e69869c48",
+   "date": "2026-12-01",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the India Internet Governance Forum (IIGF 2026):\n1. It was the 6th edition of the forum.\n2. The forum concluded in Chennai.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The 6th India Internet Governance Forum (IIGF 2026) was held recently. It officially concluded in Chennai.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343979",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also correct.",
+    "Incorrect; Statement 1 is also correct.",
+    "Correct; both statements are true according to the headline.",
+    "Incorrect; both statements are correct."
+   ]
+  },
+  {
+   "id": "aac6a62e910",
+   "date": "2026-12-01",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "The ITU Plenipotentiary Conference 2026 (PP-26) recently concluded in which city?",
+   "options": [
+    "Doha",
+    "New Delhi",
+    "Chennai",
+    "Prayagraj"
+   ],
+   "answer": 0,
+   "explain": "The ITU Plenipotentiary Conference 2026 is also referred to as PP-26. It concluded in Doha.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343974",
+   "verified": false,
+   "why": [
+    "Correct; the headline states PP-26 concluded in Doha.",
+    "Incorrect; New Delhi hosted the Kimberley Process Plenary 2026.",
+    "Incorrect; Chennai hosted IIGF 2026.",
+    "Incorrect; Prayagraj was the site of a student delegation visit."
+   ]
+  },
+  {
+   "id": "a4396c36cf7",
+   "date": "2026-12-01",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "At the 6th Joint Defence Cooperation Committee meeting, India discussed joint research, development, and production of defence equipment with which country?",
+   "options": [
+    "Philippines",
+    "Vietnam",
+    "Thailand",
+    "Indonesia"
+   ],
+   "answer": 0,
+   "explain": "India and the Philippines held the 6th Joint Defence Cooperation Committee meeting. During this meeting, both nations explored opportunities for joint research, development, and production of defence equipment.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343947",
+   "verified": false,
+   "why": [
+    "Correct; India held the meeting with the Philippines.",
+    "Incorrect; Vietnam is not mentioned in the headline.",
+    "Incorrect; Thailand is not mentioned in the headline.",
+    "Incorrect; Indonesia is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2c8d9236aa",
+   "date": "2026-12-01",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding India's economic growth in FY 2026-27:\n1. GDP growth reached 7.9% in the second quarter (Q2) of FY 2026-27.\n2. The Prime Minister stated that the pace of reforms will be maintained continuously.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "India recorded a GDP growth rate of 7.9 percent in Q2 of FY 2026-27. The Prime Minister called this proof of rapid development and assured that the momentum of reforms would be continuously maintained.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343955",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also correct.",
+    "Incorrect; Statement 1 is also correct.",
+    "Correct; both statements directly match the facts presented in the headline.",
+    "Incorrect; both statements are correct."
+   ]
+  },
+  {
    "id": "d9d7c0ddf04",
    "date": "2026-11-30",
    "subject": "Quant",
@@ -8840,5 +9046,5 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-11-30"
+ "drafted_on": "2026-12-01"
 };
