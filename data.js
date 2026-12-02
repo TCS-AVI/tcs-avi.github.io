@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d2a920b02e2",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader sells two articles at the same price, one at a profit of 20% and the other at a loss of 20%. His overall result is a:",
+   "options": [
+    "loss of 20%",
+    "profit of 4%",
+    "no profit, no loss",
+    "loss of 4%"
+   ],
+   "answer": 3,
+   "explain": "Loss % = (x^2)/100 = 4%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d475ad8421e",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 15 and 21 is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "HCF(15,21) = 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4525f36825",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 15, 34, 10, 14, 38 is:",
+   "options": [
+    "15",
+    "14",
+    "34",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Sorted: 10, 14, 15, 34, 38; middle = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d59c5a7c30a",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 300 and sells it at a loss of 8%. The selling price (in Rs) is:",
+   "options": [
+    "221",
+    "414",
+    "345",
+    "276"
+   ],
+   "answer": 3,
+   "explain": "SP = 300 x 92/100 = 276.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5205bdc844",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 12th term of the arithmetic progression 9, 14, 19, ... is:",
+   "options": [
+    "128",
+    "58",
+    "70",
+    "64"
+   ],
+   "answer": 3,
+   "explain": "a + (n-1)d = 9 + 11 x 5 = 64.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d05f5b26cc1",
+   "date": "2026-12-03",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A train 300 m long runs at 90 km/h. The time taken to cross a pole is (in seconds):",
+   "options": [
+    "12",
+    "10",
+    "14",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "Speed = 90 x 5/18 m/s; time = 300/(25) = 12 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d838c4622b2",
+   "date": "2026-12-03",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd number out: 2, 12, 9, 8",
+   "options": [
+    "8",
+    "2",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "9 is odd; the others are even.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8ca296a9ec",
+   "date": "2026-12-03",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 8th from the left and 8th from the right. How many people are in the row?",
+   "options": [
+    "16",
+    "17",
+    "15",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "Total = 8 + 8 - 1 = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dab2aa3bfbf",
+   "date": "2026-12-03",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 5, 45, 8, 41, 11, 37, ?",
+   "options": [
+    "14",
+    "15",
+    "33",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "Two interleaved series: +3 at odd places (5, 8, 11, ...) and -4 at even places. Next is 14.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da6f0cf7014",
+   "date": "2026-12-03",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "How many vowels are there in the word PAPER?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "Vowels in PAPER: A, E (2).",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "a112eba7956",
    "date": "2026-12-02",
@@ -412,6 +652,310 @@ window.CA_DATA = {
    "source": "Daily practice (computed)",
    "sourceUrl": "",
    "verified": false
+  },
+  {
+   "id": "a77cf7a2c25",
+   "date": "2026-12-02",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Which ministry organized a one-day workshop on the simplification and digitization of the KYC (Know Your Customer) process?",
+   "options": [
+    "Ministry of Finance",
+    "Ministry of Corporate Affairs",
+    "Ministry of Electronics and Information Technology",
+    "Ministry of Commerce and Industry"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Finance organized a one-day workshop focused on the simplification and digitization of the KYC process. No other ministry was mentioned in connection with this workshop.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344982",
+   "verified": false,
+   "why": [
+    "Correct, the workshop was organized by the Ministry of Finance.",
+    "Incorrect, Ministry of Corporate Affairs is not mentioned.",
+    "Incorrect, MeitY is not mentioned.",
+    "Incorrect, Ministry of Commerce and Industry is not mentioned."
+   ]
+  },
+  {
+   "id": "ad3542f29ae",
+   "date": "2026-12-02",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "With reference to the Panchayat Advancement Index (PAI) 3.0, consider the following statements:\n1. It is scheduled to be launched by the Ministry of Panchayati Raj in New Delhi.\n2. The launch date announced for PAI 3.0 is 4th December.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Panchayati Raj will launch the Panchayat Advancement Index (Panchayat Unnati Soochkank - PAI) 3.0. The event is scheduled to take place on 4th December in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344969",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements accurately reflect the facts in the announcement.",
+    "Incorrect, both statements are factually supported by the headline."
+   ]
+  },
+  {
+   "id": "a7fe5975116",
+   "date": "2026-12-02",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "Which platform facilitated an opportunity for space-enthusiastic youth to connect with India's space journey through an ISRO visit?",
+   "options": [
+    "Digital India",
+    "MyGov",
+    "Skill India",
+    "Invest India"
+   ],
+   "answer": 1,
+   "explain": "MyGov provided an opportunity for youth interested in space to connect with India's space journey through a visit to ISRO.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344947",
+   "verified": false,
+   "why": [
+    "Incorrect, Digital India is not mentioned.",
+    "Correct, MyGov organized this opportunity via an ISRO visit.",
+    "Incorrect, Skill India is not mentioned.",
+    "Incorrect, Invest India is not mentioned."
+   ]
+  },
+  {
+   "id": "af6e4db8569",
+   "date": "2026-12-02",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which scheme aims to empower the aspirations of youth through educational assistance, according to a recent PIB release?",
+   "options": [
+    "PM-YASASVI",
+    "PM-SHRI",
+    "PM-KISAN",
+    "PM-SVANidhi"
+   ],
+   "answer": 0,
+   "explain": "Educational assistance under the PM-YASASVI scheme is aimed at empowering the aspirations of youth.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344964",
+   "verified": false,
+   "why": [
+    "Correct, PM-YASASVI provides educational assistance to empower youth aspirations.",
+    "Incorrect, PM-SHRI is not the scheme stated.",
+    "Incorrect, PM-KISAN is related to farmers.",
+    "Incorrect, PM-SVANidhi is for street vendors."
+   ]
+  },
+  {
+   "id": "a7c48daab34",
+   "date": "2026-12-02",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "On the 5th day of 'Kashi Tamil Sangamam 5.0', around 300 students participated in creative activities at which ghat in Varanasi?",
+   "options": [
+    "Assi Ghat",
+    "Dashashwamedh Ghat",
+    "Namo Ghat",
+    "Manikarnika Ghat"
+   ],
+   "answer": 2,
+   "explain": "Around 300 students participated in creative activities at Namo Ghat during the 5th day of Kashi Tamil Sangamam 5.0.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344943",
+   "verified": false,
+   "why": [
+    "Incorrect, Assi Ghat is not mentioned.",
+    "Incorrect, Dashashwamedh Ghat is not mentioned.",
+    "Correct, the activities took place at Namo Ghat.",
+    "Incorrect, Manikarnika Ghat is not mentioned."
+   ]
+  },
+  {
+   "id": "aebd943aac0",
+   "date": "2026-12-02",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "The 6th National Apex Committee meeting was recently held under which of the following funds/initiatives?",
+   "options": [
+    "Clean Ganga Fund",
+    "Urban Challenge Fund",
+    "National Clean Energy Fund",
+    "Smart Cities Mission Fund"
+   ],
+   "answer": 1,
+   "explain": "The 6th National Apex Committee meeting was convened under the Urban Challenge Fund.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344955",
+   "verified": false,
+   "why": [
+    "Incorrect, Clean Ganga Fund is not mentioned.",
+    "Correct, the meeting was organized under the Urban Challenge Fund.",
+    "Incorrect, National Clean Energy Fund is not mentioned.",
+    "Incorrect, Smart Cities Mission Fund is not mentioned."
+   ]
+  },
+  {
+   "id": "a7a6f540296",
+   "date": "2026-12-02",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Under the 'VISHWAS' initiative, financial assistance is provided to promote which of the following?",
+   "options": [
+    "Women entrepreneurship",
+    "Agricultural exports",
+    "Renewable energy startups",
+    "Rural artisan cooperatives"
+   ],
+   "answer": 0,
+   "explain": "The VISHWAS initiative provides financial assistance specifically to promote women entrepreneurship.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344909",
+   "verified": false,
+   "why": [
+    "Correct, the initiative promotes women entrepreneurship through financial assistance.",
+    "Incorrect, agricultural exports are not mentioned.",
+    "Incorrect, renewable energy startups are not mentioned.",
+    "Incorrect, rural artisan cooperatives are not mentioned."
+   ]
+  },
+  {
+   "id": "a3451e7b794",
+   "date": "2026-12-02",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the 45th IITF 2026:\n1. The Ministry of Micro, Small and Medium Enterprises (MSME) won a gold medal.\n2. The award was won at the 45th edition of the India International Trade Fair (IITF).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of MSME won the gold medal at the 45th IITF 2026. Therefore, both statements correctly reflect the news headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344913",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements 1 and 2 are accurate based on the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "a15a2232b00",
+   "date": "2026-12-02",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements:\n1. A three-day farmer training program was organized at Rani Lakshmi Bai Central Agricultural University, Jhansi.\n2. Union Agriculture Minister Shivraj Singh Chouhan addressed the program virtually.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Agriculture Minister Shivraj Singh Chouhan virtually addressed a three-day farmer training program. The event was held at Rani Lakshmi Bai Central Agricultural University in Jhansi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344871",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements are directly supported by the headline.",
+    "Incorrect, neither statement is false."
+   ]
+  },
+  {
+   "id": "a1688dbc478",
+   "date": "2026-12-02",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which ministry will organize the first National Inclusive Theatre Festival to celebrate talent, creativity, and inclusive education?",
+   "options": [
+    "Ministry of Culture",
+    "Ministry of Education",
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Women and Child Development"
+   ],
+   "answer": 1,
+   "explain": "The Ministry of Education will organize the first National Inclusive Theatre Festival. The festival's purpose is to celebrate talent, creativity, and inclusive education.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344919",
+   "verified": false,
+   "why": [
+    "Incorrect, Ministry of Culture is not mentioned.",
+    "Correct, the Ministry of Education is organizing this festival.",
+    "Incorrect, Ministry of Social Justice and Empowerment is not mentioned.",
+    "Incorrect, Ministry of Women and Child Development is not mentioned."
+   ]
+  },
+  {
+   "id": "a7af7eb1e2f",
+   "date": "2026-12-02",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Which ministry organized a workshop on Corporate Social Responsibility (CSR) to enhance community development?",
+   "options": [
+    "Ministry of Steel",
+    "Ministry of Coal",
+    "Ministry of Heavy Industries",
+    "Ministry of Mines"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Steel organized a workshop on Corporate Social Responsibility (CSR). The objective of the workshop was to enhance community development.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344910",
+   "verified": false,
+   "why": [
+    "Correct, the workshop was organized by the Ministry of Steel.",
+    "Incorrect, Ministry of Coal is not mentioned.",
+    "Incorrect, Ministry of Heavy Industries is not mentioned.",
+    "Incorrect, Ministry of Mines is not mentioned."
+   ]
   },
   {
    "id": "d9076beb3ae",
@@ -9457,5 +10001,5 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-02"
+ "drafted_on": "2026-12-03"
 };
