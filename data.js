@@ -1,7 +1,418 @@
 window.CA_DATA = {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "a112eba7956",
+   "date": "2026-12-02",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "At which institute did the National Conference on Rasaushadhis and CCRAS Abhyudaya Darshan 2026 commence?",
+   "options": [
+    "CARI Jhansi",
+    "CARI Lucknow",
+    "CCRAS New Delhi",
+    "CARI Varanasi"
+   ],
+   "answer": 0,
+   "explain": "The National Conference on Rasaushadhis along with CCRAS Abhyudaya Darshan 2026 started at CARI Jhansi. No other venue was specified in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548",
+   "verified": false,
+   "why": [
+    "Correct, as the conference began at CARI Jhansi according to the headline.",
+    "Incorrect, CARI Lucknow is not mentioned.",
+    "Incorrect, CCRAS New Delhi is not mentioned.",
+    "Incorrect, CARI Varanasi is not mentioned."
+   ]
+  },
+  {
+   "id": "abb73a1c84b",
+   "date": "2026-12-02",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB"
+   ],
+   "q": "What is the primary objective of the re-developed e-Anudaan portal (https://eanudaan.dosje.gov.in/) as stated in recent news?",
+   "options": [
+    "To simplify the grant process for NGOs, enhance transparency, and bring ease of doing work",
+    "To register all non-governmental organizations for tax exemptions",
+    "To provide direct agricultural subsidies to rural farmers",
+    "To disburse scholarships for students studying abroad"
+   ],
+   "answer": 0,
+   "explain": "The re-developed e-Anudaan portal simplified the grant process for NGOs. It also enhanced transparency and improved ease of doing work according to the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549",
+   "verified": false,
+   "why": [
+    "Correct, as the headline explicitly states these benefits for NGOs on the portal.",
+    "Incorrect, tax exemption is not mentioned in the headline.",
+    "Incorrect, agricultural subsidies are not mentioned.",
+    "Incorrect, student scholarships are not mentioned."
+   ]
+  },
+  {
+   "id": "a5a9bc802a8",
+   "date": "2026-12-02",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The Ministry of Social Justice and Empowerment launched the 'Nasha Mukt Bharat Quiz' in collaboration with which department?",
+   "options": [
+    "Department of Youth Affairs",
+    "Department of School Education",
+    "Department of Higher Education",
+    "Department of Sports"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Social Justice and Empowerment partnered with the Department of Youth Affairs for this initiative. The quiz was launched through the NMBA portal, NMBA app, and MY Bharat portal.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554",
+   "verified": false,
+   "why": [
+    "Correct, the Department of Youth Affairs collaborated for the quiz launch.",
+    "Incorrect, Department of School Education is not mentioned.",
+    "Incorrect, Department of Higher Education is not mentioned.",
+    "Incorrect, Department of Sports is not mentioned."
+   ]
+  },
+  {
+   "id": "a83611667a7",
+   "date": "2026-12-02",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "By what percentage did total paddy field fire incidents decrease in Punjab, Haryana, and other parts of Delhi-NCR during the 2026 harvest season compared to 2021?",
+   "options": [
+    "More than 90 percent",
+    "More than 75 percent",
+    "Exactly 50 percent",
+    "More than 30 percent"
+   ],
+   "answer": 0,
+   "explain": "Following the conclusion of the 2026 paddy harvesting season, paddy field fire incidents dropped by more than 90 percent compared to 2021. This reduction was recorded across Punjab, Haryana, and other parts of Delhi-NCR.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly records a decline of over 90 percent.",
+    "Incorrect, 75 percent is not stated in the headline.",
+    "Incorrect, 50 percent is not stated in the headline.",
+    "Incorrect, 30 percent is not stated in the headline."
+   ]
+  },
+  {
+   "id": "ab1ddf8cca7",
+   "date": "2026-12-02",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who will confer the 2026 National Awards for Empowerment of Persons with Disabilities?",
+   "options": [
+    "President of India",
+    "Prime Minister of India",
+    "Union Minister of Social Justice and Empowerment",
+    "Vice-President of India"
+   ],
+   "answer": 0,
+   "explain": "The news headline explicitly states that the President will confer the 2026 National Awards for Empowerment of Persons with Disabilities. No other dignitary is named as the presenter.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344475",
+   "verified": false,
+   "why": [
+    "Correct, the President will confer these national awards.",
+    "Incorrect, Prime Minister is not mentioned.",
+    "Incorrect, Union Minister is not mentioned.",
+    "Incorrect, Vice-President is not mentioned."
+   ]
+  },
+  {
+   "id": "a51a900ef11",
+   "date": "2026-12-02",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Resilience and Innovation Centre:\n1. It was virtually inaugurated by the Minister of State for Defence.\n2. Located in Gurugram, it aims to strengthen the MRO framework for MRSAM.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Minister of State for Defence virtually inaugurated the Resilience and Innovation Centre in Gurugram. Its purpose is to strengthen the Maintenance, Repair, and Overhaul (MRO) framework for MRSAM.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct as the Minister of State for Defence inaugurated it.",
+    "Statement 2 is correct as it is located in Gurugram to support MRSAM MRO.",
+    "Both statements 1 and 2 are correct according to the news headline.",
+    "Incorrect because both statements accurately present the facts."
+   ]
+  },
+  {
+   "id": "d19f36039ac",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 8th term of the arithmetic progression 7, 9, 11, ... is:",
+   "options": [
+    "22",
+    "19",
+    "20",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "a + (n-1)d = 7 + 7 x 2 = 21.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d7c2deb65d5",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 407 is divided by 13?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "407 = 13 x 31 + 4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da8c55a913d",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a circle of radius 14 cm (use pi = 22/7) is (sq cm):",
+   "options": [
+    "308",
+    "924",
+    "770",
+    "616"
+   ],
+   "answer": 3,
+   "explain": "Area = 22/7 x 14^2 = 616.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0a9bf0f7d1",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 1100 at a profit of 10%. The cost price (in Rs) is:",
+   "options": [
+    "1200",
+    "1100",
+    "1000",
+    "500"
+   ],
+   "answer": 2,
+   "explain": "CP = 1100 x 100/110 = 1000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d186b6f96f2",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bus travelling at 45 km/h covers how many kilometres in 5 hours?",
+   "options": [
+    "248",
+    "225",
+    "112",
+    "281"
+   ],
+   "answer": 1,
+   "explain": "Distance = 45 x 5 = 225 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3cc45fff13",
+   "date": "2026-12-02",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (6 + 11) x 3",
+   "options": [
+    "51",
+    "39",
+    "48",
+    "54"
+   ],
+   "answer": 0,
+   "explain": "(17) x 3 = 51.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d15c3f93d26",
+   "date": "2026-12-02",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: Mango, Rose, Jasmine, Lotus",
+   "options": [
+    "Rose",
+    "Mango",
+    "Lotus",
+    "Jasmine"
+   ],
+   "answer": 1,
+   "explain": "Mango is a fruit; the rest are flowers.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da3a972440f",
+   "date": "2026-12-02",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rohit walks 3 km towards the east and then 6 km towards the west. How far is he from the starting point (in km)?",
+   "options": [
+    "9",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "East and west cancel out: |3 - 6| = 3 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3b51c5e3b5",
+   "date": "2026-12-02",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 12, 57, 17, 53, 22, 49, ?",
+   "options": [
+    "45",
+    "26",
+    "27",
+    "28"
+   ],
+   "answer": 2,
+   "explain": "Two interleaved series: +5 at odd places (12, 17, 22, ...) and -4 at even places. Next is 27.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da076d352c9",
+   "date": "2026-12-02",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Neha says, 'Vikram is my mother's brother's son.' How is Vikram related to Neha?",
+   "options": [
+    "Nephew",
+    "Cousin",
+    "Brother",
+    "Uncle"
+   ],
+   "answer": 1,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d9076beb3ae",
    "date": "2026-12-01",
@@ -9046,5 +9457,5 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-01"
+ "drafted_on": "2026-12-02"
 };
