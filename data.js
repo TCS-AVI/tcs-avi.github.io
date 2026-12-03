@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "df2a0143107",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 7x + 18 = 67, the value of x is:",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "x = (67 - 18)/7 = 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2be59867b3",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 4 numbers is 15. If one number, 20, is removed, the average of the remaining numbers is:",
+   "options": [
+    "15.33",
+    "15",
+    "13.33",
+    "16"
+   ],
+   "answer": 2,
+   "explain": "Sum = 60; remaining sum = 40; average = 13.33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db634b9f992",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The cube root of 3375 is:",
+   "options": [
+    "16",
+    "17",
+    "14",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "15^3 = 3375.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d66e8b54258",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A train 100 m long runs at 90 km/h. The time taken to cross a pole is (in seconds):",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "Speed = 90 x 5/18 m/s; time = 100/(25) = 4 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0eb7432878",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 1200 is sold for Rs 1500. The profit percent is:",
+   "options": [
+    "50%",
+    "25%",
+    "20%",
+    "30%"
+   ],
+   "answer": 1,
+   "explain": "Profit = 300; % = 300/1200 x 100 = 25%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d13454fbac0",
+   "date": "2026-12-04",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 17 years old and his father is 37 years old. After 8 years, the sum of their ages will be:",
+   "options": [
+    "70",
+    "78",
+    "54",
+    "62"
+   ],
+   "answer": 0,
+   "explain": "(17+8) + (37+8) = 70.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "df09b36a966",
+   "date": "2026-12-04",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "8 : 64 :: 4 : ?",
+   "options": [
+    "16",
+    "18",
+    "17",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "The second number is the square of the first, so 4 gives 16.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0d754afff0",
+   "date": "2026-12-04",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 24, 6, 25, 30",
+   "options": [
+    "30",
+    "24",
+    "25",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "Three numbers are multiples of 3; 25 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4efb4acbc1",
+   "date": "2026-12-04",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Neha says, 'Ravi is my mother's brother's son.' How is Ravi related to Neha?",
+   "options": [
+    "Brother",
+    "Cousin",
+    "Uncle",
+    "Nephew"
+   ],
+   "answer": 1,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfcb99d0e17",
+   "date": "2026-12-04",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 10th from the left and 20th from the right. How many people are in the row?",
+   "options": [
+    "31",
+    "30",
+    "27",
+    "29"
+   ],
+   "answer": 3,
+   "explain": "Total = 10 + 20 - 1 = 29.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d2a920b02e2",
    "date": "2026-12-03",
@@ -241,6 +481,239 @@ window.CA_DATA = {
    "source": "Daily practice (computed)",
    "sourceUrl": "",
    "verified": false
+  },
+  {
+   "id": "a4bfb4d75fa",
+   "date": "2026-12-03",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Where was the 5th meeting of the India-Tanzania Joint Defence Cooperation Committee held?",
+   "options": [
+    "New Delhi",
+    "Jaipur",
+    "Mumbai",
+    "Chennai"
+   ],
+   "answer": 1,
+   "explain": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee concluded in Jaipur. The meeting focused on bilateral defence cooperation between the two countries.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345369",
+   "verified": false,
+   "why": [
+    "Incorrect, the meeting was held in Jaipur, not New Delhi.",
+    "Correct, the 5th meeting concluded in Jaipur.",
+    "Incorrect, Mumbai was not the host city for this meeting.",
+    "Incorrect, Chennai was not the location of the meeting."
+   ]
+  },
+  {
+   "id": "adfdac1c9ea",
+   "date": "2026-12-03",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the recent agreement to support artists:\n1. The Ministry of Culture signed an MoU with Spotify.\n2. The MoU aims to support classical and folk artists.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Culture signed a Memorandum of Understanding (MoU) with Spotify. The agreement is aimed at providing support to classical and folk artists.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345361",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements 1 and 2 are accurate based on the headline.",
+    "Incorrect, both statements are true."
+   ]
+  },
+  {
+   "id": "a15f6f51f77",
+   "date": "2026-12-03",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the World Soil Day event:\n1. Union Minister Shivraj Singh Chouhan dedicated 1,000 Soil Health Entrepreneurs to the nation.\n2. The initiative was launched from Vidisha.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "On World Soil Day, a new agricultural revolution was initiated from Vidisha. Union Minister Shivraj Singh Chouhan dedicated 1,000 Soil Health Entrepreneurs to the nation.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345327",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements 1 and 2 are accurate.",
+    "Incorrect, both statements are true."
+   ]
+  },
+  {
+   "id": "a0c984e4bd9",
+   "date": "2026-12-03",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "What was the Lok Sabha's productivity during the second part of the 8th session of the 18th Lok Sabha, according to the Lok Sabha Speaker?",
+   "options": [
+    "120%",
+    "150%",
+    "180%",
+    "200%"
+   ],
+   "answer": 2,
+   "explain": "The Lok Sabha Speaker stated that the productivity of the Lok Sabha stood at 180% during the second part of the 8th session of the 18th Lok Sabha.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345323",
+   "verified": false,
+   "why": [
+    "Incorrect, productivity was 180%, not 120%.",
+    "Incorrect, the productivity reported was 180%.",
+    "Correct, the Lok Sabha productivity was 180%.",
+    "Incorrect, the figure stated was 180%."
+   ]
+  },
+  {
+   "id": "a3b12a49105",
+   "date": "2026-12-03",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "Where did the High-Level Committee for Viksit Bharat on Banking hold its discussions with stakeholders?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Ahmedabad"
+   ],
+   "answer": 1,
+   "explain": "The High-Level Committee for Viksit Bharat on Banking conducted discussions with stakeholders in Mumbai. The meeting focused on banking strategies for Viksit Bharat.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345346",
+   "verified": false,
+   "why": [
+    "Incorrect, New Delhi was not the location mentioned.",
+    "Correct, discussions were held with stakeholders in Mumbai.",
+    "Incorrect, Bengaluru was not the venue.",
+    "Incorrect, Ahmedabad was not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a588fdc011c",
+   "date": "2026-12-03",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The process of submitting nominations has started for the Prime Minister's Awards for Excellence in Public Administration for which year?",
+   "options": [
+    "2024",
+    "2025",
+    "2026",
+    "2027"
+   ],
+   "answer": 2,
+   "explain": "The nomination submission process has commenced for the Prime Minister's Awards for Excellence in Public Administration 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345337",
+   "verified": false,
+   "why": [
+    "Incorrect, the nominations are for 2026, not 2024.",
+    "Incorrect, the specified year is 2026.",
+    "Correct, nominations have opened for the 2026 awards.",
+    "Incorrect, 2027 is not the year mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ade9e34a8d1",
+   "date": "2026-12-03",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Under the ₹1 lakh crore RDI initiative, what financial assistance commitment has BIRAC announced for the first batch of the BIRAC-RDI fund?",
+   "options": [
+    "₹350.00 crore",
+    "₹485.20 crore",
+    "₹520.80 crore",
+    "₹600.00 crore"
+   ],
+   "answer": 1,
+   "explain": "BIRAC announced the first batch of beneficiaries for the BIRAC-RDI fund under the ₹1 lakh crore Research, Development and Innovation (RDI) initiative. It committed a financial assistance of ₹485.20 crore.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345336",
+   "verified": false,
+   "why": [
+    "Incorrect, the committed assistance is ₹485.20 crore.",
+    "Correct, BIRAC committed ₹485.20 crore in assistance.",
+    "Incorrect, the amount stated is ₹485.20 crore.",
+    "Incorrect, ₹600.00 crore is not the figure mentioned."
+   ]
+  },
+  {
+   "id": "a582bcdb3c6",
+   "date": "2026-12-03",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "A new wearable paper sensor has been designed to simplify screening for which medical condition in resource-limited areas?",
+   "options": [
+    "Tuberculosis",
+    "Cystic Fibrosis",
+    "Sickle Cell Anemia",
+    "Malaria"
+   ],
+   "answer": 1,
+   "explain": "A new wearable paper sensor makes the screening of cystic fibrosis easier in resource-limited regions.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345296",
+   "verified": false,
+   "why": [
+    "Incorrect, Tuberculosis is not mentioned in the headline.",
+    "Correct, the sensor simplifies screening for cystic fibrosis.",
+    "Incorrect, Sickle Cell Anemia is not the specified condition.",
+    "Incorrect, Malaria is not mentioned."
+   ]
   },
   {
    "id": "a112eba7956",
@@ -10001,7 +10474,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-03",
- "subjects_on": "2026-12-03",
+ "drafted_on": "2026-12-04",
+ "subjects_on": "2026-12-04",
  "subjects_n": 0
 };
