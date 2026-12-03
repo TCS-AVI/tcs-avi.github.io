@@ -10002,5 +10002,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-03",
- "subjects_on": "2026-12-03"
+ "subjects_on": "2026-12-03",
+ "subjects_n": 0
 };
