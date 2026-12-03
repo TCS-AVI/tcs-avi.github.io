@@ -22,10 +22,13 @@ def _ask(upd, prompt, provider):
     names = {"gemini": "GEMINI_API_KEY", "groq": "GROQ_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}
     saved = {k: os.environ.get(k) for k in names.values()}
     try:
-        for k, v in names.items():
-            if k != names[provider]:
+        for v in names.values():
+            if v != names[provider]:
                 os.environ.pop(v, None)
-        return upd.call_llm(prompt)
+        out = upd.call_llm(prompt)
+        if not out:
+            raise RuntimeError("%s returned no text" % provider)
+        return out
     finally:
         for k, v in saved.items():
             if v is not None:
