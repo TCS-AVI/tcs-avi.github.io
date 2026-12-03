@@ -358,9 +358,18 @@ def main():
             math_new = daily_math.daily(today, 6, 4, seen)
     except Exception as e:  # never let this stop the daily update
         print("daily math skipped:", e)
+    subj_new = []
+    if data.get("subjects_on") != today:  # subject bots: once per day, never allowed to stop the update
+        try:
+            sys.path.insert(0, ROOT)
+            import subject_bot
+            subj_new = subject_bot.run(sys.modules[__name__], data, today)
+            data["subjects_on"] = today
+        except Exception as e:
+            print("subject bots skipped:", e)
     cut45 = (datetime.now(IST).date() - timedelta(days=45)).isoformat()
     dynamic = [m for m in dynamic if not (str(m.get("id", "")).startswith("d") and m.get("date", "9") < cut45)]
-    dynamic = merge(dynamic, new_mcqs + math_new, keep_days=180, cap=1500)
+    dynamic = merge(dynamic, new_mcqs + math_new + subj_new, keep_days=180, cap=1500)
     # when bank.js exists the static questions live there; keep data.js small
     bad = [m for m in dynamic if not valid_mcq(m)]
     if bad:
@@ -375,7 +384,7 @@ def main():
         sys.exit(1)
     save(data)
     try:
-        write_status(today, ai_new=len(new_mcqs), computed_new=len(math_new), total=len(data["mcqs"]))
+        write_status(today, ai_new=len(new_mcqs) + len(subj_new), computed_new=len(math_new), total=len(data["mcqs"]))
     except Exception as e:
         print("status not written:", e)
     try:  # ready-to-copy WhatsApp post page; never allowed to stop the daily update

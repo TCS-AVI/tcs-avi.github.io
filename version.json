@@ -1,7 +1,9 @@
 {
- "version": "2026.12.51",
- "date": "2026.12.51",
+ "version": "2026.12.56",
+ "date": "2026.12.56",
  "notes": [
+  "New subjects: Law, Teaching, Physical Education and School Boards (Class 10 and 12), School Entrances (AISSEE, NVS, KVS) and UPSC, each with topic filters. Starter questions are marked unverified",
+  "Finer topic filters: 3,600+ questions in Pharmacy, J&K, Health, Computer, Sports and more can now be filtered by topic",
   "Faster on slow connections: a loading message, and the question bank now opens instantly on repeat visits",
   "Security: stricter content rules, clickjacking guard and a security contact file",
   "New: exam calendar and weekly digest pages; shop hours now come from one file",

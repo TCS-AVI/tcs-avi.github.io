@@ -1,0 +1,238 @@
+{
+ "_note": "One entry per subject bot. enabled=true bots draft new questions every day. mode: 'publish' = cross-checked questions go live labelled unverified; 'review' = never published automatically, written to review/pending.json for a human to approve. To add a subject: add an entry here, add its name to EXAMS and TRACK in index.html.",
+ "daily_total": 30,
+ "subjects": [
+  {
+   "name": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 3,
+   "topics": [
+    "Fundamental rights & duties",
+    "Judiciary, writs & landmark cases",
+    "Amendments, emergency & federal structure"
+   ],
+   "brief": "Indian Constitution for judicial services, JKPSC, CLAT and law entrance exams"
+  },
+  {
+   "name": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 3,
+   "topics": [
+    "New criminal laws (BNS, BNSS, BSA)",
+    "General principles & procedure"
+   ],
+   "brief": "Bharatiya Nyaya Sanhita 2023, Bharatiya Nagarik Suraksha Sanhita 2023, Bharatiya Sakshya Adhiniyam 2023 and general criminal law principles. Use the NEW section numbers"
+  },
+  {
+   "name": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 3,
+   "topics": [
+    "Contract law",
+    "Consumer, RTI & cyber laws",
+    "Family & social legislation"
+   ],
+   "brief": "Indian Contract Act, Sale of Goods, Negotiable Instruments, Consumer Protection Act 2019, RTI, IT Act, DPDP Act and social legislation"
+  },
+  {
+   "name": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 3,
+   "topics": [
+    "Child development & learning theories",
+    "Inclusive education & assessment",
+    "Pedagogy of subjects"
+   ],
+   "brief": "CTET / JKTET Paper 1 and 2 style: Piaget, Vygotsky, Kohlberg, inclusive education, assessment, pedagogy"
+  },
+  {
+   "name": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Policy, rights & teaching aptitude"
+   ],
+   "brief": "NEP 2020, RTE Act 2009, NCF, NCERT, teacher education bodies and schemes, teaching aptitude"
+  },
+  {
+   "name": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 3,
+   "topics": [
+    "Games, rules & measurements",
+    "Fitness, nutrition & first aid",
+    "Olympics, awards & sports GK"
+   ],
+   "brief": "Physical education teacher / lecturer exams: rules and dimensions of games, anatomy for sport, training methods, fitness, yoga, sports awards and Olympics"
+  },
+  {
+   "name": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Chemical reactions & equations",
+    "Acids, bases & salts",
+    "Metals & non-metals",
+    "Carbon compounds",
+    "Life processes",
+    "Control & coordination",
+    "Heredity & evolution",
+    "Light",
+    "Electricity",
+    "Magnetism & environment"
+   ],
+   "brief": "NCERT Class 10 Science (CBSE / JKBOSE common syllabus), board-exam and entrance style"
+  },
+  {
+   "name": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "History",
+    "Geography",
+    "Political science",
+    "Economics"
+   ],
+   "brief": "NCERT Class 10 History, Geography, Political Science, Economics (CBSE / JKBOSE common syllabus), board-exam and entrance style"
+  },
+  {
+   "name": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Electrostatics",
+    "Current electricity",
+    "Magnetism & induction",
+    "Optics",
+    "Modern physics",
+    "Semiconductors"
+   ],
+   "brief": "NCERT Class 12 Physics (CBSE / JKBOSE common syllabus), board-exam and entrance style"
+  },
+  {
+   "name": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Physical chemistry",
+    "Inorganic chemistry",
+    "Organic chemistry"
+   ],
+   "brief": "NCERT Class 12 Chemistry (CBSE / JKBOSE common syllabus), board-exam and entrance style"
+  },
+  {
+   "name": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Genetics",
+    "Reproduction",
+    "Ecology & evolution",
+    "Biotechnology & health"
+   ],
+   "brief": "NCERT Class 12 Biology (CBSE / JKBOSE common syllabus), board-exam and entrance style"
+  },
+  {
+   "name": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Polity",
+    "History",
+    "Geography",
+    "Economy",
+    "Environment",
+    "Science & tech"
+   ],
+   "brief": "UPSC Civil Services Prelims General Studies Paper I: polity, history, geography, economy, environment, science and tech"
+  },
+  {
+   "name": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Reasoning",
+    "Quantitative",
+    "Comprehension & logic"
+   ],
+   "brief": "UPSC CSAT Paper II: basic numeracy, logical reasoning and comprehension (no passages, single-line questions)"
+  },
+  {
+   "name": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Mental ability",
+    "Mathematics",
+    "General Knowledge & English"
+   ],
+   "brief": "Sainik School (AISSEE class 6 and 9), Navodaya (JNVST class 6) and KVS entrance style: mental ability, arithmetic, English, GK"
+  }
+ ]
+}
