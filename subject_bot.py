@@ -35,6 +35,24 @@ def _ask(upd, prompt, provider):
                 os.environ[k] = v
 
 
+DOWN = set()   # providers that failed during this run are not tried again
+
+
+def ask_any(upd, prompt, order, log=print):
+    """Try providers in order, skipping any that already failed in this run. Returns (text, provider)."""
+    last = None
+    for p in order:
+        if p in DOWN:
+            continue
+        try:
+            return _ask(upd, prompt, p), p
+        except Exception as e:
+            DOWN.add(p)
+            last = e
+            log("subject bots: %s is unavailable for this run (%s)" % (p, str(e)[:90].replace("\n", " ")))
+    raise RuntimeError("no AI provider available: %s" % (str(last)[:90] if last else "all marked down"))
+
+
 def _json_list(text):
     if not text:
         return []
@@ -49,7 +67,7 @@ def _json_list(text):
         return []
 
 
-def draft(upd, s, n, avoid, provider):
+def draft(upd, s, n, avoid, order, log=print):
     topic_line = "Spread the questions across these topics: " + json.dumps(s["topics"]) if s["topics"] else ""
     p = ("You write multiple-choice questions for Indian government-job and entrance exam preparation.\n"
          "Subject: %s. Scope: %s.\n%s\n"
@@ -59,22 +77,26 @@ def draft(upd, s, n, avoid, provider):
          'Reply with ONLY a JSON list: [{"q":"","options":["","","",""],"answer":0,"explain":"","topic":""}]. '
          '"answer" is the index 0-3 of the correct option and "topic" must be one of the given topics.'
          % (s["name"], s["brief"], topic_line, n, json.dumps(avoid[-12:])))
-    return _json_list(_ask(upd, p, provider))
+    text, used = ask_any(upd, p, order, log)
+    return _json_list(text), used
 
 
-def blind_answer(upd, items, provider):
-    """Second model answers WITHOUT seeing the key. Returns a list of ints (or None)."""
+def _blind_prompt(items):
     qs = [{"n": i, "q": m["q"], "options": m["options"]} for i, m in enumerate(items)]
-    p = ("Answer each multiple-choice question. Reply with ONLY a JSON list of objects "
-         '[{"n":0,"answer":0}] where answer is the index (0-3) of the correct option, or -1 if you are not sure.\n'
-         + json.dumps(qs, ensure_ascii=False))
+    return ("Answer each multiple-choice question. Reply with ONLY a JSON list of objects "
+            '[{"n":0,"answer":0}] where answer is the index (0-3) of the correct option, or -1 if you are not sure.\n'
+            + json.dumps(qs, ensure_ascii=False))
+
+
+def _parse_blind(text, n):
+    """The second model's answers, read WITHOUT it seeing the key. A list of ints (None when missing)."""
     out = {}
-    for r in _json_list(_ask(upd, p, provider)):
+    for r in _json_list(text):
         try:
             out[int(r["n"])] = int(r["answer"])
         except Exception:
             pass
-    return [out.get(i) for i in range(len(items))]
+    return [out.get(i) for i in range(n)]
 
 
 def run(upd, data, today, log=print):
@@ -84,8 +106,9 @@ def run(upd, data, today, log=print):
     if not prov:
         log("subject bots: no API key, skipped")
         return []
-    p1 = prov[0]
-    p2 = prov[1] if len(prov) > 1 else None
+    DOWN.clear()
+    order = [p for p in ("groq", "gemini", "anthropic") if p in prov]   # Groq first: steadier on the free tier
+    p2 = True if len(prov) > 1 else None
     on = [s for s in cfg["subjects"] if s.get("enabled")]
     day = datetime.fromisoformat(today).toordinal()
     rnd = random.Random(day)
@@ -104,7 +127,7 @@ def run(upd, data, today, log=print):
             break
         n = min(int(s.get("quota", 2)), budget)
         try:
-            raw = draft(upd, s, n + 2, seen_q[-40:], p1)
+            raw, p1 = draft(upd, s, n + 2, seen_q[-40:], order, log)
         except Exception as e:
             log("subject bot %s draft failed: %s" % (s["name"], e)); continue
         log("subject bot %s: model returned %d draft(s)" % (s["name"], len(raw)))
@@ -128,11 +151,17 @@ def run(upd, data, today, log=print):
         if not items:
             continue
         # cross-check by a second, independent model (blind)
-        checker = p2 or p1
+        others = [p for p in order if p != p1]
         try:
-            blind = blind_answer(upd, items, checker)
+            if not others:
+                raise RuntimeError("no second model")
+            text, checker = ask_any(upd, _blind_prompt(items), others, log)
+            blind = _parse_blind(text, len(items))
         except Exception as e:
-            log("subject bot %s cross-check failed (%s); nothing published" % (s["name"], e)); continue
+            log("subject bot %s cross-check failed (%s); nothing published" % (s["name"], e))
+            if all(o in DOWN for o in others):
+                log("subject bots: no second model reachable, stopping for today"); break
+            continue
         kept = [m for m, b in zip(items, blind) if b == m["answer"]][: s.get("quota", 2)]
         label = "AI-drafted, cross-checked by a second model, unverified" if p2 else "AI-drafted, single-model check, unverified"
         for m in kept:
