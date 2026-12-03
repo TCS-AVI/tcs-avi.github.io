@@ -359,12 +359,13 @@ def main():
     except Exception as e:  # never let this stop the daily update
         print("daily math skipped:", e)
     subj_new = []
-    if data.get("subjects_on") != today:  # subject bots: once per day, never allowed to stop the update
+    if data.get("subjects_on") != today or not data.get("subjects_n"):  # once per day, but retry the same day while nothing has been published
         try:
             sys.path.insert(0, ROOT)
             import subject_bot
             subj_new = subject_bot.run(sys.modules[__name__], data, today)
             data["subjects_on"] = today
+            data["subjects_n"] = len(subj_new)
         except Exception as e:
             print("subject bots skipped:", e)
     cut45 = (datetime.now(IST).date() - timedelta(days=45)).isoformat()

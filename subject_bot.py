@@ -104,6 +104,7 @@ def run(upd, data, today, log=print):
             raw = draft(upd, s, n + 2, seen_q[-40:], p1)
         except Exception as e:
             log("subject bot %s draft failed: %s" % (s["name"], e)); continue
+        log("subject bot %s: model returned %d draft(s)" % (s["name"], len(raw)))
         items = []
         for r in raw:
             try:
@@ -120,6 +121,7 @@ def run(upd, data, today, log=print):
                 if upd.valid_mcq(m): items.append(m)
             except Exception:
                 continue
+        log("subject bot %s: %d passed the quality filter" % (s["name"], len(items)))
         if not items:
             continue
         # cross-check by a second, independent model (blind)
