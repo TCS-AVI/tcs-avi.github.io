@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dc4a4b873ec",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 1440 at a profit of 20%. The cost price (in Rs) is:",
+   "options": [
+    "1080",
+    "1800",
+    "1200",
+    "960"
+   ],
+   "answer": 2,
+   "explain": "CP = 1440 x 100/120 = 1200.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8748a5ac55",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 10000 gives simple interest of Rs 4000 in 4 years. The rate of interest per annum is:",
+   "options": [
+    "12%",
+    "8%",
+    "10%",
+    "14%"
+   ],
+   "answer": 2,
+   "explain": "r = 4000 x 100/(10000 x 4) = 10%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db7fd115585",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 6 students is 22 years. When a new student joins, the average increases by 3 year(s). The age of the new student is:",
+   "options": [
+    "53",
+    "33",
+    "48",
+    "43"
+   ],
+   "answer": 3,
+   "explain": "New age = 22 + 3 x 7 = 43.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db186038533",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A shop has 320 items and 40% of them are sold. How many items are sold?",
+   "options": [
+    "154",
+    "128",
+    "192",
+    "160"
+   ],
+   "answer": 1,
+   "explain": "40% of 320 = 128.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d09f69200d1",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of 3 consecutive integers is 66. The smallest of them is:",
+   "options": [
+    "23",
+    "20",
+    "22",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "Middle = 66/3 = 22; smallest = 21.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d786aa48c7f",
+   "date": "2026-12-05",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 10th term of the arithmetic progression 9, 13, 17, ... is:",
+   "options": [
+    "45",
+    "40",
+    "47",
+    "35"
+   ],
+   "answer": 0,
+   "explain": "a + (n-1)d = 9 + 9 x 4 = 45.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d31d734cd60",
+   "date": "2026-12-05",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 7, 55, 12, 50, 17, 45, ?",
+   "options": [
+    "21",
+    "22",
+    "40",
+    "23"
+   ],
+   "answer": 1,
+   "explain": "Two interleaved series: +5 at odd places (7, 12, 17, ...) and -5 at even places. Next is 22.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d37da3b1eec",
+   "date": "2026-12-05",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man walks 5 km north and then 12 km east. How far is he from the starting point (in km)?",
+   "options": [
+    "14",
+    "12",
+    "16",
+    "13"
+   ],
+   "answer": 3,
+   "explain": "Straight-line distance = sqrt(5^2 + 12^2) = 13 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d148855dda7",
+   "date": "2026-12-05",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "One number in this series is wrong. Find it: 8, 10, 12, 14, 17, 18",
+   "options": [
+    "10",
+    "17",
+    "12",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "The series adds 2 each time, so the term at that place should be 16, not 17.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd04bd9c7ef",
+   "date": "2026-12-05",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number in the series: 26, 29, 32, 35, 38, ?",
+   "options": [
+    "43",
+    "36",
+    "41",
+    "46"
+   ],
+   "answer": 2,
+   "explain": "Common difference is 3, so next = 38 + 3 = 41.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "df2a0143107",
    "date": "2026-12-04",
@@ -241,6 +481,205 @@ window.CA_DATA = {
    "source": "Daily practice (computed)",
    "sourceUrl": "",
    "verified": false
+  },
+  {
+   "id": "a8337f7aa10",
+   "date": "2026-12-04",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "To strengthen digital access to senior citizen welfare services, the government has integrated the Senior Citizen Welfare Portal with which of the following?",
+   "options": [
+    "SAMAVESH",
+    "PRAGATI",
+    "SAMARTH",
+    "SARATHI"
+   ],
+   "answer": 0,
+   "explain": "The government integrated the Senior Citizen Welfare Portal with SAMAVESH. This integration aims to strengthen digital access to services linked with senior citizen welfare.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847",
+   "verified": false,
+   "why": [
+    "Correct, SAMAVESH is explicitly mentioned as the portal/initiative integrated with the Senior Citizen Welfare Portal.",
+    "Incorrect, PRAGATI is not mentioned in the headline.",
+    "Incorrect, SAMARTH is not mentioned in the headline.",
+    "Incorrect, SARATHI is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2ca0e9e6da",
+   "date": "2026-12-04",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Defence",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "The Defence Minister has invited senior military leadership of friendly nations and representatives of the global defence industry to participate in which event?",
+   "options": [
+    "DefExpo-2026",
+    "Aero India-2027",
+    "Bharat Drone Mahotsav 2027",
+    "MILAN-2026"
+   ],
+   "answer": 1,
+   "explain": "The Defence Minister invited foreign military leadership and global defence industry representatives to participate in 'Aero India-2027'. The Minister also called for fostering co-development, co-production, and strong partnerships for a peaceful world.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869",
+   "verified": false,
+   "why": [
+    "Incorrect, DefExpo-2026 is not mentioned in the headline.",
+    "Correct, the headline explicitly specifies 'Aero India-2027'.",
+    "Incorrect, Bharat Drone Mahotsav 2027 is not mentioned.",
+    "Incorrect, MILAN-2026 is not mentioned."
+   ]
+  },
+  {
+   "id": "a1988ec567f",
+   "date": "2026-12-04",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Where did the first female commando team of RPF/RPSF successfully complete its specialized training?",
+   "options": [
+    "CRPF Academy, Kadarpur",
+    "Sardar Vallabhbhai Patel National Police Academy, Hyderabad",
+    "NSG Academy, Manesar",
+    "BSF Academy, Tekanpur"
+   ],
+   "answer": 2,
+   "explain": "The first female commando team of RPF/RPSF successfully completed special training at the NSG Academy in Manesar. This was announced as a milestone achievement for the force.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838",
+   "verified": false,
+   "why": [
+    "Incorrect, CRPF Academy is not mentioned.",
+    "Incorrect, SVPNPA is not mentioned.",
+    "Correct, the headline explicitly states the training took place at the NSG Academy in Manesar.",
+    "Incorrect, BSF Academy is not mentioned."
+   ]
+  },
+  {
+   "id": "ae887fb2585",
+   "date": "2026-12-04",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "During the 7th day of Kashi Tamil Sangamam 5.0, at which ghat were yoga and educational activities organized by the National Book Trust for students?",
+   "options": [
+    "Dashashwamedh Ghat",
+    "Namo Ghat",
+    "Assi Ghat",
+    "Manikarnika Ghat"
+   ],
+   "answer": 1,
+   "explain": "On the 7th day of Kashi Tamil Sangamam 5.0, around 100 students participated in activities organized by the National Book Trust. These yoga and educational activities were held at Namo Ghat.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849",
+   "verified": false,
+   "why": [
+    "Incorrect, Dashashwamedh Ghat is not mentioned.",
+    "Correct, Namo Ghat is explicitly named in the headline.",
+    "Incorrect, Assi Ghat is not mentioned.",
+    "Incorrect, Manikarnika Ghat is not mentioned."
+   ]
+  },
+  {
+   "id": "a9caa42dcf8",
+   "date": "2026-12-04",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Minister H.D. Kumaraswamy inaugurated a high-speed mine costing ₹165.20 crore at MOIL's Gumgaon mine located in which city?",
+   "options": [
+    "Nagpur",
+    "Jabalpur",
+    "Raipur",
+    "Dhanbad"
+   ],
+   "answer": 0,
+   "explain": "Union Minister H.D. Kumaraswamy inaugurated a ₹165.20 crore high-speed mine at MOIL's Gumgaon mine. The Gumgaon mine is located in Nagpur.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848",
+   "verified": false,
+   "why": [
+    "Correct, the headline directly identifies Nagpur as the location of MOIL's Gumgaon mine.",
+    "Incorrect, Jabalpur is not mentioned in the headline.",
+    "Incorrect, Raipur is not mentioned in the headline.",
+    "Incorrect, Dhanbad is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ad126141fe8",
+   "date": "2026-12-04",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The Ministry of Information and Broadcasting has invited entries for which edition of the National Film Awards for 2025?",
+   "options": [
+    "71st",
+    "72nd",
+    "73rd",
+    "74th"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Information and Broadcasting invited entries for the 73rd National Film Awards, 2025.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803",
+   "verified": false,
+   "why": [
+    "Incorrect, the edition announced is not the 71st.",
+    "Incorrect, the edition announced is not the 72nd.",
+    "Correct, the headline explicitly specifies the 73rd National Film Awards, 2025.",
+    "Incorrect, the edition announced is not the 74th."
+   ]
+  },
+  {
+   "id": "a90f4e5287d",
+   "date": "2026-12-04",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which edition of the Mahaparinirvan Diwas of Bharat Ratna Babasaheb Dr. B.R. Ambedkar is to be observed by the Dr. Ambedkar Foundation on 6 December?",
+   "options": [
+    "69th",
+    "70th",
+    "71st",
+    "72nd"
+   ],
+   "answer": 2,
+   "explain": "The Dr. Ambedkar Foundation will observe the 71st Mahaparinirvan Diwas of Bharat Ratna Babasaheb Dr. B.R. Ambedkar on Sunday, 6 December.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807",
+   "verified": false,
+   "why": [
+    "Incorrect, 69th is not mentioned.",
+    "Incorrect, 70th is not mentioned.",
+    "Correct, the headline explicitly mentions the 71st Mahaparinirvan Diwas.",
+    "Incorrect, 72nd is not mentioned."
+   ]
   },
   {
    "id": "d2a920b02e2",
@@ -10474,7 +10913,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-04",
- "subjects_on": "2026-12-04",
+ "drafted_on": "2026-12-05",
+ "subjects_on": "2026-12-05",
  "subjects_n": 0
 };
