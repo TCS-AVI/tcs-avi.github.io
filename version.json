@@ -1,7 +1,8 @@
 {
- "version": "2026.12.58",
- "date": "2026.12.58",
+ "version": "2026.12.59",
+ "date": "2026.12.59",
  "notes": [
+  "On laptops and desktops every section (Quick Quiz, Interesting Qs, Saved, Typing, Legal) is now its own tab, so More is not needed",
   "Laptop and desktop screens now use the full width, with questions in two or three columns",
   "Easier to use: exams are grouped in the dropdown and the top buttons are bigger for thumbs",
   "New subjects: Law, Teaching, Physical Education and School Boards (Class 10 and 12), School Entrances (AISSEE, NVS, KVS) and UPSC, each with topic filters. Starter questions are marked unverified",

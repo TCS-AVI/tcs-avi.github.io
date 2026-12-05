@@ -1616,7 +1616,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.58",KEY="ed_ver",later="";
+var VER="2026.12.59",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2389,6 +2389,14 @@ html[data-study] .stripe{display:none}
  html[data-study] .qgrid{display:block}
  #a11y-btn{right:max(10px,calc((100vw - 1240px)/2 + 10px))}
  #topact{right:max(62px,calc((100vw - 1240px)/2 + 62px))}
+}
+/* wide screens: every section is a tab, so "More" is not needed */
+@media (min-width:1200px){
+ #tabs button.sec:not([aria-selected=true]){display:inline-flex}
+ nav .in{padding-right:10px;-webkit-mask-image:none;mask-image:none;gap:0}
+ #tabs button{padding-left:11px;padding-right:11px;font-size:.93rem;white-space:nowrap}
+ #tabs button .ti{width:17px;height:17px}
+ #tabs .tab-more{display:none}
 }
 @media (min-width:1500px){header,nav .in,main,footer,.ft,#tcs-open,#labbar{max-width:1400px}.qgrid{grid-template-columns:repeat(3,minmax(0,1fr))}#a11y-btn{right:max(10px,calc((100vw - 1400px)/2 + 10px))}#topact{right:max(62px,calc((100vw - 1400px)/2 + 62px))}}
 </style>
