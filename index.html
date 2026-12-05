@@ -302,15 +302,18 @@ TMORE.onclick=function(){var g=el("div",{class:"mt-g"}),D2={quiz:"A quick 10-que
 tabsEl.appendChild(TMORE);
 
 
-function sel(label,opts,key){
+var EXAM_GROUPS=[["Government jobs",["SSC","Banking","Railways","JKSSB","JKPSC"]],["Professional exams",["Pharmacy","Health & Nursing","Law","Teaching","Physical Education"]],["School and entrances",["School Boards","School Entrances","Universities & Entrances","UPSC"]]];
+function sel(label,opts,key,groups){
   var s=el("select",{"aria-label":label});
   s.appendChild(el("option",{value:""},[label]));
-  opts.forEach(function(o){var op=el("option",{value:o},[o]);if(state[key]===o)op.selected=true;s.appendChild(op)});
+  function add(par,o){var op=el("option",{value:o},[o]);if(state[key]===o)op.selected=true;par.appendChild(op)}
+  if(groups){groups.forEach(function(g){var og=el("optgroup",{label:g[0]});g[1].forEach(function(o){add(og,o)});s.appendChild(og)})}
+  else opts.forEach(function(o){add(s,o)});
   s.onchange=function(){state[key]=s.value;if(key==="subject")state.topic="";state.limit=50;render()};return s}
 function searchBox(){var i=el("input",{type:"search",placeholder:"Search...","aria-label":"Search",value:state.search});i.oninput=function(){state.search=i.value;state.limit=50;clearTimeout(i._t);i._t=setTimeout(function(){render(true)},250)};return i}
 function filters(opts){
   var f=el("div",{class:"filters"});
-  if(opts.exam)f.appendChild(sel("All exams",EXAMS,"exam"));
+  if(opts.exam)f.appendChild(sel("All exams",EXAMS,"exam",EXAM_GROUPS));
   if(opts.subject){f.appendChild(sel("All subjects",subjects,"subject"));if(state.subject){var tps=uniq(D.mcqs.filter(function(m){return m.subject===state.subject&&m.topic}).map(function(m){return m.topic}));if(tps.length>1)f.appendChild(sel("All topics",tps,"topic"))}}
   if(opts.rev){f.appendChild(sel("All questions",["Reviewed or computed only"],"rev"));f.appendChild(sel("All levels",["Advanced (statement-based)"],"lvl"))}
   f.appendChild(searchBox());return f}
@@ -1613,7 +1616,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.56",KEY="ed_ver",later="";
+var VER="2026.12.57",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2207,7 +2210,7 @@ html[data-theme=light] .lb-bk{color:#fff!important}
 <style id="ui-topact">
 #a11y-btn{width:34px;height:34px;top:14px;right:12px;border-width:1.5px;font-size:.85rem}
 #topact{position:absolute;top:14px;right:52px;z-index:9400;display:flex;gap:6px}
-#topact .ta{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border-radius:50%;border:1.5px solid var(--acc);background:var(--card);color:var(--ink);font-size:1rem;line-height:1;text-decoration:none;cursor:pointer;box-shadow:0 4px 10px -6px rgba(0,0,0,.45)}
+#topact .ta{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;border:1.5px solid var(--acc);background:var(--card);color:var(--ink);font-size:1rem;line-height:1;text-decoration:none;cursor:pointer;box-shadow:0 4px 10px -6px rgba(0,0,0,.45)}
 #topact .ta-call{border-color:#17703d}#topact .ta-map{border-color:#b3261e}
 #topact .ta:active{transform:scale(.92)}#topact .ta:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 #tcs-open span{max-width:calc(100vw - 210px);white-space:normal}#tcs-open a.wa{display:none}
