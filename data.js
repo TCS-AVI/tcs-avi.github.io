@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "db6e6cf0ff9",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 1500 and sells it at a loss of 20%. The selling price (in Rs) is:",
+   "options": [
+    "600",
+    "1200",
+    "1500",
+    "2400"
+   ],
+   "answer": 1,
+   "explain": "SP = 1500 x 80/100 = 1200.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da66827a17d",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 6 cm and height 11 cm is (sq cm):",
+   "options": [
+    "43",
+    "28",
+    "31",
+    "33"
+   ],
+   "answer": 3,
+   "explain": "Area = 1/2 x 6 x 11 = 33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d88f55dd208",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The marked price of a shirt is Rs 1000. After a discount of 20%, the price paid (in Rs) is:",
+   "options": [
+    "800",
+    "880",
+    "960",
+    "720"
+   ],
+   "answer": 0,
+   "explain": "1000 x 80/100 = 800.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d702269c7e5",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 8 + 2 x 14 - 11:",
+   "options": [
+    "15",
+    "35",
+    "24",
+    "25"
+   ],
+   "answer": 3,
+   "explain": "Multiply first: 28; then 8 + 28 - 11 = 25.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc9ce16408e",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 13 years old and his father is 37 years old. After 5 years, the sum of their ages will be:",
+   "options": [
+    "60",
+    "65",
+    "50",
+    "55"
+   ],
+   "answer": 0,
+   "explain": "(13+5) + (37+5) = 60.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0043ff6890",
+   "date": "2026-12-06",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The LCM of 10 and 12 is:",
+   "options": [
+    "60",
+    "48",
+    "90",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "LCM = 10 x 12/HCF = 60.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3306c67024",
+   "date": "2026-12-06",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 8, 49, 10, 44, 12, 39, ?",
+   "options": [
+    "14",
+    "13",
+    "34",
+    "15"
+   ],
+   "answer": 0,
+   "explain": "Two interleaved series: +2 at odd places (8, 10, 12, ...) and -5 at even places. Next is 14.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dab7d99021b",
+   "date": "2026-12-06",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Shyam is taller than Mohan. Mohan is taller than Sohan. Sohan is taller than Gopal. Gopal is taller than Ram. Who is in the middle when they are arranged by height?",
+   "options": [
+    "Mohan",
+    "Shyam",
+    "Gopal",
+    "Sohan"
+   ],
+   "answer": 3,
+   "explain": "Order Shyam > Mohan > Sohan > Gopal > Ram: the third is Sohan.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dcc010c8cd0",
+   "date": "2026-12-06",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sunil is the brother of Seema. Seema is the daughter of Amit. How is Sunil related to Amit?",
+   "options": [
+    "Nephew",
+    "Brother",
+    "Son",
+    "Father"
+   ],
+   "answer": 2,
+   "explain": "Sunil is the brother of Amit's daughter Seema, so Sunil is Amit's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d30ada48e75",
+   "date": "2026-12-06",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Shyam is taller than Mohan. Mohan is taller than Ram. Ram is taller than Gopal. Gopal is taller than Sohan. Who is the shortest?",
+   "options": [
+    "Mohan",
+    "Sohan",
+    "Ram",
+    "Shyam"
+   ],
+   "answer": 1,
+   "explain": "The order is Shyam > Mohan > Ram > Gopal > Sohan, so Sohan is the shortest.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "dc4a4b873ec",
    "date": "2026-12-05",
@@ -241,6 +481,234 @@ window.CA_DATA = {
    "source": "Daily practice (computed)",
    "sourceUrl": "",
    "verified": false
+  },
+  {
+   "id": "a5fa19a4c73",
+   "date": "2026-12-05",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In which city was the Hornbill Grand Slam Pickleball Championship organized, where Union Minister of State Smt. Raksha Khadse underlined the importance of promoting emerging sports?",
+   "options": [
+    "Kohima",
+    "Dimapur",
+    "Shillong",
+    "Guwahati"
+   ],
+   "answer": 0,
+   "explain": "Union Minister of State Smt. Raksha Khadse underlined the importance of promoting emerging sports during the Hornbill Grand Slam Pickleball Championship. The event was held in Kohima.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346122",
+   "verified": false,
+   "why": [
+    "Kohima is the exact venue mentioned in the headline.",
+    "Dimapur is incorrect; the championship was held in Kohima.",
+    "Shillong is not mentioned in the headline.",
+    "Guwahati is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aace19c1174",
+   "date": "2026-12-05",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the campaign launched by Union Minister Shivraj Singh Chouhan:\n1. The campaign aims to create 1 lakh 'Soil Health Entrepreneurs' (मृदा स्वास्थ्य उद्यमी).\n2. The campaign was launched from Vidisha.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Minister Shivraj Singh Chouhan launched the major campaign from Vidisha with the slogan 'Mitti bachegi to desh bachega'. The initiative aims to prepare 1 lakh 'Soil Health Entrepreneurs'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346044",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements 1 and 2 are directly supported by the headline.",
+    "Neither is incorrect because both statements are factually stated in the headline."
+   ]
+  },
+  {
+   "id": "a8c8e05e7ed",
+   "date": "2026-12-05",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which project celebrated its 42nd Raising Day in Leh, as per recent official announcements?",
+   "options": [
+    "Project Himank",
+    "Project Beacon",
+    "Project Sampark",
+    "Project Dantak"
+   ],
+   "answer": 0,
+   "explain": "Project Himank celebrated its 42nd Raising Day (स्थापना दिवस) in Leh. No other projects were mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346055",
+   "verified": false,
+   "why": [
+    "Project Himank is directly mentioned as having celebrated its 42nd Raising Day in Leh.",
+    "Project Beacon is not mentioned in the headline.",
+    "Project Sampark is not mentioned in the headline.",
+    "Project Dantak is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "adef57b37ef",
+   "date": "2026-12-05",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The National Institute of Ayurveda (NIA), Jaipur received 79 rare Ayurveda manuscripts from the Ashtavaidyan Pulamanthole Mooss family of which state?",
+   "options": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Odisha"
+   ],
+   "answer": 0,
+   "explain": "The National Institute of Ayurveda in Jaipur received 79 rare manuscripts of Ayurveda. These manuscripts were gifted by the Ashtavaidyan Pulamanthole Mooss family from Kerala.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346042",
+   "verified": false,
+   "why": [
+    "Kerala is explicitly mentioned as the state of the Ashtavaidyan Pulamanthole Mooss family.",
+    "Tamil Nadu is not the state mentioned.",
+    "Karnataka is not the state mentioned.",
+    "Odisha is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ac730f87a98",
+   "date": "2026-12-05",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "On the occasion of Hanukkah, the Prime Minister extended greetings to the people of Israel and the global community of which faith/group?",
+   "options": [
+    "Jewish community",
+    "Parsi community",
+    "Armenian community",
+    "Bahá'í community"
+   ],
+   "answer": 0,
+   "explain": "The Prime Minister conveyed greetings on the occasion of Hanukkah to the people of Israel and the Jewish community worldwide.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346054",
+   "verified": false,
+   "why": [
+    "Jewish community is specifically mentioned in the headline alongside Israel.",
+    "Parsi community is not mentioned in the headline.",
+    "Armenian community is not mentioned in the headline.",
+    "Bahá'í community is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "abf7b03fc87",
+   "date": "2026-12-05",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Prime Minister Narendra Modi addressed a public meeting on the occasion of the inauguration of Welspun's Home Textile unit in which district of Gujarat?",
+   "options": [
+    "Kutch",
+    "Surat",
+    "Bharuch",
+    "Vadodara"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Narendra Modi addressed a gathering on the inauguration of Welspun's Home Textile unit in Kutch, Gujarat.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346062",
+   "verified": false,
+   "why": [
+    "Kutch is the exact district specified in the headline.",
+    "Surat is not mentioned in the headline.",
+    "Bharuch is not mentioned in the headline.",
+    "Vadodara is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a98dc8abcb8",
+   "date": "2026-12-05",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Kimberley Process Plenary Session:\n1. It adopted four administrative decisions.\n2. The decisions were aimed at strengthening the secretariat and ensuring leadership continuity.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Kimberley Process Plenary Session adopted four administrative decisions. These decisions aim to strengthen the secretariat and ensure continuity of leadership.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346060",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements 1 and 2 directly represent the facts in the headline.",
+    "Neither is incorrect because both statements are true according to the headline."
+   ]
+  },
+  {
+   "id": "a223ed334cb",
+   "date": "2026-12-05",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "According to a recent celebration by the Ministry of Petroleum and Natural Gas, approximately how many people were lifted out of poverty in India's historic progress?",
+   "options": [
+    "Around 50 crore",
+    "Around 25 crore",
+    "Around 10 crore",
+    "Around 35 crore"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Petroleum and Natural Gas celebrated India's historic milestone of lifting approximately 50 crore people out of poverty along with recent achievements in women empowerment.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346132",
+   "verified": false,
+   "why": [
+    "Around 50 crore (लगभग 50 करोड़) is explicitly stated in the headline.",
+    "Around 25 crore is not the figure mentioned in the headline.",
+    "Around 10 crore is incorrect based on the headline text.",
+    "Around 35 crore is not mentioned in the headline."
+   ]
   },
   {
    "id": "df2a0143107",
@@ -10913,7 +11381,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-05",
- "subjects_on": "2026-12-05",
+ "drafted_on": "2026-12-06",
+ "subjects_on": "2026-12-06",
  "subjects_n": 0
 };
