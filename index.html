@@ -853,10 +853,12 @@ function labBar(){var nav=document.querySelector("nav");if(!nav)return;var bar=d
  bar.appendChild(tb("lb-g","Today's goal: "+Math.min(td,10)+" of 10 questions",ring(td,10,26)+'<b>'+Math.min(td,10)+'/10</b>',function(){state.tab="lab";L.mode=null;render();window.scrollTo(0,0)}));
  if(dl){var st=dlStage(dl,Date.now()),days=Math.max(0,Math.ceil((dlEnd(dl)-Date.now())/864e5));var c=el("button",{class:"lb lb-dl "+st.c,type:"button","aria-label":"Next deadline: "+dl.name+", "+days+" days left"},[]);c.innerHTML='<span aria-hidden="true">'+st.i+'</span>';c.appendChild(el("b",{},[dl.name.slice(0,16)+": "+days+"d"]));c.onclick=function(){state.tab="today";render();window.scrollTo(0,0)};bar.appendChild(c)}
  if(FT.run)bar.appendChild(tb("lb-ft on","Focus timer",'<span aria-hidden="true">⏱️</span><b data-ft="t">'+ftFmt(FT.left)+'</b>',function(){openSheet("Focus timer",timerBody())}));
- var more=el("button",{class:"lb lb-more",type:"button","aria-label":"More tools","aria-haspopup":"dialog"},[]);more.innerHTML='<span aria-hidden="true">⋯</span><b>More</b>'+(lab.seen!==VERNOW?'<i class="lb-dot" aria-hidden="true"></i>':'');more.onclick=function(){openMoreTools()};bar.appendChild(more);
+ var more=el("button",{class:"lb lb-more",type:"button","aria-label":"More tools","aria-haspopup":"dialog"},[]);more.innerHTML='<span aria-hidden="true">⋯</span><b>More</b>'+(lab.seen!==VERNOW?'<i class="lb-dot" aria-hidden="true"></i>':'');var PAL=["#3d6fe3","#f2711c","#2ea34f","#e0529c","#8b5cf6","#0aa3c7","#d9a000","#e5484d"],SKIP=/(Book an appointment|Call us|Get directions)/;
+ try{openMoreTools(true).forEach(function(o,i){var lab0=(o.textContent||"").replace(/\s+/g," ").trim();if(SKIP.test(lab0))return;o.className="lb lb-tool";o.style.setProperty("--tc",PAL[i%PAL.length]);var sp=o.querySelectorAll("span");if(sp[1]){sp[1].className="lb-tl"}bar.appendChild(o)})}catch(e){}
+ more.querySelector("b").textContent="All tools";more.onclick=function(){openMoreTools()};bar.insertBefore(more,bar.firstChild===null?null:bar.querySelector(".lb-tool"));
 }
-function openMoreTools(){var body=el("div",{class:"mt-g"}),mode=document.documentElement.getAttribute("data-mode")==="dark";
- function item(ic,label,fn,href){var o=href?el("a",{class:"mt",href:href,target:href.indexOf("tel:")===0?"_self":"_blank",rel:"noopener noreferrer"},[]):el("button",{class:"mt",type:"button"},[]);o.appendChild(el("span",{class:"mt-i","aria-hidden":"true"},[ic]));o.appendChild(el("span",{},[label]));if(fn)o.onclick=fn;body.appendChild(o)}
+function openMoreTools(dry){var items=[],body=el("div",{class:"mt-g"}),mode=document.documentElement.getAttribute("data-mode")==="dark";
+ function item(ic,label,fn,href){var o=href?el("a",{class:"mt",href:href,target:href.indexOf("tel:")===0?"_self":"_blank",rel:"noopener noreferrer"},[]):el("button",{class:"mt",type:"button"},[]);o.appendChild(el("span",{class:"mt-i","aria-hidden":"true"},[ic]));o.appendChild(el("span",{},[label]));if(fn)o.onclick=fn;body.appendChild(o);items.push(o)}
  item("📅","Book an appointment",function(){openBooking()});
  item("📞","Call us",null,"tel:+919906145163");
  var nx=exNext();item("🎯","Exam countdown"+(nx?" ("+nx.d+" days to "+nx.n.slice(0,18)+")":""),function(){openCountdown()});
@@ -875,7 +877,7 @@ function openMoreTools(){var body=el("div",{class:"mt-g"}),mode=document.documen
  item("💬","WhatsApp channel",null,"https://www.whatsapp.com/channel/0029Vb6t6y6FnSzExuyvFv3r");
  item("🗺️","App tour",function(){closeSheet();startTour()});
  item("💾","Back up my progress",function(){openBackup()});
- openSheet("More tools",body)}
+ if(dry)return items;openSheet("More tools",body)}
 var VERNOW="2026.11.24";
 setInterval(function(){if(FT.run)ftPaint()},1000);
 
@@ -1167,7 +1169,6 @@ var TIPS=[
  ["#labbar [aria-label^=\"Switch to\"]","🌙 Light or dark","Switch between light and dark mode in one tap."],
  ["#labbar [aria-label=\"Open the WhatsApp channel\"]","💬 WhatsApp","Open our WhatsApp channel for updates."],
  ["#labbar .lb-more","\u22EF More tools","Calculator, focus timer, saved questions, news, dark mode, directions and more."],
- ["#tabs .tab-more","\u22EF More","Quick Quiz, Interesting Qs, Saved, Typing Practice and Legal."],
  ["#topact [aria-label=\"Book an appointment\"]","\uD83D\uDCC5 Book appointment","Pick a service, day and time within our opening hours. Your request goes to us on WhatsApp and we confirm."],
  ["#topact [aria-label^=\"Get directions\"]","\uD83D\uDCCD Directions","Open Google Maps with the way to our shop in Jakh, Samba."],
  ["#topact [aria-label=\"Call The Computer Services\"]","\uD83D\uDCDE Call us","Call The Computer Services for application forms and other help."],
@@ -1616,7 +1617,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.59",KEY="ed_ver",later="";
+var VER="2026.12.61",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2390,15 +2391,68 @@ html[data-study] .stripe{display:none}
  #a11y-btn{right:max(10px,calc((100vw - 1240px)/2 + 10px))}
  #topact{right:max(62px,calc((100vw - 1240px)/2 + 62px))}
 }
-/* wide screens: every section is a tab, so "More" is not needed */
-@media (min-width:1200px){
- #tabs button.sec:not([aria-selected=true]){display:inline-flex}
- nav .in{padding-right:10px;-webkit-mask-image:none;mask-image:none;gap:0}
- #tabs button{padding-left:11px;padding-right:11px;font-size:.93rem;white-space:nowrap}
- #tabs button .ti{width:17px;height:17px}
- #tabs .tab-more{display:none}
-}
 @media (min-width:1500px){header,nav .in,main,footer,.ft,#tcs-open,#labbar{max-width:1400px}.qgrid{grid-template-columns:repeat(3,minmax(0,1fr))}#a11y-btn{right:max(10px,calc((100vw - 1400px)/2 + 10px))}#topact{right:max(62px,calc((100vw - 1400px)/2 + 62px))}}
+
+/* ===== tabs v2: real tactile tabs, coloured icon keys, every section visible, one row ===== */
+#tabs button.sec:not([aria-selected=true]){display:inline-flex}
+html nav #tabs>.tab-more{display:none}
+html nav #tabs>button[data-t=today]{--tc:#0f9d8c}
+html nav #tabs>button[data-t=practice]{--tc:#3d6fe3}
+html nav #tabs>button[data-t=quiz]{--tc:#f2711c}
+html nav #tabs>button[data-t=mock]{--tc:#e5484d}
+html nav #tabs>button[data-t=progress]{--tc:#2ea34f}
+html nav #tabs>button[data-t=lab]{--tc:#8b5cf6}
+html nav #tabs>button[data-t=interesting]{--tc:#e0529c}
+html nav #tabs>button[data-t=saved]{--tc:#d9a000}
+html nav #tabs>button[data-t=typing]{--tc:#0aa3c7}
+html nav #tabs>button[data-t=legal]{--tc:#64748b}
+html nav #tabs>button{--tcd:rgba(0,0,0,.28);position:relative;display:inline-flex;align-items:center;flex:0 0 auto;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform .09s ease,box-shadow .09s ease,background-color .15s ease,color .15s ease}
+html nav #tabs>button .ti{flex:none;width:30px;height:30px;padding:6px;box-sizing:border-box;border-radius:10px;fill:none;stroke:#fff;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;background:var(--tc);box-shadow:0 2px 0 rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .09s ease,box-shadow .09s ease}
+@supports (color:color-mix(in srgb,red,blue)){
+ html nav #tabs>button .ti{background:linear-gradient(160deg,color-mix(in srgb,var(--tc) 82%,#fff),var(--tc) 55%,color-mix(in srgb,var(--tc) 82%,#000));box-shadow:0 2px 0 color-mix(in srgb,var(--tc) 62%,#000),inset 0 1px 0 rgba(255,255,255,.4)}
+ html nav #tabs>button[aria-selected=true]{--sel:color-mix(in srgb,var(--tc) 13%,var(--card))}
+}
+html nav #tabs>button:active .ti{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,0),inset 0 2px 3px rgba(0,0,0,.28)}
+html nav #tabs>button[aria-selected=true] .ti{animation:tabpop .34s cubic-bezier(.3,1.5,.5,1) 1}
+@keyframes tabpop{0%{transform:scale(.78) translateY(3px)}100%{transform:scale(1) translateY(0)}}
+@media (prefers-reduced-motion:reduce){html nav #tabs>button,html nav #tabs>button .ti{transition:none}html nav #tabs>button[aria-selected=true] .ti{animation:none}}
+
+/* phones and tablets: bottom bar in the thumb zone, one scrolling row, all sections */
+@media (max-width:1299px){
+ body{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+ html nav:not(.ftl){position:fixed;left:0;right:0;bottom:0;top:auto;z-index:60;border-bottom:0;border-top:1px solid var(--line);background:var(--card);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -8px 22px rgba(20,30,50,.10)}
+ @supports (backdrop-filter:blur(8px)){html nav:not(.ftl){background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
+ html nav .in#tabs{max-width:none;margin:0;padding:7px 10px 6px;gap:4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 22px),transparent)}
+ html nav #tabs>button{flex-direction:column;justify-content:center;gap:4px;min-width:72px;min-height:62px;padding:7px 8px 6px;border:1px solid transparent;border-radius:16px;background:transparent;color:var(--mut);font-size:.7rem;font-weight:700;line-height:1.1;scroll-snap-align:center}
+ html nav #tabs>button[aria-selected=true]{background:var(--sel,var(--bg));border-color:var(--line);color:var(--ink);box-shadow:inset 0 3px 0 var(--tc),0 2px 6px rgba(20,30,50,.10);padding-top:8px}
+ html nav #tabs>button:active{transform:translateY(1px) scale(.95);background:var(--bg)}
+ #updbar,#ackbar{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+ .lab-toast{bottom:calc(98px + env(safe-area-inset-bottom,0px))}
+}
+/* laptops and desktops: top row styled as real tabs */
+@media (min-width:1300px){
+ html nav:not(.ftl){border-bottom:1px solid var(--line)}
+ html nav .in#tabs{padding:8px 6px 0;gap:1px;-webkit-mask-image:none;mask-image:none;overflow-x:auto;scrollbar-width:none}
+ html nav #tabs>button .ti{width:26px;height:26px;padding:5px;border-radius:9px}
+ html nav #tabs>button{gap:6px;padding:9px 9px 10px;margin:0;border:1px solid transparent;border-bottom:0;border-radius:14px 14px 0 0;background:transparent;color:var(--mut);font-size:.88rem;font-weight:700}
+ html nav #tabs>button:hover{background:color-mix(in srgb,var(--tc) 8%,transparent);color:var(--ink)}
+ html nav #tabs>button[aria-selected=true]{background:var(--card);border-color:var(--line);color:var(--ink);box-shadow:inset 0 3px 0 var(--tc),0 -3px 10px rgba(20,30,50,.07);padding-top:11px;padding-bottom:12px;margin-top:-3px;margin-bottom:-1px;z-index:2;border-bottom:1px solid var(--card)}
+ html nav #tabs>button:active{transform:translateY(2px);box-shadow:inset 0 2px 5px rgba(0,0,0,.18)}
+}
+
+@media (min-width:1500px){html nav .in#tabs{max-width:1400px}html nav #tabs>button{padding:9px 13px 10px;gap:8px;font-size:.92rem}html nav #tabs>button .ti{width:28px;height:28px;padding:5px}}
+
+/* ===== quick-tools row v2: same tactile keys as the tabs; every tool is one tap away ===== */
+#labbar .lb{position:relative;border-radius:14px;border:1px solid var(--line);border-bottom-width:3px;background:var(--card);min-height:42px;transition:transform .09s ease,border-bottom-width .09s ease,background-color .15s ease;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#labbar .lb:active{transform:translateY(2px);border-bottom-width:1px}
+#labbar .lb-tool{--tc:#3d6fe3;gap:8px;padding:5px 12px 5px 6px;font-size:.84rem;font-weight:700;color:var(--ink);text-decoration:none;border-bottom-color:var(--tc)}
+#labbar .lb-tool .mt-i{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:10px;font-size:1.05rem;background:color-mix(in srgb,var(--tc) 18%,var(--card));box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+#labbar .lb-tool .lb-tl{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#labbar .lb-more{border-bottom-color:var(--acc)}
+#labbar .lb-more b{display:inline!important}
+@media (max-width:1299px){#labbar{padding-right:14px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}}
+@media (min-width:1000px){#labbar{flex-wrap:wrap;overflow:visible;row-gap:8px}}
+@media (prefers-reduced-motion:reduce){#labbar .lb{transition:none}}
 </style>
 <script id="tcs-lang">
 /* Hindi interface: swaps known interface words for Hindi. Questions, answers and explanations stay in English. */
@@ -2446,6 +2500,12 @@ function ev(n){var t=0;(function go(){try{if(window.goatcounter&&window.goatcoun
 window.addEventListener("appinstalled",function(){ev("install")});
 try{if((window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone)ev("opened-as-app")}catch(e){}
 })();
+
+(function(){var t=document.getElementById("tabs");if(!t)return;
+t.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest("button");if(b&&navigator.vibrate){try{navigator.vibrate(8)}catch(_){}}},{passive:true});
+function keep(){var a=t.querySelector("[aria-selected=true]");if(a&&a.scrollIntoView&&t.scrollWidth>t.clientWidth+2){try{a.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})}catch(_){}}}
+try{new MutationObserver(keep).observe(t,{attributes:true,attributeFilter:["aria-selected"],subtree:true})}catch(_){}
+setTimeout(keep,300)})();
 </script>
 </body>
 </html>
