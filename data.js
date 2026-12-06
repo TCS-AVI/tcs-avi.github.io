@@ -1,7 +1,291 @@
 window.CA_DATA = {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d9247fc7bc8",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A father is 2 times as old as his son. The sum of their ages is 36 years. The son's age is:",
+   "options": [
+    "12",
+    "10",
+    "16",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "Let son = x: x + 2x = 36 so x = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d207c22ce4c",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 500 and sells it at a loss of 12%. The selling price (in Rs) is:",
+   "options": [
+    "220",
+    "440",
+    "550",
+    "352"
+   ],
+   "answer": 1,
+   "explain": "SP = 500 x 88/100 = 440.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3b43b43b06",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boat goes at 8 km/h in still water. If the stream speed is 2 km/h, its upstream speed (km/h) is:",
+   "options": [
+    "4",
+    "10",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "Upstream = 8 - 2 = 6 km/h.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "df374eba50f",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 21 and 27 is:",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "HCF(21,27) = 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfe540ecbc1",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 157 is divided by 5?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "157 = 5 x 31 + 2.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5a962eef87",
+   "date": "2026-12-07",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 10% simple interest per annum, a sum earns Rs 1200 in 3 years. The sum (in Rs) is:",
+   "options": [
+    "5000",
+    "4400",
+    "4000",
+    "3600"
+   ],
+   "answer": 2,
+   "explain": "P = I x 100/(r x t) = 1200 x 100/(10 x 3) = 4000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d921b316ca4",
+   "date": "2026-12-07",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 43, Mohit is 6th from the top and Sam is 4th from the bottom. How many students are between them?",
+   "options": [
+    "35",
+    "34",
+    "31",
+    "33"
+   ],
+   "answer": 3,
+   "explain": "Between = 43 - (6 + 4) = 33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2bd902eac4",
+   "date": "2026-12-07",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Complete the series: 6, 9, 13, 18, 24, ?",
+   "options": [
+    "30",
+    "32",
+    "37",
+    "31"
+   ],
+   "answer": 3,
+   "explain": "Differences are 3, 4, 5, 6 (rising by 1); next difference 7, so 31.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d60adf6a96c",
+   "date": "2026-12-07",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next term: 8, 27, 64, 125, 216, ?",
+   "options": [
+    "316",
+    "343",
+    "370",
+    "352"
+   ],
+   "answer": 1,
+   "explain": "Cubes of consecutive numbers; next is 7^3 = 343.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dbe7386b826",
+   "date": "2026-12-07",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who is 'My sister's daughter' to the speaker?",
+   "options": [
+    "Niece",
+    "Maternal aunt",
+    "Maternal uncle",
+    "Nephew"
+   ],
+   "answer": 0,
+   "explain": "My sister's daughter is the speaker's niece.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a5a2eca936b",
+   "date": "2026-12-07",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which river originates from the Amarkantak plateau?",
+   "options": [
+    "Kaveri",
+    "Brahmaputra",
+    "Godavari",
+    "Narmada"
+   ],
+   "answer": 3,
+   "explain": "The Narmada River rises at Amarkantak in Madhya Pradesh and flows westward into the Arabian Sea.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a543098c161",
+   "date": "2026-12-07",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Equality before law is guaranteed under which article of the Indian Constitution?",
+   "options": [
+    "Article 19",
+    "Article 32",
+    "Article 14",
+    "Article 21"
+   ],
+   "answer": 2,
+   "explain": "Article 14 of the Constitution provides that the State shall not deny any person equality before the law.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "db6e6cf0ff9",
    "date": "2026-12-06",
@@ -667,6 +951,235 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaf31c16ebd",
+   "date": "2026-12-06",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Where did the National Commission for Scheduled Castes organize the commemoration of the 71st Mahaparinirvan Diwas of Babasaheb Dr. B.R. Ambedkar?",
+   "options": [
+    "Symbiosis Law School, Nagpur",
+    "National Law School, Bengaluru",
+    "Faculty of Law, Delhi University",
+    "ILC Law College, Pune"
+   ],
+   "answer": 0,
+   "explain": "The National Commission for Scheduled Castes commemorated the 71st Mahaparinirvan Diwas of Babasaheb Dr. B.R. Ambedkar at Symbiosis Law School in Nagpur. No other venue was mentioned for this event.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346368",
+   "verified": false,
+   "why": [
+    "Symbiosis Law School, Nagpur was the venue mentioned in the headline.",
+    "Bengaluru was not mentioned in the headline.",
+    "Delhi University was not mentioned in the headline.",
+    "Pune was not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aafb1cc6d62",
+   "date": "2026-12-06",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "From which city did the Ministry of Civil Aviation launch hub-and-spoke international flight services?",
+   "options": [
+    "Kolkata",
+    "Guwahati",
+    "Agartala",
+    "Imphal"
+   ],
+   "answer": 1,
+   "explain": "The Ministry of Civil Aviation commenced hub-and-spoke international flight operations from Guwahati. This initiative directly connects the region internationally via the hub-and-spoke model.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346350",
+   "verified": false,
+   "why": [
+    "Kolkata is incorrect as the headline specifies Guwahati.",
+    "Guwahati is the exact city specified in the headline.",
+    "Agartala is not mentioned in the headline.",
+    "Imphal is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a5edca2d509",
+   "date": "2026-12-06",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Where was the 61st All India Conference of Directors General and Inspectors General of Police held under the chairmanship of Prime Minister Narendra Modi?",
+   "options": [
+    "Hyderabad",
+    "Tirupati",
+    "Visakhapatnam",
+    "Amaravati"
+   ],
+   "answer": 1,
+   "explain": "Prime Minister Narendra Modi chaired the 61st All India Conference of Directors General of Police / Inspectors General of Police held in Tirupati on 5-6 December. Tirupati served as the official venue for this 61st edition.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346345",
+   "verified": false,
+   "why": [
+    "Hyderabad is not the location specified in the headline.",
+    "Tirupati is the exact venue mentioned in the headline.",
+    "Visakhapatnam was not mentioned in the headline.",
+    "Amaravati was not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a63c13d513a",
+   "date": "2026-12-06",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "The sacred 'Deepathoon', which the Prime Minister had an aerial darshan of, is situated atop which hill in Madurai?",
+   "options": [
+    "Annamalai hill",
+    "Thirupparankundram hill",
+    "Palani hill",
+    "Marudhamalai hill"
+   ],
+   "answer": 1,
+   "explain": "The Prime Minister shared his aerial darshan of the sacred Deepathoon situated atop the Thirupparankundram hill in Madurai. Thirupparankundram hill is explicitly mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346343",
+   "verified": false,
+   "why": [
+    "Annamalai hill is not mentioned in the headline.",
+    "Thirupparankundram hill is the location specified in the headline.",
+    "Palani hill is not mentioned in the headline.",
+    "Marudhamalai hill is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "adc1a9ec8d7",
+   "date": "2026-12-06",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Consider the following statements:\n1. Union Minister of Textiles Shri Giriraj Singh visited the 'Bharat Tex 2027' pavilion.\n2. The pavilion was set up at the 'International Textile Machinery Exhibition (ITME) 2026'.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Minister of Textiles Shri Giriraj Singh visited the 'Bharat Tex 2027' pavilion at the 'International Textile Machinery Exhibition (ITME) 2026'. Both statements correctly represent the facts mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346348",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but statement 2 is also correct.",
+    "Statement 2 is correct, but statement 1 is also correct.",
+    "Both statements 1 and 2 accurately align with the headline.",
+    "Neither is incorrect because both statements are supported by the headline."
+   ]
+  },
+  {
+   "id": "ab6e3e40719",
+   "date": "2026-12-06",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "On which date was the Khelo India National Conclave for sports academies scheduled to be organized?",
+   "options": [
+    "6 December",
+    "7 December",
+    "8 December",
+    "9 December"
+   ],
+   "answer": 2,
+   "explain": "The headline clearly mentions that the Khelo India National Conclave for sports academies is scheduled to take place on 8 December.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346264",
+   "verified": false,
+   "why": [
+    "6 December is not the date mentioned in the headline.",
+    "7 December is not the date mentioned in the headline.",
+    "8 December is the exact date given in the headline.",
+    "9 December is not the date mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a87ffc2730a",
+   "date": "2026-12-06",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Which organization was awarded the 'ET Infra Leadership Award 2026' for converting industrial waste into world-class infrastructure?",
+   "options": [
+    "CSIR-CRRI",
+    "CSIR-CBRI",
+    "NHAI",
+    "CSIR-NEERI"
+   ],
+   "answer": 0,
+   "explain": "CSIR-CRRI was honoured with the ET Infra Leadership Award 2026. The award recognized its work in developing world-class infrastructure from industrial waste.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346235",
+   "verified": false,
+   "why": [
+    "CSIR-CRRI is the specific institute named in the headline.",
+    "CSIR-CBRI is not mentioned in the headline.",
+    "NHAI is not mentioned in the headline.",
+    "CSIR-NEERI is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aa81cf4eb94",
+   "date": "2026-12-06",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "Which event is scheduled to be inaugurated by the Prime Minister on 7 December?",
+   "options": [
+    "The India Biennale '26",
+    "Kashi Tamil Sangamam 5.0",
+    "Bharat Tex 2027",
+    "ITME 2026"
+   ],
+   "answer": 0,
+   "explain": "According to the official release, the Prime Minister will inaugurate 'The India Biennale '26' on 7 December.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346238",
+   "verified": false,
+   "why": [
+    "The India Biennale '26 is the event to be inaugurated on 7 December as stated in the headline.",
+    "Kashi Tamil Sangamam 5.0 was already underway and not inaugurated on this date.",
+    "Bharat Tex 2027 was a pavilion visited by the Textiles Minister, not the event being inaugurated by the PM on 7 December.",
+    "ITME 2026 is the textile machinery exhibition, not the event inaugurated by the PM on 7 December."
+   ]
   },
   {
    "id": "dc4a4b873ec",
@@ -11807,7 +12320,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-06",
- "subjects_on": "2026-12-06",
- "subjects_n": 19
+ "drafted_on": "2026-12-07",
+ "subjects_on": "2026-12-07",
+ "subjects_n": 2
 };
