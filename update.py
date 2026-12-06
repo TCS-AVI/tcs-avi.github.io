@@ -154,7 +154,7 @@ def collect_updates():
 
 def _post(url, headers, payload, timeout=120):
     req = urllib.request.Request(url, data=json.dumps(payload).encode(),
-                                 headers={"content-type": "application/json", **headers})
+                                 headers={"content-type": "application/json", "accept": "application/json", **UA, **headers})
     try:
         return json.loads(urllib.request.urlopen(req, timeout=timeout).read())
     except urllib.error.HTTPError as e:
