@@ -1631,7 +1631,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.63",KEY="ed_ver",later="";
+var VER="2026.12.64",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2479,6 +2479,24 @@ html nav #tabs>button[aria-selected=true] .ti{animation:tabpop .34s cubic-bezier
  footer.ft .ftl a,footer.ft .ftl a.wide{display:flex;break-inside:avoid;min-height:44px;margin:0 0 2px;padding:4px 8px;border:0;border-radius:12px;background:none;font-size:.92rem;font-weight:600;color:var(--ink);box-shadow:none}
  footer.ft .ftl a:hover{background:var(--acc2,rgba(60,90,200,.08));color:var(--acc)}
  footer.ft .ftl a .fi{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:1.05rem}
+}
+
+/* phone top area v2: less clutter */
+@media (max-width:599px){
+ #tcs-open{padding-top:6px}
+ #tcs-open span{white-space:nowrap;font-size:.74rem;padding:4px 10px;gap:5px}
+ #topact{top:9px;gap:4px}#topact .ta{width:36px;height:36px;font-size:.92rem}
+ #a11y-btn{top:10px;width:34px;height:34px;right:10px}
+ header{padding:14px 14px 2px;column-gap:10px}
+ header img{width:42px;height:42px}
+ .brand{font-size:1.12rem!important}.betatag{font-size:.58rem;padding:0 6px}
+ .sub{font-size:.8rem}
+ #install{margin:4px 0 2px!important;padding:3px 12px!important;font-size:.8rem!important;min-height:34px!important}
+ #labbar{padding:4px 14px 2px;gap:6px}
+ #labbar .lb{min-height:38px;font-size:.8rem}
+ #labbar .lb-tool{padding:3px 10px 3px 4px;font-size:.8rem}
+ #labbar .lb-tool .mt-i{width:26px;height:26px;font-size:.95rem}
+ .hn{margin-bottom:8px}.hn p{padding:8px 12px;font-size:.86rem}
 }
 </style>
 <script id="tcs-lang">
