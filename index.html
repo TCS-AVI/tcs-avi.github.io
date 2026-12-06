@@ -854,9 +854,23 @@ function labBar(){var nav=document.querySelector("nav");if(!nav)return;var bar=d
  if(dl){var st=dlStage(dl,Date.now()),days=Math.max(0,Math.ceil((dlEnd(dl)-Date.now())/864e5));var c=el("button",{class:"lb lb-dl "+st.c,type:"button","aria-label":"Next deadline: "+dl.name+", "+days+" days left"},[]);c.innerHTML='<span aria-hidden="true">'+st.i+'</span>';c.appendChild(el("b",{},[dl.name.slice(0,16)+": "+days+"d"]));c.onclick=function(){state.tab="today";render();window.scrollTo(0,0)};bar.appendChild(c)}
  if(FT.run)bar.appendChild(tb("lb-ft on","Focus timer",'<span aria-hidden="true">⏱️</span><b data-ft="t">'+ftFmt(FT.left)+'</b>',function(){openSheet("Focus timer",timerBody())}));
  var more=el("button",{class:"lb lb-more",type:"button","aria-label":"More tools","aria-haspopup":"dialog"},[]);more.innerHTML='<span aria-hidden="true">⋯</span><b>More</b>'+(lab.seen!==VERNOW?'<i class="lb-dot" aria-hidden="true"></i>':'');var PAL=["#3d6fe3","#f2711c","#2ea34f","#e0529c","#8b5cf6","#0aa3c7","#d9a000","#e5484d"],SKIP=/(Book an appointment|Call us|Get directions)/;
- try{openMoreTools(true).forEach(function(o,i){var lab0=(o.textContent||"").replace(/\s+/g," ").trim();if(SKIP.test(lab0))return;o.className="lb lb-tool";o.style.setProperty("--tc",PAL[i%PAL.length]);var sp=o.querySelectorAll("span");if(sp[1]){sp[1].className="lb-tl"}bar.appendChild(o)})}catch(e){}
+ try{var PRI=["Search all","Calculator","Focus timer","Saved","Daily study","Dark mode","Light mode","Exam count"];openMoreTools(true).sort(function(x,y){function r(o){var t=o.textContent||"",k=PRI.findIndex(function(z){return t.indexOf(z)>-1});return k<0?99:k}return r(x)-r(y)}).forEach(function(o,i){var lab0=(o.textContent||"").replace(/\s+/g," ").trim();if(SKIP.test(lab0))return;o.className="lb lb-tool";o.style.setProperty("--tc",PAL[i%PAL.length]);var sp=o.querySelectorAll("span");if(sp[1]){sp[1].className="lb-tl"}bar.appendChild(o)})}catch(e){}
  more.querySelector("b").textContent="All tools";more.onclick=function(){openMoreTools()};bar.insertBefore(more,bar.firstChild===null?null:bar.querySelector(".lb-tool"));
+ labFit(bar);requestAnimationFrame(function(){labFit(bar)});try{document.fonts&&document.fonts.ready.then(function(){labFit(bar)})}catch(e){}
 }
+var LBOPEN=false,LBRZ=0;
+function labFit(bar){var old=bar.querySelector(".lb-exp");if(old)old.remove();var all=[].slice.call(bar.children);all.forEach(function(c){c.classList.remove("lb-hide")});
+ if(window.innerWidth<1000)return;
+ var tg=el("button",{class:"lb lb-exp",type:"button","aria-expanded":LBOPEN?"true":"false"},[]);bar.appendChild(tg);
+ tg.onclick=function(){LBOPEN=!LBOPEN;labFit(bar)};
+ var tools=all.filter(function(c){return c.classList.contains("lb-tool")});
+ var top0=all[0].offsetTop,hidden=0;
+ if(LBOPEN){tg.innerHTML='<b>Show fewer</b><span aria-hidden="true">▴</span>';return}
+ function lab(){tg.innerHTML='<b>+'+hidden+' more</b><span aria-hidden="true">▾</span>';tg.setAttribute("aria-label","Show "+hidden+" more tools")}
+ lab();var i=tools.length-1,guard=40;
+ while(guard-->0&&(tg.offsetTop>top0+14||all.some(function(c){return c!==tg&&!c.classList.contains("lb-hide")&&c.offsetTop>top0+14}))&&i>=0){tools[i].classList.add("lb-hide");hidden++;i--;lab()}
+ if(!hidden)tg.remove()}
+if(!window.__lbrz){window.__lbrz=1;[300,900,2000].forEach(function(t){setTimeout(function(){var b=document.getElementById("labbar");if(b)labFit(b)},t)});window.addEventListener("resize",function(){clearTimeout(LBRZ);LBRZ=setTimeout(function(){var b=document.getElementById("labbar");if(b)labFit(b)},150)})}
 function openMoreTools(dry){var items=[],body=el("div",{class:"mt-g"}),mode=document.documentElement.getAttribute("data-mode")==="dark";
  function item(ic,label,fn,href){var o=href?el("a",{class:"mt",href:href,target:href.indexOf("tel:")===0?"_self":"_blank",rel:"noopener noreferrer"},[]):el("button",{class:"mt",type:"button"},[]);o.appendChild(el("span",{class:"mt-i","aria-hidden":"true"},[ic]));o.appendChild(el("span",{},[label]));if(fn)o.onclick=fn;body.appendChild(o);items.push(o)}
  item("📅","Book an appointment",function(){openBooking()});
@@ -1617,7 +1631,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.61",KEY="ed_ver",later="";
+var VER="2026.12.62",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2452,6 +2466,9 @@ html nav #tabs>button[aria-selected=true] .ti{animation:tabpop .34s cubic-bezier
 #labbar .lb-more b{display:inline!important}
 @media (max-width:1299px){#labbar{padding-right:14px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}}
 @media (min-width:1000px){#labbar{flex-wrap:wrap;overflow:visible;row-gap:8px}}
+#labbar .lb-hide{display:none!important}
+#labbar .lb-exp{gap:6px;padding:5px 14px;font-size:.84rem;font-weight:700;color:var(--ink);border-bottom-color:var(--acc);margin-left:auto}
+@media (max-width:999px){#labbar .lb-exp{display:none}}
 @media (prefers-reduced-motion:reduce){#labbar .lb{transition:none}}
 </style>
 <script id="tcs-lang">
