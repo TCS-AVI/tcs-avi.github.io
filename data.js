@@ -243,6 +243,432 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a12b4933400",
+   "date": "2026-12-06",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "In a code language, if CAT is written as 3120, then DOG is written as:",
+   "options": [
+    "41570",
+    "41577",
+    "4157",
+    "415"
+   ],
+   "answer": 2,
+   "explain": "Each letter is replaced by its alphabetical position and the numbers are concatenated: D=4, O=15, G=7 → 4157.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2fb24d972a",
+   "date": "2026-12-06",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the value of (7² − 5²)?",
+   "options": [
+    "24",
+    "124",
+    "30",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "7² = 49 and 5² = 25; 49 − 25 = 24.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac485ce1db3",
+   "date": "2026-12-06",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which article of the Indian Constitution guarantees the Right to Education?",
+   "options": [
+    "Article 32",
+    "Article 14",
+    "Article 19(1)(g)",
+    "Article 21A"
+   ],
+   "answer": 3,
+   "explain": "Article 21A, added by the 86th Amendment in 2002, makes free and compulsory education a fundamental right for children aged 6-14.",
+   "topic": "Polity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4ba369affd",
+   "date": "2026-12-06",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "In which city was the Indian National Congress founded in 1885?",
+   "options": [
+    "Calcutta",
+    "Bombay",
+    "Delhi",
+    "Madras"
+   ],
+   "answer": 1,
+   "explain": "The INC was established on 28 December 1885 at a meeting of 72 delegates in Bombay (now Mumbai).",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a471ba2289f",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The electric field produced by an infinitely large uniformly charged plane sheet is",
+   "options": [
+    "σ/ε0 away from the sheet",
+    "σ/2ε0 away from the sheet",
+    "σ/2ε0 towards the sheet",
+    "σ/ε0 towards the sheet"
+   ],
+   "answer": 1,
+   "explain": "For an infinite charged plane, the field magnitude is σ/2ε0 and points away from the sheet if the charge is positive.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a33282755ec",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A resistor of 5 Ω carries a current of 2 A. What is the potential difference across it?",
+   "options": [
+    "10 V",
+    "20 V",
+    "5 V",
+    "2.5 V"
+   ],
+   "answer": 0,
+   "explain": "Ohm’s law gives V = I R = 2 A × 5 Ω = 10 V.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4ff040e1f9",
+   "date": "2026-12-06",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following reactions is a redox reaction?",
+   "options": [
+    "HCl + NaOH → NaCl + H2O",
+    "CaCO3 → CaO + CO2",
+    "Zn + CuSO4 → ZnSO4 + Cu",
+    "NaCl + AgNO3 → NaNO3 + AgCl"
+   ],
+   "answer": 2,
+   "explain": "In this reaction Zn is oxidized from 0 to +2 and Cu²⁺ is reduced to Cu, indicating a transfer of electrons.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a63d22b62e8",
+   "date": "2026-12-06",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A 0.01 M solution of HCl has a pH approximately:",
+   "options": [
+    "pH = 4",
+    "pH = 5 (approx)",
+    "pH = 2",
+    "pH = 3"
+   ],
+   "answer": 2,
+   "explain": "pH = –log[H⁺] = –log(0.01) = 2, so the solution is strongly acidic.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6e0579626a",
+   "date": "2026-12-06",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, 1872, which of the following best defines \"consideration\"?",
+   "options": [
+    "A lawful object of the agreement.",
+    "An offer made in writing to the other party.",
+    "Any act, forbearance or promise moving the parties.",
+    "A written document signed by both parties."
+   ],
+   "answer": 2,
+   "explain": "Consideration is defined as an act, forbearance, or promise that moves the parties to a contract.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afa74f70594",
+   "date": "2026-12-06",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Consumer Protection Act, 2019, within what period must a consumer file a complaint for deficiency in services?",
+   "options": [
+    "Within six months from the date of purchase receipt.",
+    "Within two years from the date of the cause of action.",
+    "Within one year from the date the service was rendered.",
+    "Within three years from the date the consumer became aware."
+   ],
+   "answer": 1,
+   "explain": "The CPA 2019 provides a two‑year limitation period for filing complaints regarding deficiency of service.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab123f644c0",
+   "date": "2026-12-06",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Right to Information Act, which of the following is NOT a valid ground for refusing information?",
+   "options": [
+    "Information that would affect the sovereignty and integrity of India.",
+    "Information that is already in the public domain.",
+    "Information that is exempt under the Official Secrets Act.",
+    "Information that concerns the personal privacy of a third person."
+   ],
+   "answer": 1,
+   "explain": "Information already in the public domain cannot be denied under any exemption clause.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a04bb22d771",
+   "date": "2026-12-06",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Find the next number in the series: 2, 6, 12, 20, ?",
+   "options": [
+    "30",
+    "34",
+    "28",
+    "32"
+   ],
+   "answer": 0,
+   "explain": "The nth term is n × (n + 1). For n = 5, the term is 5 × 6 = 30.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4078f396ec",
+   "date": "2026-12-06",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "A sum of Rs. 1500 is lent at 8% per annum simple interest. What will be the amount after 3 years?",
+   "options": [
+    "Rs. 2060",
+    "Rs. 1760",
+    "Rs. 1860",
+    "Rs. 1960"
+   ],
+   "answer": 2,
+   "explain": "Simple interest = 1500 × 8 × 3 / 100 = 360; amount = 1500 + 360 = 1860.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9044bfd633",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross between two heterozygotes (AaBb × AaBb), what fraction of the offspring will be homozygous recessive for both traits?",
+   "options": [
+    "9/16",
+    "1/16",
+    "12/16",
+    "3/16"
+   ],
+   "answer": 1,
+   "explain": "The probability of obtaining aa is 1/4 and bb is 1/4; multiplying gives 1/16 of the progeny homozygous recessive for both genes.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6938f495ec",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which hormone shows a surge immediately before ovulation in the menstrual cycle?",
+   "options": [
+    "PRL",
+    "GH",
+    "FSH",
+    "LH"
+   ],
+   "answer": 3,
+   "explain": "A rapid rise in luteinizing hormone (LH) triggers the release of the mature oocyte from the follicle.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acc6715f6aa",
+   "date": "2026-12-06",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which statutory body is mandated to grant recognition to teacher education institutions in India?",
+   "options": [
+    "All India Council for Technical Education (AICTE)",
+    "University Grants Commission (UGC)",
+    "National Assessment and Accreditation Council (NAAC)",
+    "National Council for Teacher Education (NCTE)"
+   ],
+   "answer": 3,
+   "explain": "The NCTE, established under the NCTE Act 1993, is the apex body that recognises and regulates teacher education programmes in the country.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a49ec8ef12e",
+   "date": "2026-12-06",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "The Right to Education Act, 2009 guarantees free and compulsory education to children of which age group?",
+   "options": [
+    "6‑14 years",
+    "3‑6 years",
+    "12‑16 years",
+    "9‑18 years"
+   ],
+   "answer": 0,
+   "explain": "RTE Act 2009 makes education free and compulsory for all children aged six to fourteen years.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a711264f091",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the standard enthalpy of formation (ΔH°f) of carbon dioxide gas at 298 K?",
+   "options": [
+    "-200.0 kJ mol⁻¹",
+    "-393.5 kJ mol⁻¹",
+    "-241.8 kJ mol⁻¹",
+    "-285.8 kJ mol⁻¹"
+   ],
+   "answer": 1,
+   "explain": "The standard enthalpy of formation of CO₂(g) is –393.5 kJ mol⁻¹, the energy released when one mole of CO₂ forms from its elements in their standard states.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a82000af768",
+   "date": "2026-12-06",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the dichromate ion (Cr₂O₇²⁻), what is the oxidation state of each chromium atom?",
+   "options": [
+    "+3",
+    "+2",
+    "+6",
+    "+4"
+   ],
+   "answer": 2,
+   "explain": "Let the oxidation state of Cr be x. The total charge is 2x + 7(–2) = –2, giving x = +6.",
+   "topic": "Inorganic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "dc4a4b873ec",
    "date": "2026-12-05",
    "subject": "Quant",
@@ -11383,5 +11809,5 @@ window.CA_DATA = {
  "news": [],
  "drafted_on": "2026-12-06",
  "subjects_on": "2026-12-06",
- "subjects_n": 0
+ "subjects_n": 19
 };
