@@ -1650,7 +1650,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.67",KEY="ed_ver",later="";
+var VER="2026.12.68",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2576,6 +2576,17 @@ details.lgd[open]>summary::after{content:"\2212"}details.lgd>p{padding:0 16px}de
  header #install-btn{grid-column:3;grid-row:1/3;justify-self:start;margin:0 0 0 18px!important}
  header{padding-top:10px;padding-bottom:4px}
 }
+
+/* print watermark */
+#wm{display:none}
+@media print{
+ html,body{background:#fff!important}
+ body{padding-bottom:0!important}
+ nav:not(.ftl),#labbar,#topact,#a11y-btn,#tcs-open,#install-btn,#install,.lab-toast,#updbar,#ackbar,#ftog,#splash{display:none!important}
+ #wm{display:block!important;position:fixed;left:-30%;top:-20%;width:160%;height:150%;transform:rotate(-30deg);overflow:hidden;z-index:2147483647;pointer-events:none}
+ #wm span{display:block;white-space:nowrap;font:700 17px/70px system-ui,Arial,sans-serif;color:rgba(25,45,120,.17)}
+ body::after{content:attr(data-pd);position:fixed;left:0;right:0;bottom:0;padding:4px 10px;text-align:center;font:11px system-ui,Arial,sans-serif;color:#333;background:#fff;border-top:1px solid #bbb;z-index:2147483647}
+}
 </style>
 <script id="tcs-lang">
 /* Hindi interface: swaps known interface words for Hindi. Questions, answers and explanations stay in English. */
@@ -2635,6 +2646,9 @@ var b=document.createElement("button");b.id="ftog";b.type="button";b.setAttribut
 b.innerHTML='<span>Contact &amp; help</span><span aria-hidden="true">\u25BE</span>';
 b.onclick=function(){var o=f.classList.toggle("ft-open");b.setAttribute("aria-expanded",o?"true":"false")};
 f.insertBefore(b,n)})();
+
+(function(){if(document.getElementById("wm"))return;var w=document.createElement("div");w.id="wm";w.setAttribute("aria-hidden","true");var t="The Computer Services \u00b7 tcs-avi.github.io",ln=[t,t,t,t,t].join("      ");for(var i=0;i<16;i++){var s=document.createElement("span");s.textContent=ln;w.appendChild(s)}document.body.appendChild(w)})();
+window.addEventListener("beforeprint",function(){try{document.body.setAttribute("data-pd","The Computer Services \u00b7 tcs-avi.github.io \u00b7 Free study aid, not for sale or redistribution \u00b7 Printed "+new Date().toLocaleString("en-IN"))}catch(e){}});
 </script>
 </body>
 </html>
