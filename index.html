@@ -1631,7 +1631,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.62",KEY="ed_ver",later="";
+var VER="2026.12.63",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -2470,6 +2470,16 @@ html nav #tabs>button[aria-selected=true] .ti{animation:tabpop .34s cubic-bezier
 #labbar .lb-exp{gap:6px;padding:5px 14px;font-size:.84rem;font-weight:700;color:var(--ink);border-bottom-color:var(--acc);margin-left:auto}
 @media (max-width:999px){#labbar .lb-exp{display:none}}
 @media (prefers-reduced-motion:reduce){#labbar .lb{transition:none}}
+
+/* footer v2: three tidy columns on wider screens */
+@media (min-width:760px){
+ footer.ft nav.ftl{display:block;column-count:3;column-gap:48px;background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:6px 0 0;margin:18px 0 10px;position:static}
+ footer.ft .ftl .ftg{display:block;break-before:column;break-after:avoid;margin:0 0 8px;padding:0 0 8px;border-bottom:2px solid var(--line);font-size:.95rem;font-weight:800;color:var(--ink);opacity:1}
+ footer.ft .ftl .ftg:first-child{break-before:auto}
+ footer.ft .ftl a,footer.ft .ftl a.wide{display:flex;break-inside:avoid;min-height:44px;margin:0 0 2px;padding:4px 8px;border:0;border-radius:12px;background:none;font-size:.92rem;font-weight:600;color:var(--ink);box-shadow:none}
+ footer.ft .ftl a:hover{background:var(--acc2,rgba(60,90,200,.08));color:var(--acc)}
+ footer.ft .ftl a .fi{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:1.05rem}
+}
 </style>
 <script id="tcs-lang">
 /* Hindi interface: swaps known interface words for Hindi. Questions, answers and explanations stay in English. */
