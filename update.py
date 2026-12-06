@@ -161,6 +161,30 @@ def _post(url, headers, payload, timeout=120):
         raise RuntimeError("HTTP %s from %s: %s" % (e.code, url.split("?")[0], e.read()[:300].decode("utf-8", "replace")))
 
 
+_GROQ_M = []
+
+
+def groq_models(key):
+    """Ask Groq which chat models this key can use, best first (names change over time)."""
+    if _GROQ_M:
+        return _GROQ_M
+    pref = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b",
+            "qwen/qwen3-32b", "llama-3.1-8b-instant"]
+    try:
+        req = urllib.request.Request("https://api.groq.com/openai/v1/models",
+                                     headers={**UA, "authorization": "Bearer " + key})
+        ids = [m["id"] for m in json.loads(urllib.request.urlopen(req, timeout=30).read())["data"]]
+    except Exception as e:
+        print("[warn] could not list Groq models: %s" % str(e)[:120], file=sys.stderr)
+        ids = []
+    bad = ("whisper", "guard", "tts", "playai", "distil", "compound", "orpheus", "safeguard")
+    ok = [i for i in ids if not any(b in i.lower() for b in bad)]
+    out = [p for p in pref if p in ok] + [i for i in ok if i not in pref]
+    _GROQ_M.extend(out or pref)
+    print("[info] Groq models available: " + ", ".join(_GROQ_M[:6]))
+    return _GROQ_M
+
+
 def gemini_models(key):
     """Ask Google which models this key can use, newest free-friendly 'flash' models first."""
     names, token = [], None
@@ -213,12 +237,23 @@ def call_llm(prompt):
                 print(f"[warn] Gemini model {model} failed: {e}", file=sys.stderr)
         raise last or RuntimeError("no Gemini model available")
     if os.environ.get("GROQ_API_KEY"):
-        model = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
-        r = _post("https://api.groq.com/openai/v1/chat/completions",
-                  {"authorization": "Bearer " + os.environ["GROQ_API_KEY"]},
-                  {"model": model, "temperature": 0.3,
-                   "messages": [{"role": "user", "content": prompt}]})
-        return r["choices"][0]["message"]["content"]
+        key = os.environ["GROQ_API_KEY"]
+        cands = [os.environ["GROQ_MODEL"]] if os.environ.get("GROQ_MODEL") else groq_models(key)
+        last = None
+        for model in cands[:4]:
+            try:
+                r = _post("https://api.groq.com/openai/v1/chat/completions",
+                          {"authorization": "Bearer " + key},
+                          {"model": model, "temperature": 0.3,
+                           "messages": [{"role": "user", "content": prompt}]})
+                print("[info] drafted with Groq model " + model)
+                return r["choices"][0]["message"]["content"]
+            except Exception as e:
+                last = e
+                print("[warn] Groq model %s failed: %s" % (model, str(e)[:160]), file=sys.stderr)
+                if "HTTP 429" in str(e) or "HTTP 401" in str(e):
+                    break
+        raise last or RuntimeError("no Groq model available")
     if os.environ.get("ANTHROPIC_API_KEY"):
         model = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-5")
         r = _post("https://api.anthropic.com/v1/messages",
