@@ -1,5 +1,52 @@
 [
 {
+"d": "2026-12-08",
+"g": "University",
+"n": "Univ. of Kashmir",
+"t": "Admission Forms for PG 3rd and 4th Semester Programmes (Distance Mode)",
+"h": "https://egov.uok.edu.in/eservices/ddeadmissions/preloginpg/MAPrivateForm_3_4.aspx",
+"urgent": false,
+"dates": []
+},
+{
+"d": "2026-12-08",
+"g": "University",
+"n": "Univ. of Kashmir",
+"t": "Notification regarding Declaration of Result and Shortlisting of Candidates for Document Verification for the Post of Junior Accounts Assistant (Advertisement Notice No. 08 of 2026); Dated: 7-12-2026",
+"h": "https://www.kashmiruniversity.net/events/11248.pdf",
+"urgent": true,
+"dates": [
+"2026-12-07"
+]
+},
+{
+"d": "2026-12-08",
+"g": "Central",
+"n": "IBPS",
+"t": "Capacity Building Training for Interviewing Skills, Conduct of Group Discussions",
+"h": "https://www.ibps.in/services/",
+"urgent": false,
+"dates": []
+},
+{
+"d": "2026-12-08",
+"g": "Central",
+"n": "IBPS",
+"t": "Personnel Selection Services for Recruitment, Promotion and Placement",
+"h": "https://www.ibps.in/services/",
+"urgent": false,
+"dates": []
+},
+{
+"d": "2026-12-08",
+"g": "Central",
+"n": "IBPS",
+"t": "RECRUITMENT EXAMS",
+"h": "https://www.ibps.in/recruitment/",
+"urgent": false,
+"dates": []
+},
+{
 "d": "2026-12-07",
 "g": "University",
 "n": "Univ. of Kashmir",
