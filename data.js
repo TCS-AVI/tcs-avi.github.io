@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "db7c99a3aab",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 10 cm and height 9 cm is (sq cm):",
+   "options": [
+    "44",
+    "46",
+    "43",
+    "45"
+   ],
+   "answer": 3,
+   "explain": "Area = 1/2 x 10 x 9 = 45.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da443460b95",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (10 + 5) x 4",
+   "options": [
+    "60",
+    "64",
+    "56",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "(15) x 4 = 60.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d464830d48a",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Each interior angle of a regular polygon with 10 sides is (degrees):",
+   "options": [
+    "158",
+    "72",
+    "144",
+    "180"
+   ],
+   "answer": 2,
+   "explain": "(n-2) x 180/n = 144.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddea2ce7647",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two angles of a triangle are 36 degrees and 50 degrees. The third angle is:",
+   "options": [
+    "84 degrees",
+    "94 degrees",
+    "104 degrees",
+    "114 degrees"
+   ],
+   "answer": 1,
+   "explain": "180 - 36 - 50 = 94.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1a37ab6611",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 900 at a profit of 50%. The cost price (in Rs) is:",
+   "options": [
+    "540",
+    "660",
+    "600",
+    "480"
+   ],
+   "answer": 2,
+   "explain": "CP = 900 x 100/150 = 600.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfe38714564",
+   "date": "2026-12-08",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a circle of radius 7 cm (use pi = 22/7) is (sq cm):",
+   "options": [
+    "77",
+    "154",
+    "139",
+    "192"
+   ],
+   "answer": 1,
+   "explain": "Area = 22/7 x 7^2 = 154.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d59b3c9751b",
+   "date": "2026-12-08",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Wednesday, what day of the week will it be after 4 days?",
+   "options": [
+    "Monday",
+    "Sunday",
+    "Wednesday",
+    "Tuesday"
+   ],
+   "answer": 1,
+   "explain": "Wednesday plus 4 day(s) is Sunday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "def9ea20519",
+   "date": "2026-12-08",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who is 'My husband's mother' to the speaker?",
+   "options": [
+    "Son-in-law",
+    "Daughter-in-law",
+    "Paternal uncle",
+    "Mother-in-law"
+   ],
+   "answer": 3,
+   "explain": "My husband's mother is the speaker's mother-in-law.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "df6776ffd6a",
+   "date": "2026-12-08",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 8th from the left and 13th from the right. How many people are in the row?",
+   "options": [
+    "21",
+    "20",
+    "22",
+    "19"
+   ],
+   "answer": 1,
+   "explain": "Total = 8 + 13 - 1 = 20.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d426ca18056",
+   "date": "2026-12-08",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 13, 43, 15, 40, 17, 37, ?",
+   "options": [
+    "18",
+    "20",
+    "34",
+    "19"
+   ],
+   "answer": 3,
+   "explain": "Two interleaved series: +2 at odd places (13, 15, 17, ...) and -3 at even places. Next is 19.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d9247fc7bc8",
    "date": "2026-12-07",
@@ -285,6 +525,300 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adbd1ca4614",
+   "date": "2026-12-07",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Who became the first woman officer in the Indian Air Force to command a frontline operational helicopter unit?",
+   "options": [
+    "Wing Commander Khushboo Gupta",
+    "Wing Commander Anupama Sharma",
+    "Wing Commander Deepika Misra",
+    "Wing Commander Shaliza Dhami"
+   ],
+   "answer": 0,
+   "explain": "Wing Commander Khushboo Gupta created history by becoming the first female officer in the Indian Air Force to command a frontline operational helicopter unit. This landmark achievement was highlighted in an official announcement.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346764",
+   "verified": false,
+   "why": [
+    "Correct, as stated in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a4032fcb305",
+   "date": "2026-12-07",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the book release of ‘Dhamma-Chakra Ki Virasat’:\n1. The Vice President released the book 'Dhamma-Chakra Ki Virasat'.\n2. The book is a compilation of parliamentary speeches of Shri Jagdambika Pal.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Vice President released the book 'Dhamma-Chakra Ki Virasat', which is a compilation of the parliamentary speeches of Shri Jagdambika Pal. Therefore, both statement 1 and statement 2 are correct based on the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346753",
+   "verified": false,
+   "why": [
+    "Incorrect, because statement 2 is also correct.",
+    "Incorrect, because statement 1 is also correct.",
+    "Correct, both statements accurately reflect facts from the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "ac95b2c4580",
+   "date": "2026-12-07",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the nationwide 'Nasha Mukt Bharat Quiz':\n1. Over 9,000 participants took part in the quiz.\n2. The competition is open until December 31, 2026, for participants aged 18 years and above.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Over 9,000 participants joined the nationwide 'Nasha Mukt Bharat Quiz'. The ministry stated that the competition remains open until December 31, 2026, for participants aged 18 and older.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346824",
+   "verified": false,
+   "why": [
+    "Incorrect, because statement 2 is also correct.",
+    "Incorrect, because statement 1 is also correct.",
+    "Correct, both statements are true based on the headline.",
+    "Incorrect, both statements are factual."
+   ]
+  },
+  {
+   "id": "aa738f72fa8",
+   "date": "2026-12-07",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "How many coal mines were auctioned on the first day of the 16th round of commercial coal mine auctions?",
+   "options": [
+    "Five mines",
+    "Seven mines",
+    "Nine mines",
+    "Eleven mines"
+   ],
+   "answer": 1,
+   "explain": "On the first day of the 16th round of commercial coal mine auctions, seven mines were successfully auctioned according to the official release.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346835",
+   "verified": false,
+   "why": [
+    "Incorrect, seven mines were auctioned.",
+    "Correct, seven mines were auctioned on the first day.",
+    "Incorrect, seven mines were auctioned.",
+    "Incorrect, seven mines were auctioned."
+   ]
+  },
+  {
+   "id": "ae66ca71f61",
+   "date": "2026-12-07",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "The Chairman of Madhya Pradesh RERA discussed a 'presence-less' property registration model of which state with the Department of Land Resources?",
+   "options": [
+    "Gujarat",
+    "Karnataka",
+    "Maharashtra",
+    "Uttar Pradesh"
+   ],
+   "answer": 2,
+   "explain": "The Chairman of Madhya Pradesh RERA held discussions with the Department of Land Resources regarding Maharashtra's 'presence-less' property registration model.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346810",
+   "verified": false,
+   "why": [
+    "Incorrect, the discussion was about Maharashtra's model.",
+    "Incorrect, the discussion was about Maharashtra's model.",
+    "Correct, the headline specifically mentions Maharashtra's 'presence-less' model.",
+    "Incorrect, the discussion was about Maharashtra's model."
+   ]
+  },
+  {
+   "id": "a5c3becc8ef",
+   "date": "2026-12-07",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "On the occasion of 'Armed Forces Flag Day', a delegation from which body presented a small flag to Union Home and Cooperation Minister Amit Shah?",
+   "options": [
+    "Kendriya Sainik Board",
+    "Directorate General Resettlement",
+    "Ex-Servicemen Welfare Department",
+    "National Defence Council"
+   ],
+   "answer": 0,
+   "explain": "A delegation from the 'Kendriya Sainik Board' presented a small flag to Union Home and Cooperation Minister Shri Amit Shah on Armed Forces Flag Day.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346744",
+   "verified": false,
+   "why": [
+    "Correct, the delegation was from the Kendriya Sainik Board.",
+    "Incorrect, the delegation was from the Kendriya Sainik Board.",
+    "Incorrect, the delegation was from the Kendriya Sainik Board.",
+    "Incorrect, the delegation was from the Kendriya Sainik Board."
+   ]
+  },
+  {
+   "id": "ac52504b648",
+   "date": "2026-12-07",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "India held a new Ministerial Energy Dialogue meeting with which country?",
+   "options": [
+    "Canada",
+    "United States",
+    "Australia",
+    "Germany"
+   ],
+   "answer": 0,
+   "explain": "India and Canada held a meeting of the new India-Canada Ministerial Energy Dialogue as per the official headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346768",
+   "verified": false,
+   "why": [
+    "Correct, India held the ministerial energy dialogue meeting with Canada.",
+    "Incorrect, the meeting was held with Canada.",
+    "Incorrect, the meeting was held with Canada.",
+    "Incorrect, the meeting was held with Canada."
+   ]
+  },
+  {
+   "id": "a4eebdb6061",
+   "date": "2026-12-07",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Where did the Capacity Building Commission organize the global dialogue on future-ready public officials?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Hyderabad",
+    "Chennai"
+   ],
+   "answer": 0,
+   "explain": "The Capacity Building Commission organized a global dialogue on future-ready public officials in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346762",
+   "verified": false,
+   "why": [
+    "Correct, the venue stated in the headline is New Delhi.",
+    "Incorrect, the dialogue was held in New Delhi.",
+    "Incorrect, the dialogue was held in New Delhi.",
+    "Incorrect, the dialogue was held in New Delhi."
+   ]
+  },
+  {
+   "id": "a3b5ad75ab8",
+   "date": "2026-12-07",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the 3rd Convocation of RGNAU:\n1. Union Minister for Civil Aviation Shri Kinjarapu Rammohan Naidu graced the convocation ceremony.\n2. Degrees and diplomas were awarded to 69 students.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Civil Aviation Minister Kinjarapu Rammohan Naidu attended the 3rd convocation of RGNAU, where degrees and diplomas were conferred upon 69 students.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346766",
+   "verified": false,
+   "why": [
+    "Incorrect, because statement 2 is also correct.",
+    "Incorrect, because statement 1 is also correct.",
+    "Correct, both statements match facts stated in the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "a303cde33d0",
+   "date": "2026-12-07",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Who inaugurated 'The India Biennale' 26?",
+   "options": [
+    "Prime Minister Narendra Modi",
+    "President Droupadi Murmu",
+    "Union Minister of Culture",
+    "Vice President Jagdeep Dhankhar"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Shri Narendra Modi inaugurated 'The India Biennale' 26, as stated in the news headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346839",
+   "verified": false,
+   "why": [
+    "Correct, Prime Minister Narendra Modi inaugurated the event.",
+    "Incorrect, it was inaugurated by PM Narendra Modi.",
+    "Incorrect, it was inaugurated by PM Narendra Modi.",
+    "Incorrect, it was inaugurated by PM Narendra Modi."
+   ]
   },
   {
    "id": "db6e6cf0ff9",
@@ -12320,7 +12854,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-07",
- "subjects_on": "2026-12-07",
- "subjects_n": 2
+ "drafted_on": "2026-12-08",
+ "subjects_on": "2026-12-08",
+ "subjects_n": 0
 };
