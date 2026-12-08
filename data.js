@@ -243,6 +243,689 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a7df0ea3db6",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In DNA, which nitrogenous base pairs with adenine?",
+   "options": [
+    "Cytosine",
+    "Thymine",
+    "Guanine",
+    "Uracil"
+   ],
+   "answer": 1,
+   "explain": "Adenine forms two hydrogen bonds with thymine in DNA, establishing the A‑T base pair.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa014ede791",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which hormone surge triggers ovulation during the menstrual cycle?",
+   "options": [
+    "LH surge",
+    "FSH rise",
+    "Estrogen",
+    "Progesterone"
+   ],
+   "answer": 0,
+   "explain": "A mid‑cycle surge of luteinizing hormone (LH) causes the mature follicle to release the oocyte.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac57c65ba8a",
+   "date": "2026-12-08",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which article of the Indian Constitution provides for the Right to Education?",
+   "options": [
+    "Article 14",
+    "Article 21A",
+    "Article 21 (Right to Life and Personal Liberty)",
+    "Article 19"
+   ],
+   "answer": 1,
+   "explain": "Article 21A, inserted by the 86th Amendment in 2002, guarantees free and compulsory education for children aged 6‑14 years.",
+   "topic": "Polity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa87d77e3d9",
+   "date": "2026-12-08",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which is the highest peak located entirely within the territory of India?",
+   "options": [
+    "Nanda Devi",
+    "Kamet",
+    "Kangchenjunga (8,586 m)",
+    "Mount Abu"
+   ],
+   "answer": 0,
+   "explain": "Nanda Devi, at 7,816 m, is the highest mountain wholly within India; Kangchenjunga lies on the India‑Nepal border.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7990c67852",
+   "date": "2026-12-08",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "In the series ○, △, □, ○, △, ?, which figure comes next?",
+   "options": [
+    "Circle",
+    "Square",
+    "Pentagon",
+    "Triangle"
+   ],
+   "answer": 1,
+   "explain": "The pattern repeats every three symbols: circle, triangle, square. After the second triangle the next figure is a square.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a657ca8702a",
+   "date": "2026-12-08",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "A rectangle has length 12 cm and width 5 cm. What is its perimeter?",
+   "options": [
+    "34 cm",
+    "34 cm?",
+    "34 cm!",
+    "34 cm."
+   ],
+   "answer": 0,
+   "explain": "Perimeter = 2 × (length + width) = 2 × (12 + 5) = 34 cm.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a402031fcb3",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Two parallel conducting plates of area 20 cm² are separated by 0.5 mm in vacuum. If a potential difference of 200 V is applied, what is the capacitance?",
+   "options": [
+    "35 pF",
+    "0.35 nF",
+    "3.5 pF",
+    "3.5 nF"
+   ],
+   "answer": 0,
+   "explain": "C = ε₀A/d = 8.85×10⁻¹² F/m × 2×10⁻³ m² / 5×10⁻⁴ m ≈ 3.5×10⁻¹¹ F = 35 pF.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a35a22932d7",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A copper wire of cross‑section 1.0 mm² carries a current of 5 A. What is the magnitude of the drift velocity of electrons? (Take n = 8.5×10²⁸ m⁻³, e = 1.6×10⁻¹⁹ C).",
+   "options": [
+    "3.7×10⁻⁴ m/s",
+    "3.7×10⁻³ m/s",
+    "3.7×10⁻⁵ m/s",
+    "3.7×10⁻⁶ m/s"
+   ],
+   "answer": 0,
+   "explain": "v_d = I/(n e A) = 5 A / (8.5×10²⁸×1.6×10⁻¹⁹×1×10⁻⁶) ≈ 3.7×10⁻⁴ m/s.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5626dfe6cb",
+   "date": "2026-12-08",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article of the Indian Constitution originally made the right to property a fundamental right, but was removed by the 44th Amendment?",
+   "options": [
+    "Article 19(1)(f)",
+    "Article 21",
+    "Article 23",
+    "Article 31"
+   ],
+   "answer": 3,
+   "explain": "Article 31 conferred the right to acquire, hold and dispose of property as a fundamental right until the 44th Amendment deleted it.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1763df4ba4",
+   "date": "2026-12-08",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In which case did the Supreme Court first articulate the \"basic structure\" doctrine of the Constitution?",
+   "options": [
+    "Kesavananda Bharati v. State of Kerala",
+    "S.R. Bommai v. Union of India (1994)",
+    "Maneka Gandhi v. Union of India (1997)",
+    "Golaknath v. State of Punjab (1967)"
+   ],
+   "answer": 0,
+   "explain": "The 1973 Kesavananda Bharati judgment held that Parliament cannot amend the Constitution's basic structure.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a63b944a28c",
+   "date": "2026-12-08",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which amendment introduced the word \"secular\" as a basic feature of the Constitution?",
+   "options": [
+    "44th Constitutional Amendment",
+    "9th Constitutional Amendment",
+    "42nd Amendment",
+    "86th Constitutional Amendment"
+   ],
+   "answer": 2,
+   "explain": "The 42nd Amendment (1976) added the term \"secular\" to the Preamble, making it a basic feature.",
+   "topic": "Amendments, emergency & federal structure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1c8e7fffa4",
+   "date": "2026-12-08",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, 1872, consideration is defined as:",
+   "options": [
+    "Any act, abstinence or promise that is of value in the eyes of the law.",
+    "The legal right to enforce a contract, irrespective of any exchange of value.",
+    "A mutual agreement to exchange goods or services without any monetary value.",
+    "A benefit to the promisor or a detriment to the promisee, moving at the time of contract."
+   ],
+   "answer": 0,
+   "explain": "Consideration is any act, abstinence or promise that has some value in the eyes of law, making a contract enforceable.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaed696d5f6",
+   "date": "2026-12-08",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Consumer Protection Act, 2019, a complaint regarding deficiency in services valued at Rs 5 lakh should be filed with:",
+   "options": [
+    "Consumer Forum of India, a non‑governmental body.",
+    "District Consumer Disputes Redressal Commission.",
+    "National Consumer Disputes Redressal Commission for claims exceeding ten crore rupees.",
+    "State Consumer Disputes Redressal Commission with jurisdiction over higher value claims."
+   ],
+   "answer": 1,
+   "explain": "The District Consumer Disputes Redressal Commission handles complaints where the claim value does not exceed Rs 1 crore.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3f8ef60b40",
+   "date": "2026-12-08",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is exempt from disclosure under Section 8 of the Right to Information Act?",
+   "options": [
+    "Statistical data on agricultural production for the last decade.",
+    "Cabinet deliberations and advice to the President.",
+    "Personal telephone directories of all government officials.",
+    "Details of the internal audit reports of public sector units."
+   ],
+   "answer": 1,
+   "explain": "Section 8 exempts the disclosure of Cabinet deliberations and advice given to the President to protect collective decision‑making.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa7988ee581",
+   "date": "2026-12-08",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, which stage is characterized by the ability to think logically about concrete events?",
+   "options": [
+    "Post-formal operational",
+    "Preoperational",
+    "Sensorimotor",
+    "Concrete operational"
+   ],
+   "answer": 3,
+   "explain": "The concrete operational stage (7‑11 years) enables logical reasoning about concrete objects and events.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae6c1e9f806",
+   "date": "2026-12-08",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In teaching primary mathematics, which strategy best reflects a constructivist approach?",
+   "options": [
+    "Use of manipulatives for problem solving",
+    "Extended group projects integrating cross‑curricular themes",
+    "Memorization of multiplication tables",
+    "Direct instruction of formulas"
+   ],
+   "answer": 0,
+   "explain": "Manipulatives let learners build their own understanding through active exploration, a core constructivist idea.",
+   "topic": "Pedagogy of subjects",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a699a8d3ef6",
+   "date": "2026-12-08",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Lev Vygotsky introduced the concept of _________, describing the gap between what a learner can do alone and what they can achieve with help.",
+   "options": [
+    "Collaborative reciprocal teaching strategies",
+    "Zone of Proximal Development",
+    "Assimilation",
+    "Scaffolding"
+   ],
+   "answer": 1,
+   "explain": "The Zone of Proximal Development (ZPD) defines tasks a child can perform with guided assistance.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5bcc8bad5f",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Standard enthalpy change for the reaction N₂(g) + O₂(g) → 2NO(g) is +180.5 kJ mol⁻¹. What is ΔH° for the reverse reaction 2NO(g) → N₂(g) + O₂(g)?",
+   "options": [
+    "-180.5 kJ mol⁻¹",
+    "+180.5 kJ mol⁻¹",
+    "0 kJ mol⁻¹",
+    "+90.25 kJ mol⁻¹"
+   ],
+   "answer": 0,
+   "explain": "Reversing a reaction changes the sign of its enthalpy change; therefore ΔH° becomes –180.5 kJ mol⁻¹.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab6a4ca363c",
+   "date": "2026-12-08",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Among the following, which compound has the highest pKa value (i.e., is the weakest acid)?",
+   "options": [
+    "Water",
+    "Phenol",
+    "Acetic acid",
+    "Ethanol"
+   ],
+   "answer": 3,
+   "explain": "Ethanol has a pKa ≈ 16, higher than water (≈ 15.7), phenol (≈ 10) and acetic acid (≈ 4.8), making it the weakest acid.",
+   "topic": "Organic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2f44ee5288",
+   "date": "2026-12-08",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following balanced equations correctly represents the complete combustion of propane (C₃H₈) in excess oxygen?",
+   "options": [
+    "C₃H₈ + 4 O₂ → 3 CO₂ + 4 H₂O",
+    "C₃H₈ + 3 O₂ → 3 CO + 4 H₂O",
+    "C₃H₈ + 4 O₂ → 3 CO + 4 H₂O + heat",
+    "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O"
+   ],
+   "answer": 3,
+   "explain": "Combustion of a hydrocarbon produces CO₂ and H₂O; balancing C₃H₈ gives C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a71aab8daf6",
+   "date": "2026-12-08",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following aqueous solutions will have the highest pH at 25 °C?",
+   "options": [
+    "0.01 M NaOH",
+    "0.10 M HCl",
+    "0.10 M CH₃COOH",
+    "0.01 M NH₃"
+   ],
+   "answer": 0,
+   "explain": "NaOH is a strong base; even at 0.01 M it yields a pH ≈ 12, higher than the weak base NH₃ or the acids.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3334ca5829",
+   "date": "2026-12-08",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "All roses are flowers. All flowers need water. Which statement must be true?",
+   "options": [
+    "No roses need water.",
+    "Some flowers are roses.",
+    "Some roses need water.",
+    "All roses need water."
+   ],
+   "answer": 3,
+   "explain": "If every rose is a flower and every flower needs water, then every rose must need water.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa2ad7a59ae",
+   "date": "2026-12-08",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "A sum of Rs 1250 is to be divided among A, B and C in the ratio 5:3:2. How much does B receive?",
+   "options": [
+    "Rs 300",
+    "Rs 375",
+    "Rs 400",
+    "Rs 250"
+   ],
+   "answer": 1,
+   "explain": "Total parts = 5+3+2 = 10; each part = 1250/10 = 125; B gets 3 × 125 = 375.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af651c475ec",
+   "date": "2026-12-08",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to the National Education Policy 2020, what is the target student‑teacher ratio for primary schools by 2030?",
+   "options": [
+    "30:1",
+    "40:1",
+    "35:1",
+    "30 students per teacher"
+   ],
+   "answer": 0,
+   "explain": "NEP 2020 sets a goal of achieving a 30:1 student‑teacher ratio in primary schools by the year 2030.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7ebba34341",
+   "date": "2026-12-08",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which of the following is NOT a provision under the Right of Children to Free and Compulsory Education (RTE) Act, 2009?",
+   "options": [
+    "Provision of free textbooks and uniforms in government schools",
+    "Reservation of 25% seats for disadvantaged groups in private schools",
+    "Permission for private schools to charge higher fees for RTE seats",
+    "Admission of children of economically weaker sections in private schools"
+   ],
+   "answer": 2,
+   "explain": "The RTE Act does not allow private schools to levy higher fees for the 25% RTE‑reserved seats; fees must be the same as for other students.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af4ab313078",
+   "date": "2026-12-08",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which article of the Indian Constitution guarantees the right to equality before law?",
+   "options": [
+    "Article 19 (Freedom)",
+    "Article 14 (Equality)",
+    "Article 21 (Life)",
+    "Article 32 (Right to Constitutional Remedies)"
+   ],
+   "answer": 1,
+   "explain": "Article 14 of the Constitution provides that the State shall not deny any person equality before the law or equal protection of the laws.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aad76f2c810",
+   "date": "2026-12-08",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which sector contributed the highest percentage to India's GDP in 2022‑23?",
+   "options": [
+    "Services",
+    "Agriculture",
+    "Manufacturing",
+    "Construction"
+   ],
+   "answer": 0,
+   "explain": "The services sector, including IT, finance, and trade, accounted for the largest share of India's GDP in the 2022‑23 fiscal year.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4517f49dac",
+   "date": "2026-12-08",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the height of the net at the centre in men's indoor volleyball?",
+   "options": [
+    "2.50 metres",
+    "2.43 metres",
+    "2.00 metres",
+    "2.24 metres (women's game)"
+   ],
+   "answer": 1,
+   "explain": "The official net height for men's indoor volleyball is 2.43 metres at the centre of the court.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aeaee8bd3e2",
+   "date": "2026-12-08",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which macronutrient provides the highest amount of energy per gram?",
+   "options": [
+    "Fats (9 kcal/g)",
+    "Carbohydrates (4 kcal/g)",
+    "Alcohol (7 kcal/g)",
+    "Proteins (4 kcal/g)"
+   ],
+   "answer": 0,
+   "explain": "Fats supply about 9 kilocalories per gram, which is more than carbohydrates, proteins, or alcohol.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af783e17b12",
+   "date": "2026-12-08",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "How many players are on the field for each team in a standard field hockey match?",
+   "options": [
+    "Eleven",
+    "Twelve",
+    "Nine",
+    "Ten (including goalkeeper)"
+   ],
+   "answer": 0,
+   "explain": "A field hockey team fields eleven players, including the goalkeeper, during a match.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d9247fc7bc8",
    "date": "2026-12-07",
    "subject": "Quant",
@@ -12856,5 +13539,5 @@ window.CA_DATA = {
  "news": [],
  "drafted_on": "2026-12-08",
  "subjects_on": "2026-12-08",
- "subjects_n": 0
+ "subjects_n": 30
 };
