@@ -1,7 +1,291 @@
 window.CA_DATA = {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "da7770586f2",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 10 students is 25 years. When a new student joins, the average increases by 1 year(s). The age of the new student is:",
+   "options": [
+    "26",
+    "46",
+    "37",
+    "36"
+   ],
+   "answer": 3,
+   "explain": "New age = 25 + 1 x 11 = 36.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d330046aa10",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A shop has 720 items and 18% of them are sold. How many items are sold?",
+   "options": [
+    "117",
+    "129.6",
+    "162",
+    "194"
+   ],
+   "answer": 1,
+   "explain": "18% of 720 = 129.6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da6eacec23d",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 1000 and sells it at a loss of 15%. The selling price (in Rs) is:",
+   "options": [
+    "1275",
+    "1700",
+    "935",
+    "850"
+   ],
+   "answer": 3,
+   "explain": "SP = 1000 x 85/100 = 850.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d383b85e6c8",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 5 numbers is 30. If one number, 35, is removed, the average of the remaining numbers is:",
+   "options": [
+    "30.75",
+    "30",
+    "28.75",
+    "31"
+   ],
+   "answer": 2,
+   "explain": "Sum = 150; remaining sum = 115; average = 28.75.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddb2dddcf0c",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The price of a book rises from Rs 200 by 40%. What is the new price (in Rs)?",
+   "options": [
+    "252",
+    "308",
+    "280",
+    "350"
+   ],
+   "answer": 2,
+   "explain": "New price = 200 x (100+40)/100 = 280.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd12804a1c5",
+   "date": "2026-12-09",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 140 is divided between P and Q in the ratio 3:4. Q's share (in Rs) is:",
+   "options": [
+    "64",
+    "80",
+    "160",
+    "100"
+   ],
+   "answer": 1,
+   "explain": "Q = 140 x 4/7 = 80.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd9708ec41f",
+   "date": "2026-12-09",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Fish : Water :: Bird : ?",
+   "options": [
+    "Library",
+    "Pencil",
+    "Air",
+    "Shop"
+   ],
+   "answer": 2,
+   "explain": "Fish goes with Water in the same way that Bird goes with Air.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dccd9c27acd",
+   "date": "2026-12-09",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If the letters of the word DELHI are written in reverse order, the third letter from the left is:",
+   "options": [
+    "L",
+    "I",
+    "E",
+    "H"
+   ],
+   "answer": 0,
+   "explain": "Reverse of DELHI is IHLED; its third letter is L.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da4a78171e2",
+   "date": "2026-12-09",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Complete the series: 7, 11, 17, 25, 35, ?",
+   "options": [
+    "47",
+    "43",
+    "49",
+    "51"
+   ],
+   "answer": 0,
+   "explain": "Differences are 4, 6, 8, 10 (rising by 2); next difference 12, so 47.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfd50782315",
+   "date": "2026-12-09",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A family has a father, a mother, 3 sons and 2 daughter(s). How many people are in the family?",
+   "options": [
+    "8",
+    "6",
+    "10",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "2 parents + 3 sons + 2 daughter(s) = 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "aa87ab3584f",
+   "date": "2026-12-09",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following is the balanced chemical equation for the reaction between magnesium and hydrochloric acid?",
+   "options": [
+    "Mg + 2HCl → MgCl2 + H2",
+    "Mg + HCl → MgCl + H2",
+    "Mg + HCl → MgCl2 + H2 (balanced)",
+    "Mg + 2HCl → MgCl + H2"
+   ],
+   "answer": 0,
+   "explain": "Magnesium reacts with two molecules of HCl to give magnesium chloride and hydrogen gas, giving the balanced equation Mg + 2HCl → MgCl2 + H2.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad4e19e3b85",
+   "date": "2026-12-09",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which indicator turns from yellow to red in the presence of a strong acid?",
+   "options": [
+    "Methyl orange",
+    "Bromothymol blue",
+    "Phenolphthalein",
+    "Litmus paper"
+   ],
+   "answer": 0,
+   "explain": "Methyl orange shows yellow in neutral/alkaline medium and turns red in strongly acidic solutions.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "db7c99a3aab",
    "date": "2026-12-08",
@@ -924,6 +1208,263 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ada50d71575",
+   "date": "2026-12-08",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Where was the 'SARAS Shakti Food Festival 2026' organized by the Ministry of Rural Development?",
+   "options": [
+    "Sunder Nursery, New Delhi",
+    "Bharat Mandapam, New Delhi",
+    "Dilli Haat, New Delhi",
+    "Kartavya Path, New Delhi"
+   ],
+   "answer": 0,
+   "explain": "According to the headline, the SARAS Shakti Food Festival 2026 was organized by the Ministry of Rural Development at Sunder Nursery in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347245",
+   "verified": false,
+   "why": [
+    "Correct, Sunder Nursery, New Delhi was the venue specified in the headline.",
+    "Incorrect, Bharat Mandapam is not mentioned in the headline.",
+    "Incorrect, Dilli Haat is not mentioned in the headline.",
+    "Incorrect, Kartavya Path is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aad17355256",
+   "date": "2026-12-08",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the United Nations Water Conference, 2026:\n1. Union Minister Shri C. R. Patil led the Indian delegation at the conference.\n2. The conference was hosted in Abu Dhabi.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Minister Shri C. R. Patil led the Indian delegation at the UN Water Conference 2026, which was held in Abu Dhabi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347258",
+   "verified": false,
+   "why": [
+    "Incorrect, because Statement 2 is also correct.",
+    "Incorrect, because Statement 1 is also correct.",
+    "Correct, both statements accurately reflect the information given in the headline.",
+    "Incorrect, as both statements are factually correct as per the headline."
+   ]
+  },
+  {
+   "id": "a23a058630d",
+   "date": "2026-12-08",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "In which city is the 'bhoomi pujan' ceremony of Asia's first Telecom Manufacturing Zone scheduled to be attended by Union Home Minister Amit Shah?",
+   "options": [
+    "Indore",
+    "Bhopal",
+    "Gwalior",
+    "Jabalpur"
+   ],
+   "answer": 2,
+   "explain": "Union Home and Cooperation Minister Amit Shah will attend the bhoomi pujan ceremony of Asia's first Telecom Manufacturing Zone in Gwalior on 24 December 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347277",
+   "verified": false,
+   "why": [
+    "Incorrect, the venue mentioned is Gwalior, not Indore.",
+    "Incorrect, the venue mentioned is Gwalior, not Bhopal.",
+    "Correct, the headline explicitly mentions Gwalior.",
+    "Incorrect, the venue mentioned is Gwalior, not Jabalpur."
+   ]
+  },
+  {
+   "id": "a2e5d7bdb7b",
+   "date": "2026-12-08",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Consider the following statements regarding the expansion of 'MY Bharat':\n1. Union Minister Dr. Mansukh Mandaviya will inaugurate 87 new district offices of MY Bharat.\n2. These offices are being established across 18 States and Union Territories.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Minister Dr. Mansukh Mandaviya is set to inaugurate 87 new district offices of MY Bharat across 18 States and Union Territories on 9 December.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347265",
+   "verified": false,
+   "why": [
+    "Incorrect, Statement 2 is also correct according to the headline.",
+    "Incorrect, Statement 1 is also correct according to the headline.",
+    "Correct, both statements match the details provided in the headline.",
+    "Incorrect, both statements are correct."
+   ]
+  },
+  {
+   "id": "acc530aa95f",
+   "date": "2026-12-08",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Minister for Communications Jyotiraditya M. Scindia interacted with youth across how many 'N-Gen' post offices in India?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "Union Minister for Communications Jyotiraditya M. Scindia interacted with youth across 10 'N-Gen' post offices across India.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347252",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline states 10 post offices.",
+    "Correct, exactly 10 'N-Gen' post offices are specified.",
+    "Incorrect, the headline states 10 post offices.",
+    "Incorrect, the headline states 10 post offices."
+   ]
+  },
+  {
+   "id": "ac5b37c82f9",
+   "date": "2026-12-08",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "The Competition Commission of India (CCI) recently approved the merger between Huntsman Corporation and which other corporation?",
+   "options": [
+    "Olin Corporation",
+    "Dow Chemical",
+    "DuPont",
+    "BASF"
+   ],
+   "answer": 0,
+   "explain": "The Competition Commission of India approved the merger between Olin Corporation and Huntsman Corporation.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347212",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly specifies the merger between Olin Corporation and Huntsman Corporation.",
+    "Incorrect, Dow Chemical is not mentioned.",
+    "Incorrect, DuPont is not mentioned.",
+    "Incorrect, BASF is not mentioned."
+   ]
+  },
+  {
+   "id": "ad8d6b8a7ef",
+   "date": "2026-12-08",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In the 12th week of the 'Nasha Mukt Yuva Abhiyan', how many youth were mobilized by MY Bharat-NSS?",
+   "options": [
+    "Over 50,000",
+    "Over 75,000",
+    "Over 1.17 lakh",
+    "Over 2.50 lakh"
+   ],
+   "answer": 2,
+   "explain": "According to the headline, MY Bharat-NSS mobilized more than 1.17 lakh youth during the 12th week of the Nasha Mukt Yuva Abhiyan.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347218",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline specifies over 1.17 lakh youth.",
+    "Incorrect, the headline specifies over 1.17 lakh youth.",
+    "Correct, the headline clearly states more than 1.17 lakh youth were mobilized.",
+    "Incorrect, the headline specifies over 1.17 lakh youth."
+   ]
+  },
+  {
+   "id": "aeb5fc3b601",
+   "date": "2026-12-08",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "National Industrial Corridor Development Corporation Limited signed an MoU with which state government to strengthen logistics integration and efficiency?",
+   "options": [
+    "Telangana",
+    "Andhra Pradesh",
+    "Karnataka",
+    "Tamil Nadu"
+   ],
+   "answer": 0,
+   "explain": "The National Industrial Corridor Development Corporation Limited and the Government of Telangana signed an MoU to strengthen logistics integration and efficiency.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347203",
+   "verified": false,
+   "why": [
+    "Correct, the MoU was signed with the Government of Telangana.",
+    "Incorrect, Andhra Pradesh is not mentioned.",
+    "Incorrect, Karnataka is not mentioned.",
+    "Incorrect, Tamil Nadu is not mentioned."
+   ]
+  },
+  {
+   "id": "a2d2db1a35d",
+   "date": "2026-12-08",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "How many coal mines were auctioned on the second day of the 16th round of commercial coal mine auctions?",
+   "options": [
+    "Two",
+    "Four",
+    "Six",
+    "Eight"
+   ],
+   "answer": 1,
+   "explain": "Four coal mines were auctioned on the second day of the 16th round of commercial coal mine auctions.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347193",
+   "verified": false,
+   "why": [
+    "Incorrect, the number of mines auctioned was four.",
+    "Correct, exactly four mines were auctioned on the second day.",
+    "Incorrect, the number of mines auctioned was four.",
+    "Incorrect, the number of mines auctioned was four."
+   ]
   },
   {
    "id": "d9247fc7bc8",
@@ -13537,7 +14078,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-08",
- "subjects_on": "2026-12-08",
- "subjects_n": 30
+ "drafted_on": "2026-12-09",
+ "subjects_on": "2026-12-09",
+ "subjects_n": 2
 };
