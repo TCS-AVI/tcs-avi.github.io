@@ -7,37 +7,37 @@
 "def4eb714c3c",
 "463eee582023"
 ],
-"ok": 1796727307,
+"ok": 1796772698,
 "fail": 0,
 "rel": 4
 },
 "https://jkpsc.nic.in/": {
-"fail": 23,
-"err": "<urlopen error timed out>",
+"fail": 24,
+"err": "<urlopen error [Errno 101] Network is unreachable>",
 "n": "JKPSC"
 },
 "https://jkbose.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "JKBOSE"
 },
 "https://jkpolice.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "J&K Police"
 },
 "https://www.jkbank.com/careers.php": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "JK Bank careers"
 },
 "https://jk.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "J&K Govt portal"
 },
 "https://jkssb.nic.in/Notices.html": {
-"fail": 23,
+"fail": 24,
 "err": "HTTP Error 404: Not Found",
 "n": "JKSSB notices"
 },
@@ -66,36 +66,38 @@
 "16393ca45592",
 "375cc8ca83ef"
 ],
-"ok": 1796727444,
+"ok": 1796772843,
 "fail": 0,
 "rel": 0
 },
 "https://upsc.gov.in/": {
-"fail": 46,
-"err": "HTTP Error 403: Forbidden",
+"fail": 48,
+"err": "<urlopen error timed out>",
 "n": "CAPF (UPSC)"
 },
 "https://upsc.gov.in/examinations/active-examinations": {
-"fail": 23,
+"fail": 24,
 "err": "HTTP Error 403: Forbidden",
 "n": "UPSC exams"
 },
 "https://ssc.gov.in/": {
 "n": "SSC",
 "ids": [],
-"ok": 1796727452,
+"ok": 1796772851,
 "fail": 0,
 "rel": 0
 },
 "https://www.ibps.in/": {
 "n": "IBPS",
 "ids": [
-"5357d5664bbd",
-"649f020c8c15",
-"bf645f436092",
+"672d67c58df3",
+"f09f70b0bf4d",
 "342d4bc8d6ea",
 "ee6e7364cf10",
-"821e964cc476",
+"c2ff112f2044",
+"7634217923f2",
+"7e244b2d88ac",
+"712e33bb8a3a",
 "b002eff4df45",
 "8bebe4d8e28c",
 "82ecf621ed05",
@@ -107,17 +109,19 @@
 "29ec342a4766",
 "0f344ec7f08b",
 "51fa342920af",
-"f09f70b0bf4d",
+"5357d5664bbd",
+"649f020c8c15",
+"bf645f436092",
+"821e964cc476",
 "f599316136f1",
 "553e9a9a286d",
 "9ecb19154845",
 "ddce60440a8b",
 "6d0c8eae7f82"
 ],
-"ok": 1796680404,
-"fail": 1,
-"rel": 3,
-"err": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1018)>"
+"ok": 1796772854,
+"fail": 0,
+"rel": 19
 },
 "https://sbi.co.in/web/careers": {
 "n": "SBI careers",
@@ -127,31 +131,31 @@
 "df0415981ae9",
 "11c00fa86158"
 ],
-"ok": 1796727457,
+"ok": 1796772858,
 "fail": 0,
 "rel": 0
 },
 "https://opportunities.rbi.org.in/": {
 "n": "RBI opportunities",
 "ids": [],
-"ok": 1796727459,
+"ok": 1796772861,
 "fail": 0,
 "rel": 0
 },
 "https://www.rrbcdg.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "RRB (Railways)"
 },
 "https://www.cbse.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "HTTP Error 403: Forbidden",
 "n": "CBSE"
 },
 "https://crpf.gov.in/": {
 "n": "CRPF",
 "ids": [],
-"ok": 1796727495,
+"ok": 1796772920,
 "fail": 0,
 "rel": 0
 },
@@ -176,51 +180,51 @@
 "acb5b4331eeb"
 ],
 "ok": 1796597381,
-"fail": 3,
+"fail": 4,
 "rel": 16,
 "err": "HTTP Error 403: Forbidden"
 },
 "https://www.cisf.gov.in/": {
 "n": "CISF",
 "ids": [],
-"ok": 1796727503,
+"ok": 1796772929,
 "fail": 0,
 "rel": 0
 },
 "https://joinindianarmy.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "Indian Army"
 },
 "https://www.joinindiannavy.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "Indian Navy"
 },
 "https://indianairforce.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error timed out>",
 "n": "Indian Air Force"
 },
 "https://afcat.cdac.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error [Errno -2] Name or service not known>",
 "n": "AFCAT"
 },
 "https://kvsangathan.nic.in/": {
 "n": "KVS",
 "ids": [],
-"ok": 1796727599,
+"ok": 1796773025,
 "fail": 0,
 "rel": 0
 },
 "https://navodaya.gov.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error [Errno 101] Network is unreachable>",
 "n": "NVS"
 },
 "https://aissee.nta.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error [Errno -5] No address associated with hostname>",
 "n": "AISSEE (Sainik School)"
 },
@@ -237,42 +241,43 @@
 "93d19a33546b",
 "69615ffafe77"
 ],
-"ok": 1796727637,
+"ok": 1796773057,
 "fail": 0,
 "rel": 9
 },
 "https://jeemain.nta.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "HTTP Error 403: Forbidden",
 "n": "JEE Main"
 },
 "https://neet.nta.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "HTTP Error 403: Forbidden",
 "n": "NEET"
 },
 "https://www.jammuuniversity.ac.in/": {
 "n": "University of Jammu",
 "ids": [
-"d15064a022fc",
-"eafb1a5757d8",
-"fab5953d0e3e",
-"5d51e2aa4952",
-"8ed5c07d5ff6",
-"305e5348fa80",
-"092c9f027912",
-"e6bb5f7e8c7b",
+"55c6748dd8f6",
+"d1c030d185b8",
+"bd7c4e8dd97d",
+"c265ec601039",
+"6ac7ad10fdae",
+"c674be58c3ce",
+"909735b4ce5a",
+"a912484be334",
 "e43a3ae2a7e2",
-"d8fb6b55c38e",
-"80dfd4534afe",
-"95158b88742f",
-"50e30ce0a489",
-"fa987460218b",
-"2ff863492049",
+"4175c9340ff8",
+"e5019876574f",
+"ca797becc207",
+"143d0377ae78",
+"7d42b3161e10",
+"2d847f06081f",
 "0a5633609797",
-"2d2d5987d05c",
+"1ce2a37cb49e",
 "85db64f86e96",
 "a1c90319b008",
+"8ed5c07d5ff6",
 "06660329c4b5",
 "42565dbef1f7",
 "42b6f5084ab4",
@@ -289,31 +294,30 @@
 "e5ff1becfd8a",
 "8ce1b0f6f2f1",
 "9fd5da9647b0",
-"55c6748dd8f6",
-"d1c030d185b8",
-"bd7c4e8dd97d",
-"c265ec601039",
-"6ac7ad10fdae",
-"4175c9340ff8",
-"e5019876574f",
-"ca797becc207",
-"143d0377ae78",
-"7d42b3161e10",
-"2d847f06081f",
-"1ce2a37cb49e",
+"d15064a022fc",
+"eafb1a5757d8",
+"fab5953d0e3e",
+"5d51e2aa4952",
+"305e5348fa80",
+"092c9f027912",
+"e6bb5f7e8c7b",
+"d8fb6b55c38e",
+"80dfd4534afe",
+"95158b88742f",
+"50e30ce0a489",
+"fa987460218b",
+"2ff863492049",
+"2d2d5987d05c",
 "3372faa06e40",
 "4e53e93365b6",
 "b07dc3ebb821",
 "4954dad5a43c",
 "8e8834e035d5",
-"a181abec904c",
-"c674be58c3ce",
-"909735b4ce5a",
-"a912484be334"
+"a181abec904c"
 ],
-"ok": 1796727643,
+"ok": 1796773064,
 "fail": 0,
-"rel": 35
+"rel": 36
 },
 "https://cujammu.ac.in/": {
 "n": "Central Univ. of Jammu",
@@ -346,7 +350,7 @@
 "cec807605ec8",
 "e5b50d705da0"
 ],
-"ok": 1796727646,
+"ok": 1796773067,
 "fail": 0,
 "rel": 25
 },
@@ -431,14 +435,14 @@
 "e23c7c40d429",
 "d7853d1db6ee"
 ],
-"ok": 1796727649,
+"ok": 1796773070,
 "fail": 0,
 "rel": 62
 },
 "https://www.cukashmir.ac.in/": {
 "n": "Central Univ. of Kashmir",
 "ids": [],
-"ok": 1796727652,
+"ok": 1796773072,
 "fail": 0,
 "rel": 0
 },
@@ -459,7 +463,7 @@
 "5200ccbf527f",
 "0c01f84a1cc1"
 ],
-"ok": 1796727654,
+"ok": 1796773075,
 "fail": 0,
 "rel": 13
 },
@@ -526,14 +530,14 @@
 "a85c92a08769",
 "7d8ff0fb105e"
 ],
-"ok": 1796727660,
+"ok": 1796773082,
 "fail": 0,
 "rel": 54
 },
 "https://www.iitjammu.ac.in/": {
 "n": "IIT Jammu",
 "ids": [],
-"ok": 1796727664,
+"ok": 1796773087,
 "fail": 0,
 "rel": 0
 },
@@ -546,12 +550,12 @@
 "c9684b3b0569",
 "18b8e7b62a6e"
 ],
-"ok": 1796727667,
+"ok": 1796773092,
 "fail": 0,
 "rel": 5
 },
 "https://clujammu.nic.in/": {
-"fail": 23,
+"fail": 24,
 "err": "<urlopen error [Errno -2] Name or service not known>",
 "n": "Cluster Univ. Jammu"
 },
@@ -684,28 +688,33 @@
 "5f254b5ac888",
 "4dfddba8ddb9"
 ],
-"ok": 1796727670,
+"ok": 1796773096,
 "fail": 0,
 "rel": 125
 },
 "https://jnu.ac.in/": {
 "n": "JNU",
 "ids": [
-"386650303773",
-"0c8814af13e3",
-"9d68e33a37d7",
-"b667a92cf140",
+"be8f810eee50",
+"a34491e88e1f",
+"e0b60c15d054",
+"9c69e544677c",
 "75958e7ac8a8",
 "89ae69b9967c",
 "542af0bf08d2",
 "861d37fe7724",
 "3344539e4d8c",
-"5abd1978a98b",
+"3a138199ec38",
 "1b7d84f9471b",
 "5b76c920e60e",
+"386650303773",
+"0c8814af13e3",
+"9d68e33a37d7",
+"b667a92cf140",
+"5abd1978a98b",
 "8140c22856b5"
 ],
-"ok": 1796727673,
+"ok": 1796773099,
 "fail": 0,
 "rel": 12
 },
@@ -715,7 +724,7 @@
 "d61d065f5c58",
 "d66616a94c33"
 ],
-"ok": 1796727682,
+"ok": 1796773128,
 "fail": 0,
 "rel": 2
 },
@@ -733,7 +742,7 @@
 "26ee24041885",
 "088d7331f54a"
 ],
-"ok": 1796727686,
+"ok": 1796773132,
 "fail": 0,
 "rel": 6
 },
@@ -754,7 +763,7 @@
 "c2cdc70e1743",
 "078447c2cf6b"
 ],
-"ok": 1796727690,
+"ok": 1796773138,
 "fail": 0,
 "rel": 13
 },
@@ -778,7 +787,7 @@
 "e8459d4bcb63",
 "4a1e018beb3d"
 ],
-"ok": 1796727693,
+"ok": 1796773141,
 "fail": 0,
 "rel": 16
 }
