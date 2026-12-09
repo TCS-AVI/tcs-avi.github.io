@@ -1,7 +1,930 @@
 window.CA_DATA = {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d3eeccbf691",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 7x + 1 = 106, the value of x is:",
+   "options": [
+    "15",
+    "17",
+    "16",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "x = (106 - 1)/7 = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d51bc8043b3",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 4/3 or 5/9?",
+   "options": [
+    "5/9",
+    "4/3",
+    "Cannot be determined",
+    "Both are equal"
+   ],
+   "answer": 1,
+   "explain": "4/3 = 1.333, 5/9 = 0.556.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d897a77dc46",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 245 is:",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "245 = 7^2 x 5^1; factors = (2+1)(1+1) = 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4c586f5c55",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 287 is divided by 9?",
+   "options": [
+    "8",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "287 = 9 x 31 + 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d75dff7a106",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bus travelling at 60 km/h covers how many kilometres in 4 hours?",
+   "options": [
+    "360",
+    "264",
+    "288",
+    "240"
+   ],
+   "answer": 3,
+   "explain": "Distance = 60 x 4 = 240 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d798a2553d4",
+   "date": "2026-12-10",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 16, 21, 36, 14, 30 is:",
+   "options": [
+    "14",
+    "30",
+    "16",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "Sorted: 14, 16, 21, 30, 36; middle = 21.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d78b8219734",
+   "date": "2026-12-10",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "5 : 25 :: 6 : ?",
+   "options": [
+    "33",
+    "36",
+    "38",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "The second number is the square of the first, so 6 gives 36.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d47bd082e74",
+   "date": "2026-12-10",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Neha says, 'Amit is my mother's brother's son.' How is Amit related to Neha?",
+   "options": [
+    "Brother",
+    "Uncle",
+    "Nephew",
+    "Cousin"
+   ],
+   "answer": 3,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1293eb8887",
+   "date": "2026-12-10",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Friday, what day will it be after 10 days?",
+   "options": [
+    "Wednesday",
+    "Thursday",
+    "Tuesday",
+    "Monday"
+   ],
+   "answer": 3,
+   "explain": "10 days = 1 weeks and 3 day(s); Friday + 3 = Monday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d79eae4e779",
+   "date": "2026-12-10",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sunil is the brother of Seema. Seema is the daughter of Mohan. How is Sunil related to Mohan?",
+   "options": [
+    "Father",
+    "Son",
+    "Brother",
+    "Nephew"
+   ],
+   "answer": 1,
+   "explain": "Sunil is the brother of Mohan's daughter Seema, so Sunil is Mohan's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "abe3a5ba5e2",
+   "date": "2026-12-10",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the official length of a basketball court used in international (FIBA) competitions?",
+   "options": [
+    "26 meters",
+    "32 meters",
+    "28 meters",
+    "30 meters"
+   ],
+   "answer": 2,
+   "explain": "FIBA specifies a court length of 28 m; other dimensions are used in different leagues.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae3d1f2ee67",
+   "date": "2026-12-10",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the distance between the two parallel lines of the free‑throw lane in basketball?",
+   "options": [
+    "5.8 m",
+    "6.0 m",
+    "3.6 m",
+    "4.9 m"
+   ],
+   "answer": 3,
+   "explain": "The free‑throw lane (paint) is 4.9 m (16 ft) wide in both NBA and FIBA courts.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0afdcc639e",
+   "date": "2026-12-10",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which vitamin is essential for calcium absorption and bone health?",
+   "options": [
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "answer": 0,
+   "explain": "Vitamin D promotes intestinal calcium absorption, crucial for maintaining strong bones.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9af20faf8e",
+   "date": "2026-12-10",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Nyaya Sanhita 2023, which section defines \"culpable homicide not amounting to murder\"?",
+   "options": [
+    "Section 304A",
+    "Section 302",
+    "Section 299",
+    "Section 300"
+   ],
+   "answer": 2,
+   "explain": "Section 299 of the BNS 2023 defines culpable homicide, which covers acts that are not murder under Section 300.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a897ea08e52",
+   "date": "2026-12-10",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Bharatiya Nagarik Suraksha Sanhita 2023, which statement about arrest without warrant under Section 41 is correct?",
+   "options": [
+    "Arrest without a warrant is prohibited for non‑cognizable offences.",
+    "Arrest without a warrant requires prior permission from a senior police officer.",
+    "Police may arrest without a warrant only after obtaining a magistrate’s order.",
+    "Police may arrest without a warrant if the offence is cognizable and disclosed in the information."
+   ],
+   "answer": 3,
+   "explain": "Section 41 of the BNSS permits police to arrest without a warrant when a cognizable offence is disclosed in the information.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a656c91c834",
+   "date": "2026-12-10",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "The legal maxim \"nullum crimen sine lege\" means:",
+   "options": [
+    "No punishment can be imposed unless a law defining the offence exists.",
+    "No appeal can be entertained without jurisdiction of the court.",
+    "No arrest can be made without a judicial warrant.",
+    "No conviction can be recorded without corroborating evidence."
+   ],
+   "answer": 0,
+   "explain": "The maxim embodies the principle that an act cannot be criminal unless it is defined as such by law.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0779a5ffbb",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross between two heterozygous individuals (AaBb × AaBb), what phenotypic ratio is expected in the F2 generation?",
+   "options": [
+    "9:4:3:0",
+    "12:3:1",
+    "9:3:3:1",
+    "1:2:1"
+   ],
+   "answer": 2,
+   "explain": "A dihybrid cross of two heterozygotes segregates independently, giving the classic 9:3:3:1 phenotypic ratio.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4be04582c2",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which structure in the human female reproductive system primarily secretes estrogen during the follicular phase?",
+   "options": [
+    "Graafian follicle",
+    "Endometrial lining",
+    "Corpus luteum",
+    "Ovarian stroma"
+   ],
+   "answer": 0,
+   "explain": "The mature Graafian (antral) follicle produces high levels of estrogen before ovulation.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af9d5c3aad3",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The capacitance of a parallel‑plate capacitor is directly proportional to:",
+   "options": [
+    "Area of the plates",
+    "Perimeter of the plates",
+    "Square of the separation",
+    "Separation between the plates"
+   ],
+   "answer": 0,
+   "explain": "C = ε₀εᵣA/d, so capacitance increases linearly with plate area (and dielectric constant) and decreases with separation.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a829923bcf7",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A copper wire of cross‑section 1.0 mm² carries a current of 5 A. The drift velocity of the electrons is of order:",
+   "options": [
+    "10⁻² m/s",
+    "10⁻¹ m/s",
+    "10⁻⁴ m/s",
+    "10⁻³ m/s"
+   ],
+   "answer": 2,
+   "explain": "Using I = nAve, with n≈8.5×10²⁸ m⁻³ for copper, v_d ≈ 10⁻⁴ m/s for a 5 A current.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad3b4961ed3",
+   "date": "2026-12-10",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "In a code, each vowel is replaced by the next vowel (A→E→I→O→U→A) and each consonant is replaced by the previous consonant in alphabetical order (B→A, C→B, …). What is the coded form of the word \"MATH\"?",
+   "options": [
+    "LDSHG",
+    "LDSGG",
+    "LFSHG",
+    "LESG"
+   ],
+   "answer": 3,
+   "explain": "M→L (previous consonant), A→E (next vowel), T→S (previous consonant), H→G (previous consonant) giving LESG.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6c5791d1f5",
+   "date": "2026-12-10",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "A sum of money becomes Rs. 12,100 in 2 years at simple interest at 5% per annum. What was the principal amount?",
+   "options": [
+    "Rs. 12,000",
+    "Rs. 10,000",
+    "Rs. 13,000",
+    "Rs. 11,000"
+   ],
+   "answer": 3,
+   "explain": "Simple interest = P×5×2/100 = 0.10P. Amount = P + 0.10P = 1.10P = 12,100 ⇒ P = 12,100/1.10 = 11,000.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adfdb25eae4",
+   "date": "2026-12-10",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the next number in the series: 2, 6, 12, 20, ?",
+   "options": [
+    "30",
+    "28",
+    "24",
+    "26"
+   ],
+   "answer": 0,
+   "explain": "The differences are 4, 6, 8,… increasing by 2 each time. Next difference = 10, so 20 + 10 = 30.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0911bd10b3",
+   "date": "2026-12-10",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "A sum of money triples itself in 5 years at simple interest. What is the annual rate of interest?",
+   "options": [
+    "10%",
+    "20%",
+    "30%",
+    "40%"
+   ],
+   "answer": 3,
+   "explain": "Let principal = P. Final amount = 3P = P + SI ⇒ SI = 2P. Simple interest SI = P·r·5/100 ⇒ 2P = 5Pr/100 ⇒ r = 40%.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a17d5cdd60f",
+   "date": "2026-12-10",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following equations correctly represents the reaction between magnesium and hydrochloric acid?",
+   "options": [
+    "2Mg + 2HCl → Mg₂Cl₂ + H₂",
+    "Mg + 2HCl → MgCl + 2H₂",
+    "Mg + HCl → MgCl + H₂",
+    "Mg + 2HCl → MgCl₂ + H₂"
+   ],
+   "answer": 3,
+   "explain": "Magnesium displaces hydrogen from hydrochloric acid forming magnesium chloride and hydrogen gas: Mg + 2HCl → MgCl₂ + H₂.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0f823d5243",
+   "date": "2026-12-10",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "When excess sodium hydroxide reacts with sulfuric acid, which salt is produced?",
+   "options": [
+    "Na₂SO₃",
+    "Na₂SO₄",
+    "Na₂S",
+    "NaHSO₄"
+   ],
+   "answer": 1,
+   "explain": "With excess NaOH, sulfuric acid is neutralised completely to give sodium sulfate, Na₂SO₄.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad1f35af613",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following statements about the temperature dependence of the equilibrium constant Kp is correct?",
+   "options": [
+    "Kp increases as temperature rises for endothermic reactions.",
+    "Kp always decreases with temperature irrespective of reaction type.",
+    "Kp decreases as temperature rises for endothermic reactions.",
+    "Kp remains unchanged with temperature for endothermic reactions."
+   ],
+   "answer": 0,
+   "explain": "For an endothermic reaction, raising the temperature shifts the equilibrium toward products, so Kp increases.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a94f3bfa582",
+   "date": "2026-12-10",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which reagent converts a primary alcohol to an aldehyde without further oxidation?",
+   "options": [
+    "Lithium aluminium hydride (LiAlH4)",
+    "Hydrogen gas with palladium catalyst (H₂/Pt)",
+    "Pyridinium chlorochromate (PCC)",
+    "Sodium borohydride (NaBH4)"
+   ],
+   "answer": 2,
+   "explain": "PCC is a mild oxidising agent that stops at the aldehyde stage for primary alcohols, unlike stronger oxidisers.",
+   "topic": "Organic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3ecee26ae0",
+   "date": "2026-12-10",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which article of the Indian Constitution prescribes the procedure for its amendment?",
+   "options": [
+    "Article 368",
+    "Article 324 – Election Commission",
+    "Article 352 – Emergency Provisions",
+    "Article 370 – Special Status for J&K"
+   ],
+   "answer": 0,
+   "explain": "Article 368 outlines the method by which the Constitution can be amended, including the required majorities in Parliament and, where applicable, ratification by states.",
+   "topic": "Polity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a33ae4c0e6a",
+   "date": "2026-12-10",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "In which year was the first session of the Indian National Congress held?",
+   "options": [
+    "1885",
+    "Year 1919",
+    "In 1920",
+    "In 1905"
+   ],
+   "answer": 0,
+   "explain": "The inaugural session of the Indian National Congress convened in Bombay in December 1885.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad153368665",
+   "date": "2026-12-10",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following was NOT a component of Akbar's policy of religious tolerance?",
+   "options": [
+    "Construction of new temples",
+    "Abolition of jizya tax",
+    "Appointment of Hindus in high offices",
+    "Promotion of Sulh-i-Kul"
+   ],
+   "answer": 0,
+   "explain": "Akbar abolished the jizya, appointed Hindus to important posts and promoted the doctrine of Sulh‑i‑Kul, but he did not commission the construction of new Hindu temples.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0311088368",
+   "date": "2026-12-10",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The source of the River Ganga is located at:",
+   "options": [
+    "Narmada Plateau, Madhya Pradesh",
+    "Gangotri Glacier, Uttarakhand",
+    "Brahmaputra Basin, Assam",
+    "Mahanadi Source, Odisha"
+   ],
+   "answer": 1,
+   "explain": "The Ganga originates from the Gangotri Glacier in the higher Himalayas of Uttarakhand.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaab60171fa",
+   "date": "2026-12-10",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, at approximately what age does the formal operational stage, characterized by abstract reasoning, typically emerge?",
+   "options": [
+    "About 6 years",
+    "About 14 years",
+    "About 8 years",
+    "About 11 years"
+   ],
+   "answer": 3,
+   "explain": "Piaget placed the onset of the formal operational stage around 11‑12 years, when adolescents begin to think hypothetically and abstractly.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a87c2f61f75",
+   "date": "2026-12-10",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which statement best defines Vygotsky’s Zone of Proximal Development (ZPD)?",
+   "options": [
+    "The stage where a child develops moral reasoning about right and wrong.",
+    "The level at which a child can repeat learned behavior accurately and consistently.",
+    "Tasks a child can solve independently without adult assistance.",
+    "The difference between a child’s current ability and what they can do with help."
+   ],
+   "answer": 3,
+   "explain": "The ZPD is the gap between what a learner can achieve alone and what they can achieve with guidance from a more knowledgeable other.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a98473f1a1c",
+   "date": "2026-12-10",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In Kohlberg’s theory of moral development, which stage involves reasoning based on social contracts and individual rights?",
+   "options": [
+    "Stage 6 – Universal ethical principles & justice",
+    "Stage 3 – Interpersonal relationships",
+    "Stage 4 – Maintaining social order",
+    "Stage 5 – Social contract & individual rights"
+   ],
+   "answer": 3,
+   "explain": "Stage 5 (post‑conventional) is characterized by an understanding of social contracts and the protection of individual rights.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3bdf0030a8",
+   "date": "2026-12-10",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to the National Education Policy 2020, what is the target Gross Enrolment Ratio (GER) in higher education by the year 2030?",
+   "options": [
+    "55 percent",
+    "45 percent",
+    "50%",
+    "40 percent"
+   ],
+   "answer": 2,
+   "explain": "NEP 2020 aims to raise the GER in higher education to 50% by 2030.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4bd1af3f60",
+   "date": "2026-12-10",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Under the Right to Education (RTE) Act, 2009, free and compulsory education is guaranteed for children of which age range?",
+   "options": [
+    "8 to 14 years",
+    "6 to 12 years",
+    "6 to 14 years inclusive",
+    "6 to 14 years"
+   ],
+   "answer": 3,
+   "explain": "The RTE Act mandates free and compulsory education for all children aged 6 to 14 years.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa46101e711",
+   "date": "2026-12-10",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which writ is primarily used to secure the release of a person detained unlawfully?",
+   "options": [
+    "Mandamus",
+    "Certiorari",
+    "Habeas Corpus",
+    "Prohibition"
+   ],
+   "answer": 2,
+   "explain": "Habeas Corpus is the constitutional remedy that commands a detaining authority to produce the detained person before the court.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1d64c21e17",
+   "date": "2026-12-10",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which amendment introduced the Ninth Schedule to the Constitution?",
+   "options": [
+    "Fifth Amendment",
+    "First Amendment",
+    "Ninth Amendment",
+    "Seventh Amendment"
+   ],
+   "answer": 1,
+   "explain": "The First Amendment (1951) added the Ninth Schedule to protect certain agrarian and land‑reform laws from judicial review.",
+   "topic": "Amendments, emergency & federal structure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abffe24faa7",
+   "date": "2026-12-10",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is not a fundamental right under the Constitution after the 44th Amendment?",
+   "options": [
+    "Right to Property",
+    "Right to Freedom of Speech",
+    "Right to Equality",
+    "Right to Education"
+   ],
+   "answer": 0,
+   "explain": "The Right to Property was removed from the list of fundamental rights by the 44th Amendment and is now a legal right under Article 300A.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "da7770586f2",
    "date": "2026-12-09",
@@ -285,6 +1208,236 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a17b8587452",
+   "date": "2026-12-09",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding 'Sagarmala 2.0' recently approved by the Union Cabinet:\n1. It has been approved with an outlay of Rs 8,872.85 crore.\n2. It aims to promote port-led development and maritime infrastructure.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Union Cabinet approved Sagarmala 2.0 with a total outlay of Rs 8,872.85 crore. The scheme is aimed at promoting port-led development and strengthening maritime infrastructure.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347684",
+   "verified": false,
+   "why": [
+    "Incorrect, because statement 2 is also correct according to the headline.",
+    "Incorrect, because statement 1 is also correct according to the headline.",
+    "Correct, as both statements accurately reflect the details given in the headline.",
+    "Incorrect, as both statements 1 and 2 are true based on the headline."
+   ]
+  },
+  {
+   "id": "a3a8b74f0a4",
+   "date": "2026-12-09",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which state will host the 11th World Ayurveda Congress and National AROGYA Expo from December 10 to 13?",
+   "options": [
+    "Odisha",
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Tamil Nadu"
+   ],
+   "answer": 0,
+   "explain": "Odisha is hosting the 11th World Ayurveda Congress and National AROGYA Expo from December 10 to 13. This event is scheduled to take place across these four days.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347748",
+   "verified": false,
+   "why": [
+    "Correct, Odisha is specified as the host state in the headline.",
+    "Incorrect, Odisha is the host state, not Rajasthan.",
+    "Incorrect, Odisha is the host state, not Uttar Pradesh.",
+    "Incorrect, Odisha is the host state, not Tamil Nadu."
+   ]
+  },
+  {
+   "id": "a0563fb18d9",
+   "date": "2026-12-09",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which Ministry is strengthening the safety, health protection, and social security of sanitation workers under the NAMASTE scheme?",
+   "options": [
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Communications",
+    "Ministry of Textiles",
+    "Ministry of Ports, Shipping and Waterways"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Social Justice and Empowerment is executing measures under the NAMASTE scheme for sanitation workers. It focuses on strengthening their safety, health protection, and social security.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347743",
+   "verified": false,
+   "why": [
+    "Correct, as the Ministry of Social Justice and Empowerment is implementing this under the NAMASTE scheme.",
+    "Incorrect, this action is undertaken by the Ministry of Social Justice and Empowerment.",
+    "Incorrect, this action is undertaken by the Ministry of Social Justice and Empowerment.",
+    "Incorrect, this action is undertaken by the Ministry of Social Justice and Empowerment."
+   ]
+  },
+  {
+   "id": "a5a555f8b97",
+   "date": "2026-12-09",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Three Indian antiquities were recently brought back from which country and handed over to the Archaeological Survey of India?",
+   "options": [
+    "Australia",
+    "Japan",
+    "United Kingdom",
+    "United States"
+   ],
+   "answer": 0,
+   "explain": "Three Indian antiquities were brought back to India from Australia. They were subsequently handed over to the Archaeological Survey of India.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347705",
+   "verified": false,
+   "why": [
+    "Correct, the antiquities were brought back from Australia.",
+    "Incorrect, Australia is the country mentioned in the headline.",
+    "Incorrect, Australia is the country mentioned in the headline.",
+    "Incorrect, Australia is the country mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aa24105ff0b",
+   "date": "2026-12-09",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Where was the 'Watershed Samvad' organized, emphasizing community participation along with soil and water conservation?",
+   "options": [
+    "Jaipur",
+    "Varanasi",
+    "Bhubaneswar",
+    "New Delhi"
+   ],
+   "answer": 0,
+   "explain": "The 'Watershed Samvad' was organized in Jaipur. The program laid special emphasis on community participation and soil and water conservation.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347749",
+   "verified": false,
+   "why": [
+    "Correct, Jaipur was the host city for 'Watershed Samvad'.",
+    "Incorrect, the event took place in Jaipur.",
+    "Incorrect, the event took place in Jaipur.",
+    "Incorrect, the event took place in Jaipur."
+   ]
+  },
+  {
+   "id": "ad1e824db89",
+   "date": "2026-12-09",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding MY Bharat's 'Viksit Bharat Yuva Samvad - Nari Shakti Edition':\n1. It was launched in Uttar Pradesh.\n2. On the first day, programs were held across three districts.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "MY Bharat launched the 'Viksit Bharat Yuva Samvad - Nari Shakti Edition' in Uttar Pradesh. On its first day, events were conducted across three districts.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347784",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements accurately state facts from the headline.",
+    "Incorrect, since both statements 1 and 2 are correct."
+   ]
+  },
+  {
+   "id": "a3148c1703d",
+   "date": "2026-12-09",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Who is the Union Communications Minister hosting a special event to celebrate telecom's role in bringing nearly 50 crore people out of poverty?",
+   "options": [
+    "Shri Jyotiraditya M. Scindia",
+    "Dr. Mansukh Mandaviya",
+    "Shri Giriraj Singh",
+    "Dr. Jitendra Singh"
+   ],
+   "answer": 0,
+   "explain": "Union Communications Minister Shri Jyotiraditya M. Scindia will host a special event at his residence. The event celebrates telecom's contribution to lifting nearly 50 crore people out of poverty.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347745",
+   "verified": false,
+   "why": [
+    "Correct, Shri Jyotiraditya M. Scindia is mentioned as the Union Communications Minister.",
+    "Incorrect, Dr. Mansukh Mandaviya is noted in a different headline.",
+    "Incorrect, Shri Giriraj Singh is the Union Minister of Textiles.",
+    "Incorrect, Dr. Jitendra Singh is mentioned in another headline."
+   ]
+  },
+  {
+   "id": "aaae72a5c14",
+   "date": "2026-12-09",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who is the Union Minister of Textiles mentioned in connection with the conceptualization of the National Designers Conclave 2026?",
+   "options": [
+    "Shri Giriraj Singh",
+    "Shri Jyotiraditya M. Scindia",
+    "Dr. Mansukh Mandaviya",
+    "Dr. Jitendra Singh"
+   ],
+   "answer": 0,
+   "explain": "Shri Giriraj Singh is identified as the Union Minister of Textiles in the news headline. The National Designers Conclave 2026 is credited as his concept.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347739",
+   "verified": false,
+   "why": [
+    "Correct, Shri Giriraj Singh is the Union Minister of Textiles.",
+    "Incorrect, Shri Jyotiraditya M. Scindia is the Union Communications Minister.",
+    "Incorrect, Dr. Mansukh Mandaviya holds a different portfolio.",
+    "Incorrect, Dr. Jitendra Singh is mentioned in a different headline."
+   ]
   },
   {
    "id": "db7c99a3aab",
@@ -14078,7 +15231,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-09",
- "subjects_on": "2026-12-09",
- "subjects_n": 2
+ "drafted_on": "2026-12-10",
+ "subjects_on": "2026-12-10",
+ "subjects_n": 30
 };
