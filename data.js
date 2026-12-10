@@ -1,7 +1,567 @@
 window.CA_DATA = {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d37c455b6fb",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The square root of 784 is:",
+   "options": [
+    "30",
+    "28",
+    "27",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "28 x 28 = 784.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "df65e580d98",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Mixed",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In how many ways can 2 students be chosen from a group of 5?",
+   "options": [
+    "12",
+    "9",
+    "20",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "C(5,2) = 10.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5b52264c0b",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 114 is divided by 9?",
+   "options": [
+    "5",
+    "6",
+    "0",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "114 = 9 x 12 + 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d213ab11c8a",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The marked price of a shirt is Rs 2000. After a discount of 10%, the price paid (in Rs) is:",
+   "options": [
+    "1800",
+    "2160",
+    "1980",
+    "900"
+   ],
+   "answer": 0,
+   "explain": "2000 x 90/100 = 1800.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfa7827fbda",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 13, 5, 8, 19, 6 is:",
+   "options": [
+    "8",
+    "13",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Sorted: 5, 6, 8, 13, 19; middle = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d215b1750f7",
+   "date": "2026-12-11",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 135 is:",
+   "options": [
+    "10",
+    "9",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "135 = 3^3 x 5^1; factors = (3+1)(1+1) = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d117974653e",
+   "date": "2026-12-11",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: Leopard, Cow, Wolf, Tiger",
+   "options": [
+    "Tiger",
+    "Leopard",
+    "Cow",
+    "Wolf"
+   ],
+   "answer": 2,
+   "explain": "Cow is a domestic animal; the rest are wild.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de23513912c",
+   "date": "2026-12-11",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rohit walks 9 km towards the east and then 5 km towards the west. How far is he from the starting point (in km)?",
+   "options": [
+    "14",
+    "5",
+    "9",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "East and west cancel out: |9 - 5| = 4 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d90788d38b3",
+   "date": "2026-12-11",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, R = 5, S = 4, P = 3, Q = 1. What is the code for SPR?",
+   "options": [
+    "435",
+    "145",
+    "534",
+    "415"
+   ],
+   "answer": 0,
+   "explain": "Replace each letter with its number: 4 3 5.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8abe09c00c",
+   "date": "2026-12-11",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd number out: 4, 6, 2, 5",
+   "options": [
+    "5",
+    "6",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "5 is odd; the others are even.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a7b85cb4066",
+   "date": "2026-12-11",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Consumer Protection Act, 2019, what is the maximum pecuniary jurisdiction of a District Consumer Disputes Redressal Commission (DCDRC)?",
+   "options": [
+    "₹5 crore",
+    "₹20 crore",
+    "₹10 crore",
+    "₹1 crore"
+   ],
+   "answer": 3,
+   "explain": "A DCDRC can entertain complaints where the value of goods or services and the compensation claimed does not exceed Rs. 1 crore.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad836360ebe",
+   "date": "2026-12-11",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which provision of the Information Technology Act, 2000 defines the term \"electronic signature\"?",
+   "options": [
+    "Section 7 (digital signature)",
+    "Section 6 (authentication)",
+    "Section 5 (definition)",
+    "Section 9 (offences)"
+   ],
+   "answer": 2,
+   "explain": "Section 5 of the IT Act provides the definition of an electronic signature, while the other sections deal with different aspects.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a97d5e57703",
+   "date": "2026-12-11",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Hindu Marriage Act, 1955, the minimum legal age for a male to marry is:",
+   "options": [
+    "23 years (minimum)",
+    "27 years (minimum)",
+    "21 years",
+    "25 years (minimum)"
+   ],
+   "answer": 2,
+   "explain": "The Act specifies that a male may marry only after attaining the age of 21 years; the other ages are not prescribed.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aabc4ff4cd9",
+   "date": "2026-12-11",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "If the price of 12 pens is Rs 180, what is the price of 7 pens at the same rate?",
+   "options": [
+    "Rs 105",
+    "Rs 110",
+    "Rs 95",
+    "Rs 100"
+   ],
+   "answer": 0,
+   "explain": "Price per pen = 180 ÷ 12 = Rs 15; for 7 pens = 7 × 15 = Rs 105.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76b6885cb3",
+   "date": "2026-12-11",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "If today is Monday, what day of the week will it be 100 days later?",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Monday"
+   ],
+   "answer": 1,
+   "explain": "100 ÷ 7 leaves a remainder of 2; two days after Monday is Wednesday.",
+   "topic": "Comprehension & logic",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac4b66b0757",
+   "date": "2026-12-11",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which salt is formed when a strong acid reacts with a weak base?",
+   "options": [
+    "Potassium sulphate",
+    "Calcium carbonate",
+    "Sodium chloride",
+    "Ammonium nitrate"
+   ],
+   "answer": 3,
+   "explain": "A strong acid (e.g., HNO₃) reacting with a weak base (e.g., NH₄OH) yields ammonium nitrate, a salt of a strong acid and a weak base.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afecc865d9d",
+   "date": "2026-12-11",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What type of image is produced by a convex lens when the object is placed beyond twice the focal length?",
+   "options": [
+    "Virtual, upright, larger",
+    "Real, inverted, smaller",
+    "Virtual, inverted, smaller",
+    "Real, upright, larger"
+   ],
+   "answer": 1,
+   "explain": "For an object beyond 2f, a convex lens forms a real, inverted image that is reduced in size.",
+   "topic": "Light",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae1d38f3417",
+   "date": "2026-12-11",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the pH of a 0.01 M solution of HCl at 25 °C?",
+   "options": [
+    "1.00",
+    "2.00",
+    "4.00",
+    "3.00"
+   ],
+   "answer": 1,
+   "explain": "pH = –log[H⁺] = –log 0.01 = 2.00 for a strong acid that dissociates completely.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a227612e50b",
+   "date": "2026-12-11",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The oxidation state of chromium in potassium dichromate (K₂Cr₂O₇) is:",
+   "options": [
+    "+5",
+    "+6",
+    "+3",
+    "+2"
+   ],
+   "answer": 1,
+   "explain": "Each oxygen is –2, total –14; K contributes +2, so the two Cr atoms together must be +12, giving +6 per Cr.",
+   "topic": "Inorganic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5d23d342a8",
+   "date": "2026-12-11",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article was inserted by the 86th Amendment to make education a fundamental right?",
+   "options": [
+    "Article 45",
+    "Article 21A",
+    "Article 19(1)(g) – Freedom to practice any profession",
+    "Article 21"
+   ],
+   "answer": 1,
+   "explain": "The 86th Amendment (2002) added Article 21A, guaranteeing the right to free and compulsory education for children aged 6‑14.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a28d54a2352",
+   "date": "2026-12-11",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In which case did the Supreme Court lay down the \"basic structure doctrine\"?",
+   "options": [
+    "S. R. Bommai v. Union of India",
+    "Golaknath v. State of Punjab – limitation on amendment power",
+    "Minerva Mills Ltd. v. Union of India",
+    "Kesavananda Bharati v. State of Kerala"
+   ],
+   "answer": 3,
+   "explain": "The 1973 Kesavananda Bharati case held that Parliament cannot amend the Constitution's basic structure.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a12128346ae",
+   "date": "2026-12-11",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article empowers the President to proclaim a national emergency on the grounds of war or external aggression?",
+   "options": [
+    "Article 356",
+    "Article 352(2) – for war or external aggression",
+    "Article 360",
+    "Article 352"
+   ],
+   "answer": 3,
+   "explain": "Article 352 allows the President to declare a national emergency when war or external aggression threatens India.",
+   "topic": "Amendments, emergency & federal structure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a17095425ae",
+   "date": "2026-12-11",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following is a sex‑linked recessive disorder in humans?",
+   "options": [
+    "Sickle cell anemia",
+    "Cystic fibrosis",
+    "Phenylketonuria",
+    "Hemophilia"
+   ],
+   "answer": 3,
+   "explain": "Hemophilia is caused by mutations on the X chromosome and shows recessive inheritance, affecting mainly males.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7a503b288e",
+   "date": "2026-12-11",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "During which phase of the menstrual cycle does the endometrium become secretory under the influence of progesterone?",
+   "options": [
+    "Follicular phase",
+    "Menstrual phase",
+    "Luteal phase",
+    "Proliferative phase"
+   ],
+   "answer": 2,
+   "explain": "After ovulation, progesterone secreted by the corpus luteum converts the proliferative endometrium into a secretory one.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d3eeccbf691",
    "date": "2026-12-10",
@@ -924,6 +1484,177 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a776189f7e2",
+   "date": "2026-12-10",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "India recently launched an Energy Security Partnership with which of the following countries?",
+   "options": [
+    "United States",
+    "United Kingdom",
+    "Russia",
+    "Japan"
+   ],
+   "answer": 0,
+   "explain": "India and the United States have launched the India-US Energy Security Partnership. The initiative focuses on bilateral energy security collaboration.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348037",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly mentions the launch of the India-US Energy Security Partnership.",
+    "Incorrect, the partnership was launched with the United States, not the UK.",
+    "Incorrect, Russia is not mentioned in the headline.",
+    "Incorrect, Japan is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a5eb9dad085",
+   "date": "2026-12-10",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "From which state has the Election Commission of India (ECI) commenced its review of preparations for the Assembly General Elections 2027?",
+   "options": [
+    "Manipur",
+    "Mizoram",
+    "Meghalaya",
+    "Nagaland"
+   ],
+   "answer": 0,
+   "explain": "The Election Commission of India (ECI) has started reviewing election preparedness for the Assembly General Elections 2027. This review process has been initiated from Manipur.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348030",
+   "verified": false,
+   "why": [
+    "Correct, the headline states that ECI began reviewing preparations from Manipur.",
+    "Incorrect, Mizoram is not mentioned in the headline.",
+    "Incorrect, Meghalaya is not mentioned in the headline.",
+    "Incorrect, Nagaland is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ae340b778da",
+   "date": "2026-12-10",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Economic and Financial Dialogue (EFD):\n1. The 14th edition of the EFD was held between India and the United Kingdom.\n2. The dialogue was organized in New Delhi.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "India and the United Kingdom organized the 14th Economic and Financial Dialogue (EFD). The event took place in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348021",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements accurately represent the information given in the headline.",
+    "Incorrect, both statements 1 and 2 are correct."
+   ]
+  },
+  {
+   "id": "a09de0abfb4",
+   "date": "2026-12-10",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which institution organized the National Conference on 'Climate Legacy: Child Rights, Intergenerational Equity and Climate Justice in India'?",
+   "options": [
+    "National Human Rights Commission (NHRC)",
+    "National Green Tribunal (NGT)",
+    "NITI Aayog",
+    "Central Pollution Control Board (CPCB)"
+   ],
+   "answer": 0,
+   "explain": "The National Human Rights Commission (NHRC) organized the National Conference. The theme of the conference was 'Climate Legacy: Child Rights, Intergenerational Equity and Climate Justice in India'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347998",
+   "verified": false,
+   "why": [
+    "Correct, NHRC organized the national conference as stated.",
+    "Incorrect, NGT is not the organizing body mentioned.",
+    "Incorrect, NITI Aayog did not organize this conference.",
+    "Incorrect, CPCB is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aeabd2b46f4",
+   "date": "2026-12-10",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "Which edition of “Trade Watch Quarterly” was recently released by NITI Aayog?",
+   "options": [
+    "8th edition",
+    "9th edition",
+    "10th edition",
+    "12th edition"
+   ],
+   "answer": 2,
+   "explain": "NITI Aayog has released the tenth edition of its publication titled “Trade Watch Quarterly”.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348079",
+   "verified": false,
+   "why": [
+    "Incorrect, it is not the 8th edition.",
+    "Incorrect, it is not the 9th edition.",
+    "Correct, the headline explicitly specifies the tenth edition.",
+    "Incorrect, it is not the 12th edition."
+   ]
+  },
+  {
+   "id": "a717b626b1f",
+   "date": "2026-12-10",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKSSB"
+   ],
+   "q": "Which organization launched the 'Incompliance Information Response Portal' allowing employers to respond online to non-compliance intimations?",
+   "options": [
+    "Employees' Provident Fund Organisation (EPFO)",
+    "Employees' State Insurance Corporation (ESIC)",
+    "Pension Fund Regulatory and Development Authority (PFRDA)",
+    "Reserve Bank of India (RBI)"
+   ],
+   "answer": 0,
+   "explain": "The Employees' Provident Fund Organisation (EPFO) has launched the 'Incompliance Information Response Portal'. Employers can now use this portal to respond online to notices and messages regarding non-compliance.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347972",
+   "verified": false,
+   "why": [
+    "Correct, EPFO launched the portal as stated in the headline.",
+    "Incorrect, ESIC is not mentioned in the headline.",
+    "Incorrect, PFRDA is not the launching body.",
+    "Incorrect, RBI is not associated with this announcement."
+   ]
   },
   {
    "id": "da7770586f2",
@@ -15231,7 +15962,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-10",
- "subjects_on": "2026-12-10",
- "subjects_n": 30
+ "drafted_on": "2026-12-11",
+ "subjects_on": "2026-12-11",
+ "subjects_n": 14
 };
