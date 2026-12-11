@@ -1,7 +1,934 @@
 window.CA_DATA = {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d05675e24ac",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man travels from A to B at 20 km/h and returns at 30 km/h. His average speed for the whole trip is:",
+   "options": [
+    "25 km/h",
+    "21 km/h",
+    "27 km/h",
+    "24 km/h"
+   ],
+   "answer": 3,
+   "explain": "Average speed = 2ab/(a+b) = 24 km/h.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc00c97236d",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 8% simple interest per annum, a sum earns Rs 1600 in 5 years. The sum (in Rs) is:",
+   "options": [
+    "3600",
+    "4800",
+    "2000",
+    "4000"
+   ],
+   "answer": 3,
+   "explain": "P = I x 100/(r x t) = 1600 x 100/(8 x 5) = 4000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d437012824e",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (2 + 4) x 6",
+   "options": [
+    "42",
+    "26",
+    "36",
+    "30"
+   ],
+   "answer": 2,
+   "explain": "(6) x 6 = 36.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d78bd89fce9",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two trains of total length 300 m run in opposite directions at 60 km/h and 40 km/h. The time they take to cross each other is (in seconds):",
+   "options": [
+    "9.8",
+    "10.8",
+    "15.8",
+    "11.8"
+   ],
+   "answer": 1,
+   "explain": "Relative speed = 100 km/h = 27.78 m/s; time = 300/27.78 = 10.8 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc599983f17",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 36 and 48 is:",
+   "options": [
+    "17",
+    "14",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "HCF(36,48) = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "daab55d4180",
+   "date": "2026-12-12",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 10000 gives simple interest of Rs 1600 in 2 years. The rate of interest per annum is:",
+   "options": [
+    "6%",
+    "10%",
+    "8%",
+    "12%"
+   ],
+   "answer": 2,
+   "explain": "r = 1600 x 100/(10000 x 2) = 8%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d06ad877d3e",
+   "date": "2026-12-12",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sunil is the brother of Seema. Seema is the daughter of Rakesh. How is Sunil related to Rakesh?",
+   "options": [
+    "Brother",
+    "Nephew",
+    "Father",
+    "Son"
+   ],
+   "answer": 3,
+   "explain": "Sunil is the brother of Rakesh's daughter Seema, so Sunil is Rakesh's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddf43cc61f7",
+   "date": "2026-12-12",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 29, Mohit is 8th from the top and Sam is 6th from the bottom. How many students are between them?",
+   "options": [
+    "17",
+    "15",
+    "13",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "Between = 29 - (8 + 6) = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6cc2e42340",
+   "date": "2026-12-12",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row of 24 students, Sonu is 17th from the left. What is his position from the right?",
+   "options": [
+    "6th",
+    "8th",
+    "7th",
+    "9th"
+   ],
+   "answer": 1,
+   "explain": "Position from right = 24 - 17 + 1 = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de3139f9430",
+   "date": "2026-12-12",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man faces South and turns right (90 degrees). He now faces:",
+   "options": [
+    "East",
+    "South",
+    "North",
+    "West"
+   ],
+   "answer": 3,
+   "explain": "Turning right from South makes him face West.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ac50ba63e50",
+   "date": "2026-12-12",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The direction of the electric field at a point due to a positive point charge Q is",
+   "options": [
+    "radially outward",
+    "perpendicular to the line joining the charge and point",
+    "along the line joining the charge and point",
+    "tangential to a circle"
+   ],
+   "answer": 0,
+   "explain": "Electric field lines originate from positive charges and point radially away from them.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae515471d32",
+   "date": "2026-12-12",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "If the temperature of a metallic conductor is increased, its resistance",
+   "options": [
+    "decreases",
+    "increases",
+    "first increases then decreases",
+    "remains unchanged"
+   ],
+   "answer": 1,
+   "explain": "For metals, resistivity rises with temperature because lattice vibrations scatter electrons more strongly.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4767499c70",
+   "date": "2026-12-12",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which equation correctly represents the combustion of methane?",
+   "options": [
+    "CH4 + O2 → C + 2H2O",
+    "CH4 + 2O2 → CO + 2H2O",
+    "CH4 + 2O2 → CO2 + 2H2O",
+    "CH4 + O2 → CO + 2H2O"
+   ],
+   "answer": 2,
+   "explain": "Combustion of methane requires two moles of oxygen and yields carbon dioxide and water; the balanced equation is CH4 + 2O2 → CO2 + 2H2O.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acc8a595515",
+   "date": "2026-12-12",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What salt is formed when hydrochloric acid reacts with sodium hydroxide?",
+   "options": [
+    "Sodium chloride (NaCl)",
+    "Potassium chloride (KCl)",
+    "Calcium chloride (CaCl2)",
+    "Magnesium chloride (MgCl2)"
+   ],
+   "answer": 0,
+   "explain": "Acid‑base neutralisation of HCl with NaOH yields sodium chloride, the common table salt.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae0da659af2",
+   "date": "2026-12-12",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, which stage characterises the cognitive abilities of a 9‑year‑old child?",
+   "options": [
+    "Formal operational stage",
+    "Preoperational stage period",
+    "Concrete operational stage",
+    "Sensorimotor stage period"
+   ],
+   "answer": 2,
+   "explain": "Piaget's concrete operational stage (approximately ages 7‑11) involves logical reasoning about concrete objects and events.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0e40921418",
+   "date": "2026-12-12",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which of the following is a core principle of Universal Design for Learning (UDL)?",
+   "options": [
+    "Provide multiple means of engagement",
+    "Use only one mode of instruction",
+    "Focus solely on high‑achieving learners",
+    "Assess only at the end of year"
+   ],
+   "answer": 0,
+   "explain": "UDL calls for multiple means of engagement, representation, and action/expression to meet diverse learner needs.",
+   "topic": "Inclusive education & assessment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a95f1c2b512",
+   "date": "2026-12-12",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In primary mathematics, the most effective way to introduce fractions is to:",
+   "options": [
+    "Assign independent worksheet drills",
+    "Use manipulatives such as fraction strips",
+    "Require memorisation of fraction tables",
+    "Deliver a lecture with textbook definitions only"
+   ],
+   "answer": 1,
+   "explain": "Concrete manipulatives help children visualise part‑whole relationships, fostering deeper conceptual understanding.",
+   "topic": "Pedagogy of subjects",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abdb2f65816",
+   "date": "2026-12-12",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the length of a standard badminton court for singles play?",
+   "options": [
+    "13.6 m",
+    "13.2 m",
+    "13.0 m",
+    "13.4 m"
+   ],
+   "answer": 3,
+   "explain": "The singles court measures 13.4 metres (44 ft) in length, as specified by the BWF regulations.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aeaba5534d3",
+   "date": "2026-12-12",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which sport uses a \"puck\" as the primary object of play?",
+   "options": [
+    "Lacrosse",
+    "Field hockey",
+    "Ice hockey",
+    "Curling"
+   ],
+   "answer": 2,
+   "explain": "Ice hockey is played with a hard rubber puck, whereas the other listed sports use a ball or stone.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a24ba1c9f9a",
+   "date": "2026-12-12",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the recommended recovery position for an unconscious but breathing person?",
+   "options": [
+    "Supine with legs raised",
+    "Sitting upright",
+    "Prone with head turned",
+    "Lateral recumbent"
+   ],
+   "answer": 3,
+   "explain": "The lateral recumbent (recovery) position keeps the airway open and prevents aspiration in an unconscious but breathing individual.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abc64bfb89f",
+   "date": "2026-12-12",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "If the sequence 2, 6, 12, 20, 30, … continues, what is the 7th term?",
+   "options": [
+    "112",
+    "48",
+    "42",
+    "56"
+   ],
+   "answer": 3,
+   "explain": "The nth term is n(n+1); for n=7, 7×8 = 56.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a730434093c",
+   "date": "2026-12-12",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the sum of the interior angles of a quadrilateral?",
+   "options": [
+    "540°",
+    "1080°",
+    "360°",
+    "180°"
+   ],
+   "answer": 2,
+   "explain": "A quadrilateral can be divided into two triangles, each contributing 180°, so total = 2×180° = 360°.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afc95a1addb",
+   "date": "2026-12-12",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is NOT exempt from disclosure under the RTI Act, 2005?",
+   "options": [
+    "Statistical data on schools in a district.",
+    "Information relating to the security of the state.",
+    "Details of the deliberations of the Cabinet Committee.",
+    "Personal information of a private citizen unrelated to public interest."
+   ],
+   "answer": 0,
+   "explain": "Statistical data that does not affect national security or privacy is generally not exempt and must be disclosed on request.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae2ab82ddd0",
+   "date": "2026-12-12",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the DPDP Act, 2023, which of the following is classified as 'sensitive personal data'?",
+   "options": [
+    "Educational qualification of a job applicant.",
+    "Passport number of an Indian citizen.",
+    "Medical history of a patient.",
+    "Bank account balance of a customer."
+   ],
+   "answer": 2,
+   "explain": "Medical history is listed as sensitive personal data because it reveals health-related information about an individual.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a635d4f8d26",
+   "date": "2026-12-12",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to NEP 2020, what is the recommended student‑teacher ratio for primary schools (Classes I‑V)?",
+   "options": [
+    "40:1",
+    "45:1",
+    "35:1",
+    "30:1"
+   ],
+   "answer": 3,
+   "explain": "NEP 2020 proposes a ratio of 30 students per teacher for primary classes to improve learning outcomes.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5fa4e0e9cc",
+   "date": "2026-12-12",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which statutory body is responsible for the accreditation of teacher‑education programmes in India?",
+   "options": [
+    "All India Council for Technical Education",
+    "National Council for Teacher Education",
+    "University Grants Commission",
+    "National Assessment and Accreditation Council"
+   ],
+   "answer": 1,
+   "explain": "The NCTE, established under the NCTE Act 1993, regulates and accredits teacher‑education institutions.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7bd15ea113",
+   "date": "2026-12-12",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Sakshya Adhiniyam 2023, which section defines “relevant evidence”?",
+   "options": [
+    "Section 3",
+    "Section 9",
+    "Section 5",
+    "Section 7"
+   ],
+   "answer": 0,
+   "explain": "Section 3 of the BSA provides the definition of relevant evidence, i.e., evidence that may make a fact in issue more or less probable.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7a5f025ffc",
+   "date": "2026-12-12",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In the Bharatiya Nagarik Suraksha Sanhita 2023, which section deals with the definition of “unlawful assembly”?",
+   "options": [
+    "Section 151",
+    "Section 141",
+    "Section 156",
+    "Section 146"
+   ],
+   "answer": 1,
+   "explain": "Section 141 of the BNSS defines an unlawful assembly, mirroring the provision in the earlier IPC.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab31a15ae44",
+   "date": "2026-12-12",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Bharatiya Nyaya Sanhita 2023, children below what age are presumed incapable of committing an offence?",
+   "options": [
+    "Six years",
+    "Nine years",
+    "Eight years",
+    "Seven years"
+   ],
+   "answer": 3,
+   "explain": "Section 82 of the BNS states that a child under seven years of age is deemed incapable of forming criminal intent.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaa61fcd152",
+   "date": "2026-12-12",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which statement correctly describes Mendel's law of independent assortment?",
+   "options": [
+    "Alleles of genes on the same chromosome are inherited together unless crossing over occurs.",
+    "Alleles segregate during meiosis I and recombine during meiosis II.",
+    "Alleles of genes on different chromosomes segregate into gametes independently of each other.",
+    "Dominant alleles mask recessive alleles in heterozygous condition."
+   ],
+   "answer": 2,
+   "explain": "Independent assortment states that alleles of genes located on different chromosomes are distributed to gametes independently during meiosis.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76f8832527",
+   "date": "2026-12-12",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the male reproductive system, which structure is primarily responsible for the conversion of testosterone to dihydrotestosterone (DHT)?",
+   "options": [
+    "Prostate gland, where 5α‑reductase converts testosterone into dihydrotestosterone.",
+    "Epididymis, the site where sperm acquire motility and fertilizing ability.",
+    "Seminal vesicles, which secrete fructose-rich fluid for sperm motility.",
+    "Bulbourethral glands, which produce a lubricating mucus before ejaculation."
+   ],
+   "answer": 0,
+   "explain": "The prostate contains the enzyme 5α‑reductase that converts testosterone into the more potent androgen DHT.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2c6481c984",
+   "date": "2026-12-12",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "If it rains, the ground gets wet. The ground is not wet. Which statement must be true?",
+   "options": [
+    "It is raining.",
+    "The ground is dry.",
+    "It may be raining.",
+    "It is not raining."
+   ],
+   "answer": 3,
+   "explain": "The contrapositive of \"if it rains then the ground gets wet\" is \"if the ground is not wet then it is not raining\".",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aad096d3ac1",
+   "date": "2026-12-12",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "What is the value of √144?",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "12 × 12 = 144, so the square root of 144 is 12.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a08e7892da9",
+   "date": "2026-12-12",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In which case did the Supreme Court expand the interpretation of Article 21 to include the right to personal liberty and due process?",
+   "options": [
+    "Indira Nehru Gandhi v. Raj Narain",
+    "S. R. Bommai v. Union of India",
+    "Kesavananda Bharati v. State of Kerala",
+    "Maneka Gandhi v. Union of India"
+   ],
+   "answer": 3,
+   "explain": "Maneka Gandhi (1978) held that the procedure established by law must be just, fair and reasonable, thereby broadening Article 21.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af5941c1675",
+   "date": "2026-12-12",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "The right to form associations or unions is guaranteed under which part of the Constitution?",
+   "options": [
+    "Part IVA",
+    "Part IV",
+    "Part V",
+    "Part III"
+   ],
+   "answer": 3,
+   "explain": "Freedom of association is a fundamental right enshrined in Part III of the Constitution.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aab565ea22c",
+   "date": "2026-12-12",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which writ is issued by the Supreme Court to enforce the performance of a public duty?",
+   "options": [
+    "Mandamus",
+    "Prohibition",
+    "Habeas Corpus",
+    "Certiorari"
+   ],
+   "answer": 0,
+   "explain": "A writ of mandamus commands a public authority to perform a duty it is legally obliged to carry out.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4219bce52b",
+   "date": "2026-12-12",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "In which year did India ratify the Paris Climate Agreement?",
+   "options": [
+    "2018",
+    "the year 2017",
+    "2015",
+    "2016"
+   ],
+   "answer": 3,
+   "explain": "India ratified the Paris Agreement on 2 October 2016, committing to its climate‑change targets.",
+   "topic": "Environment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad0e924c900",
+   "date": "2026-12-12",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which chemical element has atomic number 79?",
+   "options": [
+    "Platinum",
+    "Copper",
+    "Gold",
+    "Silver"
+   ],
+   "answer": 2,
+   "explain": "Gold is the element with atomic number 79 in the periodic table.",
+   "topic": "Science & tech",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4745dffc0c",
+   "date": "2026-12-12",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following rivers is a tributary of the Ganga?",
+   "options": [
+    "Brahmaputra River",
+    "Yamuna River",
+    "Narmada River",
+    "Godavari River"
+   ],
+   "answer": 1,
+   "explain": "The Yamuna joins the Ganga at Allahabad (Prayagraj), making it a major tributary.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1db21889ac",
+   "date": "2026-12-12",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In India's Gross Domestic Product for the fiscal year 2022‑23, which sector contributed the highest share?",
+   "options": [
+    "Agriculture sector",
+    "Manufacturing sector",
+    "Services sector",
+    "Construction sector"
+   ],
+   "answer": 2,
+   "explain": "The services sector consistently accounts for about 55‑60% of India's GDP, the largest share among all sectors.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d37c455b6fb",
    "date": "2026-12-11",
@@ -561,6 +1488,256 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4cb0aa538b",
+   "date": "2026-12-11",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "Where did Prime Minister Narendra Modi launch the Khelo India Youth Games 2026?",
+   "options": [
+    "Hyderabad",
+    "Bengaluru",
+    "Chennai",
+    "New Delhi"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Narendra Modi launched the Khelo India Youth Games 2026 in Hyderabad. He urged young athletes to compete with enthusiasm and sportsmanship.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348652",
+   "verified": false,
+   "why": [
+    "Hyderabad is the exact location mentioned in the headline where the games were launched.",
+    "Bengaluru is incorrect as it is not mentioned.",
+    "Chennai is incorrect as it is not mentioned.",
+    "New Delhi is incorrect as it is not mentioned."
+   ]
+  },
+  {
+   "id": "aac4c067ca8",
+   "date": "2026-12-11",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Who attended the final ceremony of the All India DAD Quiz Competition 2026 as the Defence Secretary?",
+   "options": [
+    "Rajesh Kumar Singh",
+    "Giridhar Aramane",
+    "Ajay Kumar",
+    "Sanjay Kumar"
+   ],
+   "answer": 0,
+   "explain": "Defence Secretary Rajesh Kumar Singh participated in the final ceremony of the All India DAD Quiz Competition 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348630",
+   "verified": false,
+   "why": [
+    "Rajesh Kumar Singh is directly named as the Defence Secretary who attended the event.",
+    "Giridhar Aramane is not mentioned in the headline.",
+    "Ajay Kumar is not mentioned in the headline.",
+    "Sanjay Kumar is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a9edc2b78a2",
+   "date": "2026-12-11",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the recent review meeting by the CAQM:\n1. The CAQM reviewed the implementation of the Winter Action Plan in Ghaziabad and Hapur.\n2. Directions were issued to ensure concrete progress in pollution control.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Commission for Air Quality Management (CAQM) reviewed the Winter Action Plan implementation in Ghaziabad and Hapur. It issued instructions to ensure concrete progress in air pollution control.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608",
+   "verified": false,
+   "why": [
+    "Statement 1 alone is incomplete because statement 2 is also correct according to the headline.",
+    "Statement 2 alone is incomplete because statement 1 is also correct according to the headline.",
+    "Both statements 1 and 2 accurately reflect the facts stated in the headline.",
+    "Neither is incorrect because both statements are true according to the headline."
+   ]
+  },
+  {
+   "id": "a2ba89afc61",
+   "date": "2026-12-11",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "Under which event did the Indian Army showcase innovations developed by soldiers?",
+   "options": [
+    "'Inno-Yoddha 2026-27'",
+    "'Sena-Navachar 2026'",
+    "'Atmanirbhar Yoddha 2026'",
+    "'Raksha-Tech 2026-27'"
+   ],
+   "answer": 0,
+   "explain": "The Indian Army showcased innovations developed by its soldiers during 'Inno-Yoddha 2026-27'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348589",
+   "verified": false,
+   "why": [
+    "'Inno-Yoddha 2026-27' is the exact name of the event mentioned in the headline.",
+    "'Sena-Navachar 2026' is incorrect.",
+    "'Atmanirbhar Yoddha 2026' is incorrect.",
+    "'Raksha-Tech 2026-27' is incorrect."
+   ]
+  },
+  {
+   "id": "a8e7b970916",
+   "date": "2026-12-11",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the Jodhpur Kaushal Mahotsav 2026:\n1. More than 60 major companies of the country will participate in the event.\n2. It aims to offer over 5,000 employment opportunities to the youth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "During the press conference for Jodhpur Kaushal Mahotsav 2026, it was highlighted that over 60 big companies will offer more than 5,000 job opportunities to the youth.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348521",
+   "verified": false,
+   "why": [
+    "Statement 1 alone is incomplete as statement 2 is also correct according to the headline.",
+    "Statement 2 alone is incomplete as statement 1 is also correct according to the headline.",
+    "Both statements accurately represent the details given in the headline.",
+    "Neither is incorrect as both statements are factually supported by the headline."
+   ]
+  },
+  {
+   "id": "acecf350beb",
+   "date": "2026-12-11",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Under Kashi Tamil Sangamam 5.0, creative activities involving over 150 students were organized at which location?",
+   "options": [
+    "Namo Ghat",
+    "Assi Ghat",
+    "Dashashwamedh Ghat",
+    "Manikarnika Ghat"
+   ],
+   "answer": 0,
+   "explain": "More than 150 students participated in creative activities organized at Namo Ghat under Kashi Tamil Sangamam 5.0.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348565",
+   "verified": false,
+   "why": [
+    "Namo Ghat is the specific ghat named in the headline.",
+    "Assi Ghat is incorrect.",
+    "Dashashwamedh Ghat is incorrect.",
+    "Manikarnika Ghat is incorrect."
+   ]
+  },
+  {
+   "id": "a33cbe8599d",
+   "date": "2026-12-11",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Where did NIPER Raebareli hold its 11th annual convocation ceremony where 110 degrees were awarded?",
+   "options": [
+    "Lucknow",
+    "Raebareli",
+    "Varanasi",
+    "Prayagraj"
+   ],
+   "answer": 0,
+   "explain": "NIPER Raebareli organized its 11th annual convocation in Lucknow. During the event, 110 students were conferred degrees and seven received gold medals.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348541",
+   "verified": false,
+   "why": [
+    "Lucknow is the exact venue mentioned where the convocation was held.",
+    "Raebareli is part of the institute's name, but the ceremony was held in Lucknow.",
+    "Varanasi is incorrect.",
+    "Prayagraj is incorrect."
+   ]
+  },
+  {
+   "id": "a976471f321",
+   "date": "2026-12-11",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "India held a bilateral meeting with which country to strengthen cooperation in Haj management?",
+   "options": [
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Qatar",
+    "Kuwait"
+   ],
+   "answer": 0,
+   "explain": "A bilateral meeting was conducted between India and Saudi Arabia to strengthen cooperation in Haj management.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348527",
+   "verified": false,
+   "why": [
+    "Saudi Arabia is the specific country mentioned in the headline.",
+    "United Arab Emirates is not mentioned.",
+    "Qatar is not mentioned.",
+    "Kuwait is not mentioned."
+   ]
+  },
+  {
+   "id": "a9083167d4f",
+   "date": "2026-12-11",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Which edition of the India-Kenya Joint Defence Cooperation Committee meeting was held in New Delhi?",
+   "options": [
+    "3rd",
+    "4th",
+    "5th",
+    "6th"
+   ],
+   "answer": 2,
+   "explain": "The 5th meeting of the India-Kenya Joint Defence Cooperation Committee was held in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348500",
+   "verified": false,
+   "why": [
+    "3rd is incorrect.",
+    "4th is incorrect.",
+    "5th is the exact edition explicitly mentioned in the headline.",
+    "6th is incorrect."
+   ]
   },
   {
    "id": "d3eeccbf691",
@@ -15962,7 +17139,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-11",
- "subjects_on": "2026-12-11",
- "subjects_n": 14
+ "drafted_on": "2026-12-12",
+ "subjects_on": "2026-12-12",
+ "subjects_n": 30
 };
