@@ -1,7 +1,1060 @@
 window.CA_DATA = {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d58ff4259fd",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Mixed",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "One card is drawn from a well-shuffled pack of 52 cards. The probability that it is a heart is:",
+   "options": [
+    "1/13",
+    "1/4",
+    "1/2",
+    "3/13"
+   ],
+   "answer": 1,
+   "explain": "13/52 = 1/4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd00c1472fe",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 218 is divided by 7?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "218 = 7 x 31 + 1.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d45bd52eb7e",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The roots of x^2 - 11x + 30 = 0 are:",
+   "options": [
+    "6 and 6",
+    "5 and 7",
+    "5 and 6",
+    "-5 and -6"
+   ],
+   "answer": 2,
+   "explain": "Sum = 11, product = 30, so roots are 5 and 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d680219f726",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 5000 gives simple interest of Rs 1000 in 4 years. The rate of interest per annum is:",
+   "options": [
+    "9%",
+    "7%",
+    "5%",
+    "3%"
+   ],
+   "answer": 2,
+   "explain": "r = 1000 x 100/(5000 x 4) = 5%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0db1f36cb2",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 6 students is 30 years. When a new student joins, the average increases by 3 year(s). The age of the new student is:",
+   "options": [
+    "56",
+    "102",
+    "26",
+    "51"
+   ],
+   "answer": 3,
+   "explain": "New age = 30 + 3 x 7 = 51.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d848c5cb838",
+   "date": "2026-12-13",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bill is Rs 5000 before tax. If 5% GST is added, the total bill (in Rs) is:",
+   "options": [
+    "10500",
+    "6562",
+    "4200",
+    "5250"
+   ],
+   "answer": 3,
+   "explain": "5000 x 105/100 = 5250.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "daf2536047d",
+   "date": "2026-12-13",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Complete the series: 8, 9, 11, 14, 18, ?",
+   "options": [
+    "21",
+    "25",
+    "23",
+    "29"
+   ],
+   "answer": 2,
+   "explain": "Differences are 1, 2, 3, 4 (rising by 1); next difference 5, so 23.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d37c92992e8",
+   "date": "2026-12-13",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man walks 6 km south and then 8 km east. How far is he from the starting point (in km)?",
+   "options": [
+    "9",
+    "12",
+    "11",
+    "10"
+   ],
+   "answer": 3,
+   "explain": "Straight-line distance = sqrt(6^2 + 8^2) = 10 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db3a2107efc",
+   "date": "2026-12-13",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "8 : 512 :: 6 : ?",
+   "options": [
+    "216",
+    "210",
+    "225",
+    "222"
+   ],
+   "answer": 0,
+   "explain": "The second number is the cube of the first, so 6 gives 216.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db29a4f7e8f",
+   "date": "2026-12-13",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 108, 63, 15, 27",
+   "options": [
+    "63",
+    "108",
+    "15",
+    "27"
+   ],
+   "answer": 2,
+   "explain": "Three numbers are multiples of 9; 15 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a4960cb7c79",
+   "date": "2026-12-13",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to the National Education Policy 2020, what is the recommended student‑teacher ratio for primary classes (Grades 1‑5)?",
+   "options": [
+    "30 students per teacher",
+    "35 students per teacher",
+    "45 students per teacher (maximum)",
+    "40 students per teacher"
+   ],
+   "answer": 0,
+   "explain": "NEP 2020 proposes a ratio of 30:1 for primary schools to ensure effective individualized attention.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae47ac0e59d",
+   "date": "2026-12-13",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "The Right of Children to Free and Compulsory Education (RTE) Act, 2009 mandates reservation of what minimum percentage of seats in private schools for children from economically weaker sections?",
+   "options": [
+    "30 %",
+    "25 %",
+    "10 %",
+    "15 %"
+   ],
+   "answer": 1,
+   "explain": "RTE 2009 requires at least 25 % of seats in private unaided schools to be reserved for children from EWS families.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9320e95d5c",
+   "date": "2026-12-13",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "An iron bar 3.75 m long is to be cut into equal lengths of 45 cm for making bolts. How many complete bolts can be produced and what length of scrap remains?",
+   "options": [
+    "7 bolts, 30 cm scrap",
+    "7 bolts, 15 cm scrap",
+    "8 bolts, 15 cm scrap",
+    "8 bolts, 5 cm scrap"
+   ],
+   "answer": 2,
+   "explain": "375 cm ÷ 45 cm = 8 full pieces; leftover = 375 cm – 8×45 cm = 15 cm.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3e354f0aef",
+   "date": "2026-12-13",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Calculate the net weight of a wooden block having dimensions 30 cm × 20 cm × 10 cm, if the density of wood is 0.75 g/cm³.",
+   "options": [
+    "4.5 kg",
+    "4.8 kg",
+    "4.2 kg",
+    "5.0 kg"
+   ],
+   "answer": 0,
+   "explain": "Volume = 30×20×10 = 6000 cm³; weight = 6000 × 0.75 = 4500 g = 4.5 kg.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9784f0bc93",
+   "date": "2026-12-13",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A wire 2 m long and of cross‑sectional area 0.5 mm² has a resistance of 4 Ω. What is the resistivity of the material?",
+   "options": [
+    "8×10⁻⁶ Ω·m",
+    "1×10⁻⁶ Ω·m",
+    "2×10⁻⁶ Ω·m",
+    "4×10⁻⁶ Ω·m"
+   ],
+   "answer": 1,
+   "explain": "ρ = R·A/L = 4 Ω·(0.5×10⁻⁶ m²)/2 m = 1×10⁻⁶ Ω·m.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae64338b62a",
+   "date": "2026-12-13",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A convex lens of focal length 12 cm forms a real image of a candle placed 18 cm from the lens. What is the image distance from the lens?",
+   "options": [
+    "6.0 cm",
+    "9.0 cm",
+    "12.0 cm",
+    "7.2 cm"
+   ],
+   "answer": 3,
+   "explain": "Using 1/f = 1/v + 1/u, 1/12 = 1/v + 1/(-18) ⇒ 1/v = 5/36 ⇒ v = 36/5 ≈ 7.2 cm (real, on the opposite side).",
+   "topic": "Optics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4a7dc55b16",
+   "date": "2026-12-13",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the maximum possible efficiency of a heat engine operating between a source at 500 K and a sink at 300 K?",
+   "options": [
+    "about 45 %",
+    "40 %",
+    "nearly 70 %",
+    "around 60 %"
+   ],
+   "answer": 1,
+   "explain": "Carnot efficiency = 1 − Tc/Th = 1 − 300/500 = 0.40, i.e., 40 %.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaddb8f87bd",
+   "date": "2026-12-13",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In turning, the cutting speed is 150 m/min and the workpiece diameter is 200 mm. What spindle speed (rpm) is required?",
+   "options": [
+    "approximately 300 rpm",
+    "roughly 190 rpm",
+    "about 150 rpm",
+    "≈240 rpm"
+   ],
+   "answer": 3,
+   "explain": "N = (1000 × V)/(π × D) = (1000 × 150)/(π × 200) ≈ 239 rpm, rounded to 240 rpm.",
+   "topic": "Manufacturing & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a44ef0d77d0",
+   "date": "2026-12-13",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the length of a standard badminton court for doubles matches?",
+   "options": [
+    "12.5 m",
+    "13.0 m",
+    "13.4 m",
+    "13.8 metres"
+   ],
+   "answer": 2,
+   "explain": "The official length for doubles badminton courts is 13.4 metres (44 ft).",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aade70e6463",
+   "date": "2026-12-13",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which macronutrient supplies the greatest amount of energy per gram?",
+   "options": [
+    "Protein (4 kcal/g)",
+    "Alcohol (7 kcal/g)",
+    "Fat (9 kcal/g)",
+    "Carbohydrate (4 kcal/g)"
+   ],
+   "answer": 2,
+   "explain": "Fat provides about 9 kcal per gram, which is more than double the energy from protein or carbohydrate.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9d2392b403",
+   "date": "2026-12-13",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, which stage is characterized by the ability to think logically about concrete events but not abstract concepts?",
+   "options": [
+    "Concrete operational stage",
+    "Sensorimotor stage",
+    "Formal operational stage",
+    "Preoperational stage"
+   ],
+   "answer": 0,
+   "explain": "The concrete operational stage (approximately ages 7‑11) enables logical reasoning about tangible objects, while abstract reasoning emerges later in the formal operational stage.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac4508158a2",
+   "date": "2026-12-13",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Under the Right of Children to Free and Compulsory Education (RTE) Act, which assessment method is recommended for children with special needs to ensure fairness?",
+   "options": [
+    "Periodic board level tests",
+    "One‑time summative evaluation",
+    "Standardized national examinations",
+    "Continuous assessment"
+   ],
+   "answer": 3,
+   "explain": "Continuous assessment uses varied tools over time, reducing pressure and allowing accommodations, which aligns with inclusive assessment principles.",
+   "topic": "Inclusive education & assessment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1e1ea8ceda",
+   "date": "2026-12-13",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which teaching strategy best supports the development of problem‑solving skills in primary mathematics according to constructivist principles?",
+   "options": [
+    "Memorization of formulas",
+    "Guided discovery learning",
+    "Lecture‑based note taking",
+    "Direct instruction with drills"
+   ],
+   "answer": 1,
+   "explain": "Guided discovery lets learners explore situations and construct their own understanding, fostering deeper problem‑solving abilities.",
+   "topic": "Pedagogy of subjects",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a45510786b8",
+   "date": "2026-12-13",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8051 microcontroller, which timer mode uses the auto‑reload feature to generate a fixed‑width pulse?",
+   "options": [
+    "Mode 3",
+    "Mode 1",
+    "Mode 2",
+    "Mode 0"
+   ],
+   "answer": 2,
+   "explain": "Timer Mode 2 is the 8‑bit auto‑reload mode, allowing the timer to reload a preset value automatically after each overflow.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acde3c293f5",
+   "date": "2026-12-13",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which Boolean expression represents the logical function of a NAND gate?",
+   "options": [
+    "(A·B)'",
+    "(A' + B')",
+    "(A+B)'",
+    "A·B"
+   ],
+   "answer": 0,
+   "explain": "A NAND gate outputs the complement of the AND of its inputs, which is expressed as (A·B)'.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac2349713fd",
+   "date": "2026-12-13",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In Indian wiring colour code for a single‑phase 230 V AC circuit, which colour denotes the protective earth conductor?",
+   "options": [
+    "Black solid colour",
+    "Red solid colour",
+    "Blue solid colour",
+    "Green‑yellow"
+   ],
+   "answer": 3,
+   "explain": "The protective earth (PE) conductor is identified by the green‑yellow colour combination as per the Indian wiring colour code.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aec9baf1505",
+   "date": "2026-12-13",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which semiconductor device is a unipolar, voltage‑controlled element commonly used for switching in power electronics?",
+   "options": [
+    "Thyristor",
+    "MOSFET",
+    "BJT",
+    "IGBT"
+   ],
+   "answer": 1,
+   "explain": "A MOSFET is a unipolar device whose conduction is controlled by the voltage applied to its gate, making it suitable for fast switching.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac53c6c2479",
+   "date": "2026-12-13",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross (AaBb × AaBb), what is the phenotypic ratio of the offspring assuming independent assortment and complete dominance?",
+   "options": [
+    "Nine to one to three to three ratio",
+    "Sixteen to zero ratio",
+    "Nine to three to three to one",
+    "Twelve to three to one"
+   ],
+   "answer": 2,
+   "explain": "A classic dihybrid cross with independent assortment yields a 9:3:3:1 phenotypic ratio.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af4a5870384",
+   "date": "2026-12-13",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a trophic pyramid, which statement correctly describes energy transfer between successive levels?",
+   "options": [
+    "Only about ten percent of energy is transferred",
+    "Fifty percent of energy passes to the next level",
+    "Energy increases at higher trophic levels",
+    "Energy is completely conserved across trophic levels"
+   ],
+   "answer": 0,
+   "explain": "Approximately 10 % of the energy at one trophic level is passed to the next; the rest is lost as heat.",
+   "topic": "Ecology & evolution",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a731ce6e746",
+   "date": "2026-12-13",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the function of the crankshaft in a four‑stroke petrol engine?",
+   "options": [
+    "Changes piston reciprocating motion into rotation",
+    "Controls opening of exhaust valves during cycle",
+    "Regulates timing of fuel injection in the engine",
+    "Keeps engine coolant at required operating temperature"
+   ],
+   "answer": 0,
+   "explain": "The crankshaft converts the up‑and‑down movement of the pistons into the rotational motion that drives the vehicle.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab93599d652",
+   "date": "2026-12-13",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which component supplies hydraulic pressure to the front wheel brakes in a typical passenger car?",
+   "options": [
+    "Wheel cylinder delivers fluid to each front brake",
+    "Brake booster amplifies driver foot force on pedal",
+    "ABS control module modulates pressure during skids",
+    "Master cylinder supplies hydraulic pressure to brakes"
+   ],
+   "answer": 3,
+   "explain": "The master cylinder converts the driver’s pedal force into hydraulic pressure that is sent to the brake circuits.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad408b31cab",
+   "date": "2026-12-13",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article of the Indian Constitution originally guaranteed the right to property as a fundamental right?",
+   "options": [
+    "Article 31",
+    "Article 19 (freedom of speech)",
+    "Article 23",
+    "Article 21"
+   ],
+   "answer": 0,
+   "explain": "Article 31, introduced in the 1950 Constitution, made the right to property a fundamental right; it was removed by the 44th Amendment in 1978.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab6497dbb70",
+   "date": "2026-12-13",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under which article does the Constitution impose a duty on every citizen to protect and improve the natural environment?",
+   "options": [
+    "Article 51A(g)",
+    "Article 48A",
+    "Article 21",
+    "Article 35"
+   ],
+   "answer": 0,
+   "explain": "Article 51A(g) lists the duty of every citizen to protect and improve the natural environment as a Fundamental Duty.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5f2742a883",
+   "date": "2026-12-13",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Who was the President of the Indian National Congress during the Lahore Session of 1929?",
+   "options": [
+    "Jawaharlal Nehru",
+    "B. R. Ambedkar",
+    "Mahatma Gandhi",
+    "Subhas Chandra Bose"
+   ],
+   "answer": 0,
+   "explain": "Jawaharlal Nehru presided over the 1929 Congress session at Lahore, where the demand for complete independence (Purna Swaraj) was adopted.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abeaf357fdd",
+   "date": "2026-12-13",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which part of the Indian Constitution deals with \"The Union and its Territory\"?",
+   "options": [
+    "Part III",
+    "Part I",
+    "Part V",
+    "Part XI"
+   ],
+   "answer": 1,
+   "explain": "Part I of the Constitution contains Articles 1‑4, which define the Union, its territories, and the admission of new states.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaee6db8df7",
+   "date": "2026-12-13",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the minimum age at which a person can be engaged as an apprentice under the Apprentices Act, 1961?",
+   "options": [
+    "18 years",
+    "16 years",
+    "14 years",
+    "21 years"
+   ],
+   "answer": 2,
+   "explain": "The Apprentices Act, 1961 permits apprenticeship from the age of 14 years, subject to the nature of work and safety considerations.",
+   "topic": "Apprentices Act & NAPS",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aec19a0cb9e",
+   "date": "2026-12-13",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which of the following best describes the primary objective of the National Apprenticeship Promotion Scheme (NAPS)?",
+   "options": [
+    "Mandate compulsory apprenticeship for all graduates",
+    "Offer subsidies to employers for apprenticeship training",
+    "Provide tax rebates to apprentices",
+    "Set uniform apprenticeship stipend across sectors"
+   ],
+   "answer": 1,
+   "explain": "NAPS aims to encourage establishments to hire apprentices by giving them financial incentives for apprenticeship training.",
+   "topic": "Apprentices Act & NAPS",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afd286979fc",
+   "date": "2026-12-13",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, 1872, a contract is voidable when:",
+   "options": [
+    "Consent obtained by fraud",
+    "Agreement is illegal",
+    "Object is impossible to perform",
+    "Consideration is inadequate"
+   ],
+   "answer": 0,
+   "explain": "A contract is voidable if the consent of a party is obtained by fraud, allowing that party to rescind the contract.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a292ee65090",
+   "date": "2026-12-13",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which authority is empowered to entertain complaints of deficiency in services under the Consumer Protection Act, 2019?",
+   "options": [
+    "District Consumer Disputes Redressal Commission",
+    "Consumer Forum of India, a private body",
+    "National Consumer Disputes Redressal Commission",
+    "State Consumer Disputes Redressal Commission"
+   ],
+   "answer": 0,
+   "explain": "District Consumer Disputes Redressal Commissions have jurisdiction over complaints relating to deficiency in services within their district.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a68727bc22f",
+   "date": "2026-12-13",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In a criminal trial, the standard of proof required for conviction is:",
+   "options": [
+    "Clear and convincing evidence",
+    "Preponderance of evidence",
+    "Beyond reasonable doubt",
+    "Probable cause"
+   ],
+   "answer": 2,
+   "explain": "The law mandates that a conviction must be based on proof beyond reasonable doubt, the highest standard of proof.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa89d019006",
+   "date": "2026-12-13",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "The right to be heard (audi alteram partem) is a component of which legal doctrine?",
+   "options": [
+    "Doctrine of equitable estoppel",
+    "Doctrine of res judicata",
+    "Natural justice principle",
+    "Doctrine of estoppel"
+   ],
+   "answer": 2,
+   "explain": "Audi alteram partem is a fundamental element of the principle of natural justice, ensuring fair hearing.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab17b02437e",
+   "date": "2026-12-13",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "In a certain code, CAT is written as 3120. How will DOG be written?",
+   "options": [
+    "4157",
+    "1475",
+    "1574",
+    "4715"
+   ],
+   "answer": 0,
+   "explain": "Each letter is replaced by its alphabetical position and the numbers are concatenated: D=4, O=15, G=7 → 4157.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adc9850059d",
+   "date": "2026-12-13",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the area of a triangle whose base is 12 cm and height is 9 cm?",
+   "options": [
+    "36 sq cm",
+    "54 sq cm",
+    "72 sq cm",
+    "108 sq cm"
+   ],
+   "answer": 1,
+   "explain": "Area = ½ × base × height = ½ × 12 × 9 = 54 square centimeters.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a01823cb4ab",
+   "date": "2026-12-13",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which instrument is primarily used to check the flatness of a surface in a workshop?",
+   "options": [
+    "Thread gauge",
+    "Feeler gauge",
+    "Precision level",
+    "Surface plate"
+   ],
+   "answer": 3,
+   "explain": "A surface plate provides a reference flat surface against which the flatness of workpieces can be inspected.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a87f377cad2",
+   "date": "2026-12-13",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the recommended cutting speed for high‑speed steel (HSS) when turning steel workpieces?",
+   "options": [
+    "45 m/min",
+    "60 m/min",
+    "30 m/min",
+    "90 m/min"
+   ],
+   "answer": 2,
+   "explain": "For HSS tools in turning operations, a cutting speed of about 30 m/min is commonly advised to avoid excessive tool wear.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3e389b2cb1",
+   "date": "2026-12-13",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which phenomenon explains the bending of light when it passes from air into water?",
+   "options": [
+    "Refraction",
+    "Diffraction",
+    "Dispersion",
+    "Reflection"
+   ],
+   "answer": 0,
+   "explain": "Refraction occurs because light changes speed when it moves between media of different optical densities, causing it to bend.",
+   "topic": "Light",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d05675e24ac",
    "date": "2026-12-12",
@@ -17140,6 +18193,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-12",
- "subjects_on": "2026-12-12",
- "subjects_n": 30
+ "subjects_on": "2026-12-13",
+ "subjects_n": 36
 };
