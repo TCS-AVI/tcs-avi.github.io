@@ -241,8 +241,8 @@ var RV=window.CA_REVIEW||{ok:[],hide:[]},rvOk={},rvHide={};(RV.ok||[]).forEach(f
 D.mcqs=D.mcqs.filter(function(m){return !rvHide[m.id]});D.mcqs.forEach(function(m){if(rvOk[m.id])m.reviewed=true;if(m.static&&m.subject==="Quant")m.computed=true});
 var byId={};D.mcqs.forEach(function(m){byId[m.id]=m});
 var TABS=[["today","Today"],["practice","Practice MCQs"],["quiz","Quick Quiz"],["mock","Mock Test"],["progress","Progress"],["lab","Study Tools"],["interesting","Interesting"],["saved","Saved"],["typing","Typing Practice"]];
-var EXAMS=["SSC","Banking","Railways","JKSSB","JKPSC","Universities & Entrances","Pharmacy","Health & Nursing","Law","Teaching","Physical Education","School Boards","School Entrances","UPSC"];
-var TRACK=/^(Pharmacy|J&K|Health|Law|Teaching|Physical Education|School|Entrance|UPSC): /;
+var EXAMS=["SSC","Banking","Railways","JKSSB","JKPSC","Universities & Entrances","Pharmacy","Health & Nursing","Law","Teaching","Physical Education","School Boards","School Entrances","UPSC","ITI & Apprenticeship","Polytechnic"];
+var TRACK=/^(Pharmacy|J&K|Health|Law|Teaching|Physical Education|School|Entrance|UPSC|ITI|Polytechnic): /;
 function isPh(m){return TRACK.test(m.subject||"")||((m.exams||[]).length===1&&m.exams[0]==="Pharmacy")}
 var state={tab:"today",exam:"",subject:"",topic:"",search:"",days:"0"};
 var saved={};
@@ -306,7 +306,7 @@ TMORE.onclick=function(){var g=el("div",{class:"mt-g"}),D2={quiz:"A quick 10-que
 tabsEl.appendChild(TMORE);
 
 
-var EXAM_GROUPS=[["Government jobs",["SSC","Banking","Railways","JKSSB","JKPSC"]],["Professional exams",["Pharmacy","Health & Nursing","Law","Teaching","Physical Education"]],["School and entrances",["School Boards","School Entrances","Universities & Entrances","UPSC"]]];
+var EXAM_GROUPS=[["Government jobs",["SSC","Banking","Railways","JKSSB","JKPSC"]],["Professional exams",["Pharmacy","Health & Nursing","Law","Teaching","Physical Education"]],["Trades and diplomas",["ITI & Apprenticeship","Polytechnic"]],["School and entrances",["School Boards","School Entrances","Universities & Entrances","UPSC"]]];
 function sel(label,opts,key,groups){
   var s=el("select",{"aria-label":label});
   s.appendChild(el("option",{value:""},[label]));
@@ -318,7 +318,7 @@ function searchBox(){var i=el("input",{type:"search",placeholder:"Search...","ar
 function filters(opts){
   var f=el("div",{class:"filters"});
   if(opts.exam)f.appendChild(sel("All exams",EXAMS,"exam",EXAM_GROUPS));
-  if(opts.subject){f.appendChild(sel("All subjects",subjects,"subject"));if(state.subject){var tps=uniq(D.mcqs.filter(function(m){return m.subject===state.subject&&m.topic}).map(function(m){return m.topic}));if(tps.length>1)f.appendChild(sel("All topics",tps,"topic"))}}
+  if(opts.subject){var sbs=subjects;if(state.exam){sbs=uniq(D.mcqs.filter(function(m){return(m.exams||[]).indexOf(state.exam)>-1}).map(function(m){return m.subject}));if(state.subject&&sbs.indexOf(state.subject)<0){state.subject="";state.topic=""}}f.appendChild(sel("All subjects",sbs,"subject"));if(state.subject){var tps=uniq(D.mcqs.filter(function(m){return m.subject===state.subject&&m.topic}).map(function(m){return m.topic}));if(tps.length>1)f.appendChild(sel("All topics",tps,"topic"))}}
   if(opts.rev){f.appendChild(sel("All questions",["Reviewed or computed only"],"rev"));f.appendChild(sel("All levels",["Advanced (statement-based)"],"lvl"))}
   f.appendChild(searchBox());return f}
 
@@ -1032,7 +1032,7 @@ function viewLab(v){
   var S=300,cx=150,cy=150,rr=100,ns="http://www.w3.org/2000/svg",sv=document.createElementNS(ns,"svg");sv.setAttribute("viewBox","-50 0 400 "+S);sv.setAttribute("class","radar");sv.setAttribute("role","img");sv.setAttribute("aria-label","Radar chart of accuracy by subject");
   var h="",pts=[];for(var r=1;r<=4;r++){var pp=[];ks.forEach(function(k,i){var a=-Math.PI/2+i*2*Math.PI/ks.length;pp.push((cx+rr*r/4*Math.cos(a)).toFixed(1)+","+(cy+rr*r/4*Math.sin(a)).toFixed(1))});h+='<polygon points="'+pp.join(" ")+'" fill="none" stroke="var(--line)"/>'}
   ks.forEach(function(k,i){var a=-Math.PI/2+i*2*Math.PI/ks.length,f=st[k].c/st[k].a;h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+rr*Math.cos(a)).toFixed(1)+'" y2="'+(cy+rr*Math.sin(a)).toFixed(1)+'" stroke="var(--line)"/>';pts.push((cx+rr*f*Math.cos(a)).toFixed(1)+","+(cy+rr*f*Math.sin(a)).toFixed(1));
-   var lx=cx+(rr+22)*Math.cos(a),ly=cy+(rr+22)*Math.sin(a),nm=k.replace(/^Pharmacy: /,"Ph: ").replace(/^J&K: /,"JK: ").replace(/^Health: /,"He: ").replace(/^Physical Education: /,"PE: ").replace(/^Teaching: /,"Tch: ").replace(/^School: /,"Sch: ").replace(/^Entrance: /,"Ent: ").replace(/Computer & Tech/,"Computers");nm=nm.length>12?nm.slice(0,11)+"\u2026":nm;h+='<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" font-size="10" text-anchor="'+(Math.abs(Math.cos(a))<.2?"middle":Math.cos(a)>0?"start":"end")+'" dominant-baseline="middle" fill="var(--ink)">'+nm.replace(/&/g,"&amp;")+'</text>'});
+   var lx=cx+(rr+22)*Math.cos(a),ly=cy+(rr+22)*Math.sin(a),nm=k.replace(/^Pharmacy: /,"Ph: ").replace(/^J&K: /,"JK: ").replace(/^Health: /,"He: ").replace(/^Physical Education: /,"PE: ").replace(/^Teaching: /,"Tch: ").replace(/^School: /,"Sch: ").replace(/^Entrance: /,"Ent: ").replace(/^Polytechnic: /,"Poly: ").replace(/Computer & Tech/,"Computers");nm=nm.length>12?nm.slice(0,11)+"\u2026":nm;h+='<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" font-size="10" text-anchor="'+(Math.abs(Math.cos(a))<.2?"middle":Math.cos(a)>0?"start":"end")+'" dominant-baseline="middle" fill="var(--ink)">'+nm.replace(/&/g,"&amp;")+'</text>'});
   h+='<polygon points="'+pts.join(" ")+'" fill="var(--acc)" fill-opacity=".28" stroke="var(--acc)" stroke-width="2"/>';sv.innerHTML=h;v.appendChild(el("div",{class:"card"},[sv]));
   var weak=ks.slice().sort(function(a,b){return st[a].c/st[a].a-st[b].c/st[b].a})[0],wb=el("button",{class:"btn",type:"button"},["Practise weakest: "+weak]);wb.onclick=function(){var pool=D.mcqs.filter(function(m){return m.subject===weak});var miss=pool.filter(function(m){return prog[m.id]&&prog[m.id].c<prog[m.id].a}),rest=pool.filter(function(m){return !prog[m.id]});startQuiz(sShuffle(miss,Math.random).slice(0,5).concat(sShuffle(rest,Math.random)).slice(0,10),"Weak topic: "+weak)};v.appendChild(wb);return}
  if(L.mode==="speedset"||L.mode==="negset"){var kind=L.mode==="speedset"?"speed":"neg",sel=el("select",{"aria-label":"Choose subject"},[el("option",{value:""},["Mixed (general subjects)"])].concat(subjects.map(function(s){return el("option",{value:s},[s])})));
@@ -1650,7 +1650,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.68",KEY="ed_ver",later="";
+var VER="2026.12.69",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}

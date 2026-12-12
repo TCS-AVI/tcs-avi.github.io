@@ -1,6 +1,6 @@
 {
  "_note": "One entry per subject bot. enabled=true bots draft new questions every day. mode: 'publish' = cross-checked questions go live labelled unverified; 'review' = never published automatically, written to review/pending.json for a human to approve. To add a subject: add an entry here, add its name to EXAMS and TRACK in index.html.",
- "daily_total": 30,
+ "daily_total": 36,
  "subjects": [
   {
    "name": "Law: Constitution",
@@ -233,6 +233,180 @@
     "General Knowledge & English"
    ],
    "brief": "Sainik School (AISSEE class 6 and 9), Navodaya (JNVST class 6) and KVS entrance style: mental ability, arithmetic, English, GK"
+  },
+  {
+   "name": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Electrician & Wireman theory",
+    "Electronic components & circuits",
+    "Electrical machines & measurement"
+   ],
+   "brief": "ITI trade theory for Electrician, Wireman and Electronics Mechanic trades (NCVT syllabus), CITS and RRB technician level"
+  },
+  {
+   "name": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Fitter & measuring",
+    "Machining, turning & milling",
+    "Welding & sheet metal",
+    "Plumbing, carpentry & materials"
+   ],
+   "brief": "ITI trade theory for Fitter, Turner, Machinist, Welder, Sheet Metal, Plumber and Carpenter trades (NCVT syllabus)"
+  },
+  {
+   "name": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Engine & vehicle systems",
+    "Diesel, tractor & refrigeration"
+   ],
+   "brief": "ITI trade theory for Mechanic Motor Vehicle, Mechanic Diesel, Tractor Mechanic and Refrigeration & Air Conditioning trades"
+  },
+  {
+   "name": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "COPA & IT basics"
+   ],
+   "brief": "ITI COPA and IT trade theory: hardware, operating systems, office software, networking, programming basics, cyber safety"
+  },
+  {
+   "name": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Hand tools & measuring instruments",
+    "Safety, fire & first aid",
+    "Workshop operations & materials"
+   ],
+   "brief": "Practical workshop-floor knowledge common to all ITI trades: tools, measuring instruments, safety, fire classes, first aid and workshop operations"
+  },
+  {
+   "name": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Workshop calculation",
+    "Mensuration & trade science",
+    "Engineering drawing"
+   ],
+   "brief": "ITI Workshop Calculation and Science and Engineering Drawing: numeric problems with exact answers, mensuration, BIS drawing conventions. Every numeric answer must be exactly computed"
+  },
+  {
+   "name": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Apprentices Act & NAPS",
+    "NCVT, NSQF & training system",
+    "Employability, soft & entrepreneurship skills"
+   ],
+   "brief": "Apprentices Act 1961, NAPS, NCVT and NSQF, Skill India, employability skills. Avoid exact stipend amounts or figures that change; ask about stable facts only"
+  },
+  {
+   "name": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Algebra, trigonometry & calculus",
+    "Engineering physics & chemistry",
+    "Applied mechanics"
+   ],
+   "brief": "Diploma-level engineering mathematics, physics, chemistry and applied mechanics for polytechnic entrance and JE-diploma exams. Every numeric answer must be exactly computed"
+  },
+  {
+   "name": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Circuits & machines",
+    "Power systems & measurement"
+   ],
+   "brief": "Diploma-level electrical engineering: circuits, machines, power systems, protection, measurement, estimating"
+  },
+  {
+   "name": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Thermodynamics & fluids",
+    "Manufacturing & machine design"
+   ],
+   "brief": "Diploma-level mechanical engineering: thermodynamics, fluid mechanics, manufacturing processes, machine elements"
+  },
+  {
+   "name": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Surveying & building materials",
+    "Structures, concrete & estimation"
+   ],
+   "brief": "Diploma-level civil engineering: surveying, building materials, concrete, structures, estimation, hydraulics"
+  },
+  {
+   "name": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Digital electronics & microprocessors",
+    "Programming, networks & databases"
+   ],
+   "brief": "Diploma-level digital electronics, microprocessors, C and Python basics, DBMS and SQL, networks, operating systems"
   }
  ]
 }
