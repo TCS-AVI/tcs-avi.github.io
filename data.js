@@ -1056,6 +1056,259 @@ window.CA_DATA = {
    "source": "AI-drafted, cross-checked by a second model, unverified"
   },
   {
+   "id": "a90592e9aa3",
+   "date": "2026-12-13",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "Where was the 71st Ati Vishisht Rail Seva Puraskar-2026 ceremony organized?",
+   "options": [
+    "Jaipur",
+    "New Delhi",
+    "Mumbai",
+    "Kolkata"
+   ],
+   "answer": 0,
+   "explain": "The 71st Ati Vishisht Rail Seva Puraskar-2026 ceremony was held in Jaipur. Union Minister Ashwini Vaishnaw felicitated railway employees for their outstanding performance at the event.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348923",
+   "verified": false,
+   "why": [
+    "Jaipur is explicitly mentioned as the venue for the 71st Ati Vishisht Rail Seva Puraskar-2026 ceremony.",
+    "New Delhi is incorrect as the headline specifies Jaipur.",
+    "Mumbai is incorrect as the headline specifies Jaipur.",
+    "Kolkata is incorrect as the headline specifies Jaipur."
+   ]
+  },
+  {
+   "id": "af8f358f778",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "At which historic monument did the Vice President attend the concluding ceremony marking the 350th martyrdom year of Guru Tegh Bahadur Sahib Ji?",
+   "options": [
+    "Red Fort",
+    "India Gate",
+    "Qutub Minar",
+    "Purana Qila"
+   ],
+   "answer": 0,
+   "explain": "The Vice President attended the concluding ceremony of the 350th martyrdom year of Guru Tegh Bahadur Sahib Ji at the Red Fort. During the event, he paid tribute to the revered Guru.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348973",
+   "verified": false,
+   "why": [
+    "Red Fort is directly mentioned as the venue of the concluding ceremony.",
+    "India Gate is not mentioned in the headline.",
+    "Qutub Minar is not mentioned in the headline.",
+    "Purana Qila is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a62ec7f22a0",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Consider the following statements:\n1. The concluding ceremony at the Red Fort marked the 350th martyrdom year of Guru Tegh Bahadur Sahib Ji.\n2. The event was attended by the Vice President.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The headline confirms that the Vice President attended the concluding ceremony of the 350th martyrdom year of Guru Tegh Bahadur Sahib Ji at the Red Fort. Thus, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348973",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements are accurate as per the headline.",
+    "Neither is incorrect because both statements are factually supported."
+   ]
+  },
+  {
+   "id": "a62196e5da0",
+   "date": "2026-12-13",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB"
+   ],
+   "q": "Which Union Ministry emphasized the vision of 'Beggary-Free India' (भिक्षावृत्ति मुक्त भारत) with a specific focus on making Delhi beggary-free?",
+   "options": [
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Home Affairs",
+    "Ministry of Housing and Urban Affairs",
+    "Ministry of Rural Development"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Social Justice and Empowerment highlighted the vision of 'Beggary-Free India'. It specifically focused on making Delhi free from beggary.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348975",
+   "verified": false,
+   "why": [
+    "The Ministry of Social Justice and Empowerment is explicitly stated in the headline.",
+    "The Ministry of Home Affairs is not mentioned.",
+    "The Ministry of Housing and Urban Affairs is not mentioned.",
+    "The Ministry of Rural Development is not mentioned."
+   ]
+  },
+  {
+   "id": "ab6424e8df8",
+   "date": "2026-12-13",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "A special session on PLI 2.0 recently highlighted opportunities to strengthen India's manufacturing ecosystem in which sector?",
+   "options": [
+    "Medical devices",
+    "Automobile components",
+    "Semiconductors",
+    "Solar modules"
+   ],
+   "answer": 0,
+   "explain": "The special session organized on PLI 2.0 highlighted opportunities to reinforce India's medical device manufacturing ecosystem. No other sectors were mentioned in the release.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348974",
+   "verified": false,
+   "why": [
+    "Medical device manufacturing ecosystem is explicitly highlighted in the headline.",
+    "Automobile components are not mentioned in the headline.",
+    "Semiconductors are not mentioned in the headline.",
+    "Solar modules are not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a6e8af91a37",
+   "date": "2026-12-13",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB"
+   ],
+   "q": "Union Minister J.P. Nadda recently celebrated the milestone of lifting approximately how many citizens out of poverty?",
+   "options": [
+    "50 crore",
+    "25 crore",
+    "10 crore",
+    "35 crore"
+   ],
+   "answer": 0,
+   "explain": "Union Minister J.P. Nadda celebrated the historic achievement of lifting around 50 crore citizens out of poverty. This milestone was highlighted during an official address.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348971",
+   "verified": false,
+   "why": [
+    "50 crore is the exact figure mentioned in the headline.",
+    "25 crore is incorrect.",
+    "10 crore is incorrect.",
+    "35 crore is incorrect."
+   ]
+  },
+  {
+   "id": "a172daf783e",
+   "date": "2026-12-13",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "India and which country recently issued a joint statement upon the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA)?",
+   "options": [
+    "Canada",
+    "Australia",
+    "United Kingdom",
+    "Japan"
+   ],
+   "answer": 0,
+   "explain": "A joint statement was issued following the conclusion of negotiations for a Comprehensive Economic Partnership Agreement between India and Canada.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953",
+   "verified": false,
+   "why": [
+    "Canada is explicitly named in the headline regarding the CEPA negotiations.",
+    "Australia is not mentioned.",
+    "United Kingdom is not mentioned.",
+    "Japan is not mentioned."
+   ]
+  },
+  {
+   "id": "aa75c98c64a",
+   "date": "2026-12-13",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the 'Beggary-Free India' initiative:\n1. It has been highlighted by the Ministry of Social Justice and Empowerment.\n2. The ministry is focusing on making Delhi beggary-free.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Social Justice and Empowerment emphasized the vision of 'Beggary-Free India' with a prime focus on making Delhi beggary-free. Therefore, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348975",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but Statement 2 is also correct.",
+    "Statement 2 is correct, but Statement 1 is also correct.",
+    "Both statements accurately reflect the facts stated in the headline.",
+    "Neither is incorrect as both statements are true according to the headline."
+   ]
+  },
+  {
+   "id": "a188b959fd7",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "JKSSB",
+    "Railways"
+   ],
+   "q": "In which state did the Directorate of Revenue Intelligence (DRI) seize over 259 kg of ganja, arresting two individuals?",
+   "options": [
+    "Punjab",
+    "Haryana",
+    "Rajasthan",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "explain": "The Directorate of Revenue Intelligence (DRI) seized more than 259 kilograms of ganja in Punjab. Two individuals were arrested in connection with the seizure.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348970",
+   "verified": false,
+   "why": [
+    "Punjab is the specific state mentioned where DRI conducted the seizure.",
+    "Haryana is not mentioned.",
+    "Rajasthan is not mentioned.",
+    "Gujarat is not mentioned."
+   ]
+  },
+  {
    "id": "d05675e24ac",
    "date": "2026-12-12",
    "subject": "Quant",
@@ -18192,7 +18445,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-12",
+ "drafted_on": "2026-12-13",
  "subjects_on": "2026-12-13",
  "subjects_n": 36
 };
