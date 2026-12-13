@@ -1,7 +1,802 @@
 window.CA_DATA = {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d0b165734f4",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 7/9 or 5/3?",
+   "options": [
+    "Both are equal",
+    "7/9",
+    "Cannot be determined",
+    "5/3"
+   ],
+   "answer": 3,
+   "explain": "7/9 = 0.778, 5/3 = 1.667.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d288ad0cf90",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 2 + 11 x 4 - 13:",
+   "options": [
+    "23",
+    "33",
+    "31",
+    "38"
+   ],
+   "answer": 1,
+   "explain": "Multiply first: 44; then 2 + 44 - 13 = 33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1e52e42948",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 800 is sold for Rs 1040. The profit percent is:",
+   "options": [
+    "25%",
+    "30%",
+    "60%",
+    "35%"
+   ],
+   "answer": 1,
+   "explain": "Profit = 240; % = 240/800 x 100 = 30%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d214b7546c5",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 8 students is 25 years. When a new student joins, the average increases by 2 year(s). The age of the new student is:",
+   "options": [
+    "41",
+    "33",
+    "38",
+    "43"
+   ],
+   "answer": 3,
+   "explain": "New age = 25 + 2 x 9 = 43.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd41a31ec4e",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 18 years old and his father is 42 years old. After 8 years, the sum of their ages will be:",
+   "options": [
+    "84",
+    "76",
+    "68",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "(18+8) + (42+8) = 76.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d7c0ae8778b",
+   "date": "2026-12-14",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of 3 consecutive integers is 87. The smallest of them is:",
+   "options": [
+    "28",
+    "29",
+    "27",
+    "30"
+   ],
+   "answer": 0,
+   "explain": "Middle = 87/3 = 29; smallest = 28.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1cd7e26ce6",
+   "date": "2026-12-14",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd number out: 12, 4, 5, 6",
+   "options": [
+    "6",
+    "12",
+    "5",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "5 is odd; the others are even.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d580150b0c1",
+   "date": "2026-12-14",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "GJ : HK :: LO : ?",
+   "options": [
+    "LP",
+    "OL",
+    "NQ",
+    "MP"
+   ],
+   "answer": 3,
+   "explain": "Each letter moves one step ahead, so LO becomes MP.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8e00a2fb8a",
+   "date": "2026-12-14",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Friday, what day will it be after 45 days?",
+   "options": [
+    "Tuesday",
+    "Monday",
+    "Thursday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "explain": "45 days = 6 weeks and 3 day(s); Friday + 3 = Monday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db5fd126e0b",
+   "date": "2026-12-14",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sohan is taller than Gopal. Gopal is taller than Ram. Ram is taller than Shyam. Shyam is taller than Mohan. Who is the shortest?",
+   "options": [
+    "Sohan",
+    "Gopal",
+    "Ram",
+    "Mohan"
+   ],
+   "answer": 3,
+   "explain": "The order is Sohan > Gopal > Ram > Shyam > Mohan, so Mohan is the shortest.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "af1a3183774",
+   "date": "2026-12-14",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which river is a tributary of the Ganga and flows through the state of Bihar?",
+   "options": [
+    "Narmada",
+    "Godavari",
+    "Yamuna",
+    "Kosi"
+   ],
+   "answer": 3,
+   "explain": "The Kosi River joins the Ganga in Bihar and is known for its frequent flooding in the region.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9369a3f8d5",
+   "date": "2026-12-14",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the minimum age required to become a member of the Lok Sabha as per the Indian Constitution?",
+   "options": [
+    "30 years",
+    "35 years",
+    "40 years",
+    "25 years"
+   ],
+   "answer": 3,
+   "explain": "Article 84 of the Constitution states that a person must be at least 25 years old to be elected to the Lok Sabha.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7d5b65d44e",
+   "date": "2026-12-14",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a standard steel tape used for surveying, what is the effect of a temperature increase of 10°C on its length, assuming a coefficient of linear expansion of 11×10⁻⁶ /°C for steel?",
+   "options": [
+    "It lengthens by about 1.1 mm per meter.",
+    "It shortens by about 0.11 mm per meter.",
+    "It lengthens by about 0.11 mm per meter.",
+    "It shortens by about 1.1 mm per meter."
+   ],
+   "answer": 2,
+   "explain": "ΔL = α L ΔT = 11×10⁻⁶ × 1 m × 10 °C = 110×10⁻⁶ m = 0.11 mm, so the tape expands.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a48411e2c6e",
+   "date": "2026-12-14",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the Indian Standard IS 2720 (Part 5) soil classification, which soil type is designated as \"A‑2‑4\"?",
+   "options": [
+    "Clayey sand with silt",
+    "Clay with silt",
+    "Silty sand with gravel",
+    "Sandy loam with gravel"
+   ],
+   "answer": 2,
+   "explain": "IS 2720 (Part 5) classifies A‑2‑4 as silty sand containing gravel.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad9d9f38417",
+   "date": "2026-12-14",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which of the following is a key feature of the National Education Policy 2020?",
+   "options": [
+    "Multidisciplinary undergraduate education",
+    "Compulsory vocational training for all",
+    "Uniform national curriculum for all school grades",
+    "Mandatory 10+2+3 academic structure"
+   ],
+   "answer": 0,
+   "explain": "NEP 2020 promotes flexible, multidisciplinary undergraduate programmes allowing students to choose and combine subjects across streams.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a44609e2e69",
+   "date": "2026-12-14",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Under the Right to Education Act, 2009, private unaided schools are required to:",
+   "options": [
+    "Provide a mandatory fee waiver for all students",
+    "Reserve 25% seats for children from disadvantaged groups",
+    "Supply free textbooks only",
+    "Fill 50% of teacher vacancies with local candidates"
+   ],
+   "answer": 1,
+   "explain": "Section 12(1c) of the RTE Act mandates that 25 % of seats in private unaided schools be reserved for children belonging to economically weaker sections.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a368a3ac41f",
+   "date": "2026-12-14",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "All ten teachers are either mathematicians or scientists. Exactly three are mathematicians. Which statement is definitely true?",
+   "options": [
+    "There are three scientists.",
+    "There are seven scientists.",
+    "There are five mathematicians.",
+    "There are ten scientists."
+   ],
+   "answer": 1,
+   "explain": "If 3 out of 10 are mathematicians, the remaining 7 must be scientists; therefore the statement about seven scientists is certain.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a94be6bad60",
+   "date": "2026-12-14",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "A sum becomes Rs 12,100 after 2 years at simple interest. At 5% per annum, what was the principal?",
+   "options": [
+    "Rs 10,000 exactly",
+    "Rs 10,500",
+    "Rs 9,500",
+    "Rs 11,000"
+   ],
+   "answer": 3,
+   "explain": "Simple interest = P × 5 × 2 / 100 = 0.10P; amount = P + 0.10P = 1.10P = 12,100 ⇒ P = 11,000.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a645dbc7266",
+   "date": "2026-12-14",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In Indian wiring colour code, which combination denotes the protective earth conductor?",
+   "options": [
+    "Green‑yellow",
+    "Red‑brown",
+    "White‑grey",
+    "Blue‑black"
+   ],
+   "answer": 0,
+   "explain": "The protective earth (PE) conductor is identified by a green‑yellow striped insulation as per IS 3043.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a70d0b108d2",
+   "date": "2026-12-14",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical forward voltage drop of a silicon diode when conducting 10 mA?",
+   "options": [
+    "0.3 V",
+    "1.2 V",
+    "2.0 V",
+    "0.6 V"
+   ],
+   "answer": 3,
+   "explain": "A silicon diode usually exhibits a forward voltage of about 0.6 V at currents around 10 mA.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0da258210d",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "According to Mendel's law of independent assortment, which statement is correct?",
+   "options": [
+    "Alleles of different genes assort independently when gametes are formed.",
+    "Genes on the same chromosome always segregate together during meiosis.",
+    "Each parent supplies two alleles for every characteristic to offspring.",
+    "Dominant allele completely hides the recessive allele in heterozygotes."
+   ],
+   "answer": 0,
+   "explain": "The law states that alleles of different genes segregate independently during gamete formation.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a682cef6b01",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the primary function of the seminal vesicles in the male reproductive system?",
+   "options": [
+    "Produce sperm cells that directly fertilize the female ovum.",
+    "Secrete fructose‑rich fluid that supplies energy to sperm.",
+    "Release testosterone that controls development of male secondary traits.",
+    "Store mature sperm until they are expelled during ejaculation."
+   ],
+   "answer": 1,
+   "explain": "Seminal vesicles secrete a fructose‑rich fluid that provides nourishment and energy for sperm.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaf7b792883",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A parallel‑plate capacitor of area 2.0×10⁻³ m² and plate separation 1.0 mm is filled with a dielectric of dielectric constant 5. What is its capacitance?",
+   "options": [
+    "22 pF",
+    "88 pF",
+    "45 pF",
+    "176 pF"
+   ],
+   "answer": 1,
+   "explain": "C = κε₀A/d = 5×8.85×10⁻¹²×2×10⁻³/10⁻³ ≈ 8.85×10⁻¹¹ F = 88 pF.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7ac5b24742",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A resistor of 10 Ω carries a current of 3 A. What is the rate at which electrical energy is converted into heat in the resistor?",
+   "options": [
+    "30 W",
+    "9 W",
+    "300 W",
+    "90 W"
+   ],
+   "answer": 3,
+   "explain": "Power dissipated P = I²R = (3 A)²×10 Ω = 9×10 = 90 W.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af090d383a3",
+   "date": "2026-12-14",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which tool is used to check the flatness of a surface?",
+   "options": [
+    "V‑block",
+    "Thread pitch gauge",
+    "Feeler gauge",
+    "Surface plate"
+   ],
+   "answer": 3,
+   "explain": "A surface plate provides a reference flat surface against which workpieces are inspected for flatness.",
+   "topic": "Hand tools & measuring instruments",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af4e895f07e",
+   "date": "2026-12-14",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What type of fire extinguisher is suitable for electrical fires?",
+   "options": [
+    "Foam",
+    "Dry powder",
+    "Water",
+    "CO₂"
+   ],
+   "answer": 3,
+   "explain": "CO₂ extinguishers suppress electrical fires without leaving conductive residues, making them safe for live equipment.",
+   "topic": "Safety, fire & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a910f6701b8",
+   "date": "2026-12-14",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, children in the concrete operational stage typically are aged:",
+   "options": [
+    "7 to 11 years",
+    "12 to 15 years",
+    "4 to 6 years",
+    "2 to 4 years"
+   ],
+   "answer": 0,
+   "explain": "Piaget placed the concrete operational stage between 7 and 11 years, when logical thinking about concrete objects develops.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af90a979fd4",
+   "date": "2026-12-14",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Vygotsky's Zone of Proximal Development (ZPD) refers to:",
+   "options": [
+    "Tasks beyond child's current ability",
+    "Tasks a child can solve unaided",
+    "Tasks the child enjoys most",
+    "Tasks a child can solve with adult help"
+   ],
+   "answer": 3,
+   "explain": "The ZPD is the distance between what a learner can do independently and what they can achieve with guidance or collaboration.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a84bddaad60",
+   "date": "2026-12-14",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In Kohlberg's theory, the \"interpersonal accord and conformity\" stage corresponds to which stage number?",
+   "options": [
+    "Stage 3",
+    "Stage 4",
+    "Stage 2",
+    "Stage 1"
+   ],
+   "answer": 0,
+   "explain": "Stage 3, the interpersonal or “good boy‑nice girl” stage, is characterized by seeking approval and maintaining relationships.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adf939456fc",
+   "date": "2026-12-14",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which solution will have the highest pH?",
+   "options": [
+    "0.1 M ammonium chloride solution.",
+    "0.1 M hydrochloric acid solution.",
+    "0.1 M acetic acid solution.",
+    "0.1 M sodium hydroxide solution."
+   ],
+   "answer": 3,
+   "explain": "NaOH is a strong base that dissociates completely, giving [OH⁻] ≈ 0.1 M and pH ≈ 13, higher than the other solutions.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af751bc0cd7",
+   "date": "2026-12-14",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which statement is true for metals?",
+   "options": [
+    "They are non‑lustrous and dull.",
+    "They are brittle solids at room temperature.",
+    "They have low melting points.",
+    "They are good conductors of electricity."
+   ],
+   "answer": 3,
+   "explain": "Metals possess free electrons that allow easy flow of electric current, making them good conductors.",
+   "topic": "Metals & non-metals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aab638a48e1",
+   "date": "2026-12-14",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In the National Skills Qualifications Framework (NSQF), which level aligns with the completion of a typical ITI trade?",
+   "options": [
+    "Level 2",
+    "Level 4",
+    "Level 6",
+    "Level 8"
+   ],
+   "answer": 1,
+   "explain": "NSQF Level 4 corresponds to the knowledge, skills and competency standards of most ITI programmes.",
+   "topic": "NCVT, NSQF & training system",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac9ff6f8701",
+   "date": "2026-12-14",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which of the following is a core employability skill that enhances teamwork and conflict resolution?",
+   "options": [
+    "Advanced analytical techniques for data",
+    "Comprehensive knowledge of industry regulations",
+    "Technical proficiency with specific equipment",
+    "Effective interpersonal communication skills"
+   ],
+   "answer": 3,
+   "explain": "Effective communication enables clear exchange of ideas, fostering collaboration and helping resolve workplace conflicts.",
+   "topic": "Employability, soft & entrepreneurship skills",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a34015f5dc5",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "How many chiral centres are present in the molecule 2‑butanol (CH₃CH(OH)CH₂CH₃)?",
+   "options": [
+    "Zero",
+    "Two (at C‑2 and C‑3)",
+    "Three",
+    "One"
+   ],
+   "answer": 3,
+   "explain": "Only the carbon bearing the –OH group (C‑2) is attached to four different substituents, giving a single chiral centre.",
+   "topic": "Organic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a084fd5bbbe",
+   "date": "2026-12-14",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What are the units of the rate constant (k) for a first‑order reaction?",
+   "options": [
+    "mol L⁻¹ s⁻¹",
+    "L mol⁻¹ s⁻¹",
+    "seconds",
+    "s⁻¹"
+   ],
+   "answer": 3,
+   "explain": "For a first‑order reaction, the rate law is rate = k[A]; therefore k must have dimensions of reciprocal time, i.e., s⁻¹.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d58ff4259fd",
    "date": "2026-12-13",
@@ -1306,6 +2101,263 @@ window.CA_DATA = {
     "Haryana is not mentioned.",
     "Rajasthan is not mentioned.",
     "Gujarat is not mentioned."
+   ]
+  },
+  {
+   "id": "a08f9647fde",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The Prime Minister recently extended warm greetings on which anniversary of the dedication (लोकार्पण) of Shri Kashi Vishwanath Dham?",
+   "options": [
+    "Third anniversary",
+    "Fourth anniversary",
+    "Fifth anniversary",
+    "Seventh anniversary"
+   ],
+   "answer": 2,
+   "explain": "The Prime Minister extended warm wishes to the citizens on the occasion of the fifth anniversary of the dedication of Shri Kashi Vishwanath Dham.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349188",
+   "verified": false,
+   "why": [
+    "Incorrect according to the headline.",
+    "Incorrect according to the headline.",
+    "Correct, the headline specifies the 5th anniversary.",
+    "Incorrect according to the headline."
+   ]
+  },
+  {
+   "id": "adb09088484",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Who among the following inaugurated 'Crafted for the Future' and 'Kashi Revisited' during National Handicrafts Week?",
+   "options": [
+    "Pabitra Margherita",
+    "Arjun Ram Meghwal",
+    "Pemmasani Chandrasekhar",
+    "Dharmendra Pradhan"
+   ],
+   "answer": 0,
+   "explain": "Union Minister of State for Textiles, Shri Pabitra Margherita, inaugurated 'Crafted for the Future' and 'Kashi Revisited' during National Handicrafts Week.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349180",
+   "verified": false,
+   "why": [
+    "Correct, as stated in the headline.",
+    "Incorrect, Arjun Ram Meghwal is mentioned in connection with another event.",
+    "Incorrect, Dr. Pemmasani Chandrasekhar is associated with rural development review.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aefcd67171a",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "At the 11th World Ayurveda Congress, CCRAS released Standard Operating Procedures (SOPs) for which of the following?",
+   "options": [
+    "Panchakarma, Netra Kriyakalpa, and Anushastra Karma",
+    "Yoga, Unani, and Homeopathy practices",
+    "Herbal drug formulation and cultivation only",
+    "Siddha medicine and Naturopathy protocols"
+   ],
+   "answer": 0,
+   "explain": "CCRAS released Standard Operating Procedures (SOPs) for Panchakarma, Netra Kriyakalpa, and Anushastra Karma at the 11th World Ayurveda Congress.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349144",
+   "verified": false,
+   "why": [
+    "Correct, exactly as stated in the headline.",
+    "Incorrect, headline specifies Panchakarma, Netra Kriyakalpa, and Anushastra Karma.",
+    "Incorrect, not stated in the headline.",
+    "Incorrect, not stated in the headline."
+   ]
+  },
+  {
+   "id": "a1f0300c9be",
+   "date": "2026-12-13",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Consider the following statements regarding the launch of PG-STAR Session 5.0:\n1. It was launched by CCRAS in collaboration with NCISM.\n2. Its objective is to strengthen postgraduate research in Ayurveda.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "CCRAS launched PG-STAR Session 5.0 in collaboration with NCISM to strengthen postgraduate research in Ayurveda. Therefore, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349148",
+   "verified": false,
+   "why": [
+    "Incorrect, Statement 2 is also correct.",
+    "Incorrect, Statement 1 is also correct.",
+    "Correct, both statements directly align with the headline.",
+    "Incorrect, both statements are factually accurate per the headline."
+   ]
+  },
+  {
+   "id": "a2ea0bd6f13",
+   "date": "2026-12-13",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKPSC",
+    "JKSSB"
+   ],
+   "q": "Which Constitutional Amendment Act recently received Presidential assent, as welcomed by Union Minister Arjun Ram Meghwal?",
+   "options": [
+    "Constitution (105th Amendment) Act",
+    "Constitution (106th Amendment) Act",
+    "Constitution (107th Amendment) Act, 2026",
+    "Constitution (108th Amendment) Act, 2026"
+   ],
+   "answer": 2,
+   "explain": "Union Minister Shri Arjun Ram Meghwal welcomed the Presidential assent granted to the Constitution (107th Amendment) Act, 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349060",
+   "verified": false,
+   "why": [
+    "Incorrect according to the headline.",
+    "Incorrect according to the headline.",
+    "Correct, the headline explicitly mentions the Constitution (107th Amendment) Act, 2026.",
+    "Incorrect according to the headline."
+   ]
+  },
+  {
+   "id": "a340474bffe",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "Where was the 11th World Ayurveda Congress held, during which CCRAS launched an Expression of Interest for AGNI 4.0?",
+   "options": [
+    "New Delhi",
+    "Bhubaneswar",
+    "Varanasi",
+    "Kanpur"
+   ],
+   "answer": 1,
+   "explain": "CCRAS launched an Expression of Interest for AGNI 4.0 at the 11th World Ayurveda Congress held in Bhubaneswar.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349067",
+   "verified": false,
+   "why": [
+    "Incorrect, not the venue specified in the headline.",
+    "Correct, the headline states it took place in Bhubaneswar.",
+    "Incorrect, not mentioned for this event.",
+    "Incorrect, IIT Kanpur was the venue for a different event."
+   ]
+  },
+  {
+   "id": "a42a7d57653",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In which village of East Khasi Hills, Meghalaya, did Union Minister of State Dr. Pemmasani Chandrasekhar review rural development initiatives?",
+   "options": [
+    "Mawkdok",
+    "Mawlynnong",
+    "Cherrapunji",
+    "Nongpoh"
+   ],
+   "answer": 0,
+   "explain": "Union Minister of State Dr. Pemmasani Chandrasekhar reviewed rural development initiatives in Mawkdok village, located in the East Khasi Hills district of Meghalaya.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349056",
+   "verified": false,
+   "why": [
+    "Correct, Mawkdok is explicitly named in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "af6d786b393",
+   "date": "2026-12-13",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Where is the National RAMP Conference scheduled to be organized?",
+   "options": [
+    "Bhubaneswar",
+    "Kanpur",
+    "New Delhi",
+    "Shillong"
+   ],
+   "answer": 2,
+   "explain": "According to the official release, the National RAMP Conference is scheduled to be held in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349061",
+   "verified": false,
+   "why": [
+    "Incorrect, Bhubaneswar hosted the 11th World Ayurveda Congress.",
+    "Incorrect, Kanpur was the site for the drone technology centre.",
+    "Correct, New Delhi is stated as the venue for the National RAMP Conference.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a191ee4c1ab",
+   "date": "2026-12-13",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "India has recently successfully concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA) with which country?",
+   "options": [
+    "United Kingdom",
+    "Canada",
+    "Australia",
+    "United States"
+   ],
+   "answer": 1,
+   "explain": "India and Canada have successfully concluded negotiations for the Comprehensive Economic Partnership Agreement (CEPA).",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028",
+   "verified": false,
+   "why": [
+    "Incorrect, not mentioned in the headline.",
+    "Correct, Canada is the country with which CEPA negotiations were concluded.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
    ]
   },
   {
@@ -18445,7 +19497,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-13",
- "subjects_on": "2026-12-13",
- "subjects_n": 36
+ "drafted_on": "2026-12-14",
+ "subjects_on": "2026-12-14",
+ "subjects_n": 25
 };
