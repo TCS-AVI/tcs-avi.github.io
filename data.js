@@ -1,7 +1,1312 @@
 window.CA_DATA = {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "a285ad0a7ca",
+   "date": "2026-12-15",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "What was the theme/topic of Session 1 at the G20 Summit during which the Prime Minister delivered remarks?",
+   "options": [
+    "Climate and Sustainability",
+    "Growth and Deregulation",
+    "Digital Public Infrastructure",
+    "Inclusive Development"
+   ],
+   "answer": 1,
+   "explain": "During the G20 Summit, the Prime Minister shared remarks in Session 1 titled 'Growth and Deregulation'. No other session themes are stated in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656",
+   "verified": false,
+   "why": [
+    "Incorrect; not mentioned in the headline.",
+    "Correct; Session 1 was titled 'Growth and Deregulation'.",
+    "Incorrect; not mentioned in the headline.",
+    "Incorrect; not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "abbc681ef7c",
+   "date": "2026-12-15",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the Enforcement Task Force meeting of CAQM:\n1. It was the 145th meeting of the Enforcement Task Force.\n2. The meeting reviewed the compliance status and enforcement actions in the NCR.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The headline specifies that the 145th Enforcement Task Force meeting of the Commission for Air Quality Management (CAQM) took place. It reviewed the compliance status and enforcement actions in the National Capital Region (NCR).",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349616",
+   "verified": false,
+   "why": [
+    "Incorrect; statement 2 is also correct.",
+    "Incorrect; statement 1 is also correct.",
+    "Correct; both statements directly reflect facts stated in the headline.",
+    "Incorrect; both statements are accurate."
+   ]
+  },
+  {
+   "id": "ad5411429bd",
+   "date": "2026-12-15",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "Who chaired the pre-budget consultation meeting with States and Union Territories (with legislature) held in New Delhi?",
+   "options": [
+    "Prime Minister Narendra Modi",
+    "Union Home Minister Amit Shah",
+    "Union Minister of Commerce Piyush Goyal",
+    "Union Finance and Corporate Affairs Minister Nirmala Sitharaman"
+   ],
+   "answer": 3,
+   "explain": "Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chaired the pre-budget consultation meeting in New Delhi. The meeting was held with States and Union Territories that have legislatures.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349589",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifies the Finance Minister chaired it.",
+    "Incorrect; not mentioned in the headline.",
+    "Incorrect; not mentioned in the headline.",
+    "Correct; Smt. Nirmala Sitharaman chaired the meeting as stated in the headline."
+   ]
+  },
+  {
+   "id": "a973e6483e3",
+   "date": "2026-12-15",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "Railways"
+   ],
+   "q": "Which digital platform has been launched by the Department of Financial Services (DFS) to make Debt Recovery Tribunals more efficient and transparent?",
+   "options": [
+    "e-DRT 2.0",
+    "DRT Portal 3.0",
+    "e-Tribunal 1.0",
+    "Digital DRT"
+   ],
+   "answer": 0,
+   "explain": "DFS launched 'e-DRT 2.0' to enhance the efficiency and transparency of Debt Recovery Tribunals. No other platform version or name was mentioned.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349575",
+   "verified": false,
+   "why": [
+    "Correct; e-DRT 2.0 was launched by DFS.",
+    "Incorrect; the platform launched is e-DRT 2.0.",
+    "Incorrect; not the platform mentioned.",
+    "Incorrect; not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2e41b1c3d9",
+   "date": "2026-12-15",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Consider the following statements regarding the winter internship programme–2026:\n1. It was launched in New Delhi by the National Human Rights Commission (NHRC), India.\n2. It is a one-month in-person internship programme for postgraduate students.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "NHRC, India launched its one-month offline (in-person) winter internship programme–2026 in New Delhi. The programme is specifically organized for students at the postgraduate level.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349533",
+   "verified": false,
+   "why": [
+    "Incorrect; statement 2 is also correct as per the headline.",
+    "Incorrect; statement 1 is also correct as per the headline.",
+    "Correct; both statements accurately represent the information given.",
+    "Incorrect; neither is false."
+   ]
+  },
+  {
+   "id": "a371f8e7d9d",
+   "date": "2026-12-15",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "How many national awards under 'Ayurshodh 2026' were announced by CCRAS at the World Ayurveda Congress?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "explain": "CCRAS announced the winners of three national awards under Ayurshodh 2026 at the World Ayurveda Congress. No other count is specified in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349535",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifies three awards.",
+    "Correct; CCRAS announced three national awards.",
+    "Incorrect; not the number stated.",
+    "Incorrect; not the number stated."
+   ]
+  },
+  {
+   "id": "abe8ce54706",
+   "date": "2026-12-15",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Admiral Saito Akira, who recently visited India, is the Chief of Staff of which maritime force?",
+   "options": [
+    "South Korean Navy",
+    "Japan Maritime Self-Defense Force",
+    "Royal Australian Navy",
+    "Singapore Navy"
+   ],
+   "answer": 1,
+   "explain": "Admiral Saito Akira is the Chief of Staff of the Japan Maritime Self-Defense Force. He undertook an official visit to India.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349526",
+   "verified": false,
+   "why": [
+    "Incorrect; he is from Japan.",
+    "Correct; directly stated as Chief of Staff of the Japan Maritime Self-Defense Force.",
+    "Incorrect; he represents Japan.",
+    "Incorrect; he represents Japan."
+   ]
+  },
+  {
+   "id": "a5c5abc8e3d",
+   "date": "2026-12-15",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who presented the National Energy Conservation Awards 2026?",
+   "options": [
+    "President of India",
+    "Prime Minister of India",
+    "Union Minister of Power",
+    "Vice President of India"
+   ],
+   "answer": 3,
+   "explain": "The Vice President presented and felicitated the winners of the National Energy Conservation Awards 2026. The headline specifically credits the Vice President.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349617",
+   "verified": false,
+   "why": [
+    "Incorrect; not stated in the headline.",
+    "Incorrect; not stated in the headline.",
+    "Incorrect; not stated in the headline.",
+    "Correct; the Vice President presented the awards as stated."
+   ]
+  },
+  {
+   "id": "a5cdf4ae111",
+   "date": "2026-12-15",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Where was the 6th Foundation Training Programme for newly appointed Medical Officers of the Central Health Service inaugurated?",
+   "options": [
+    "National Institute of Health and Family Welfare (NIHFW), New Delhi",
+    "All India Institute of Medical Sciences (AIIMS), New Delhi",
+    "Indian Council of Medical Research (ICMR), New Delhi",
+    "National Centre for Disease Control (NCDC), New Delhi"
+   ],
+   "answer": 0,
+   "explain": "The 6th Foundation Training Programme was inaugurated at the National Institute of Health and Family Welfare (NIHFW) located in New Delhi. It was conducted for newly appointed Central Health Service medical officers.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349600",
+   "verified": false,
+   "why": [
+    "Correct; explicitly stated as NIHFW, New Delhi.",
+    "Incorrect; not AIIMS according to the headline.",
+    "Incorrect; not ICMR according to the headline.",
+    "Incorrect; not NCDC according to the headline."
+   ]
+  },
+  {
+   "id": "d7cba6e5f21",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The unit digit of 9^13 is:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "Powers of 9 repeat; unit digit = 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d87dd66918b",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 360 is divided between P and Q in the ratio 2:7. Q's share (in Rs) is:",
+   "options": [
+    "280",
+    "140",
+    "336",
+    "420"
+   ],
+   "answer": 0,
+   "explain": "Q = 360 x 7/9 = 280.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d206187c596",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The volume of a cylinder with radius 14 cm and height 20 cm (pi = 22/7) is (cu cm):",
+   "options": [
+    "12320",
+    "18480",
+    "24640",
+    "9856"
+   ],
+   "answer": 0,
+   "explain": "V = 22/7 x 14^2 x 20 = 12320.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d95aafe700a",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bus travelling at 90 km/h covers how many kilometres in 2 hours?",
+   "options": [
+    "225",
+    "360",
+    "180",
+    "270"
+   ],
+   "answer": 2,
+   "explain": "Distance = 90 x 2 = 180 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dcfd33cc3c3",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The two perpendicular sides of a right-angled triangle are 7 cm and 24 cm. The hypotenuse is (cm):",
+   "options": [
+    "26",
+    "24",
+    "31",
+    "25"
+   ],
+   "answer": 3,
+   "explain": "sqrt(49+576) = 25.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db78184c91a",
+   "date": "2026-12-15",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 5x + 5 = 20, the value of x is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "x = (20 - 5)/5 = 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d357f3d33cd",
+   "date": "2026-12-15",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, S = 9, R = 6, P = 3, Q = 4. What is the code for PSR?",
+   "options": [
+    "463",
+    "436",
+    "439",
+    "396"
+   ],
+   "answer": 3,
+   "explain": "Replace each letter with its number: 3 9 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d9ab4211fe0",
+   "date": "2026-12-15",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 72, 99, 45, 82",
+   "options": [
+    "45",
+    "82",
+    "72",
+    "99"
+   ],
+   "answer": 1,
+   "explain": "Three numbers are multiples of 9; 82 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4bea84f1fd",
+   "date": "2026-12-15",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "EG : FH :: MO : ?",
+   "options": [
+    "MP",
+    "NP",
+    "OM",
+    "OQ"
+   ],
+   "answer": 1,
+   "explain": "Each letter moves one step ahead, so MO becomes NP.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc9294b11f3",
+   "date": "2026-12-15",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A triangle is divided by 4 lines drawn from the top vertex to the base, cutting the base into 5 parts. How many triangles are there in total?",
+   "options": [
+    "15",
+    "12",
+    "18",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "Triangles = 5(n+1)/2 with n = 5, i.e. 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a95e7e557dd",
+   "date": "2026-12-15",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the least count of a vernier caliper having a main scale division of 1 mm and 20 divisions on the vernier scale?",
+   "options": [
+    "0.05 millimetre",
+    "0.10 mm",
+    "0.02 mm",
+    "0.05 mm"
+   ],
+   "answer": 3,
+   "explain": "Least count = main scale division ÷ number of vernier divisions = 1 mm ÷ 20 = 0.05 mm.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa31deae0e5",
+   "date": "2026-12-15",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which tool is used on a lathe to cut internal threads?",
+   "options": [
+    "Tap",
+    "Form tool",
+    "Threading die",
+    "Boring bar"
+   ],
+   "answer": 0,
+   "explain": "A tap is inserted into the workpiece and rotates to cut the required internal thread.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9354477ee1",
+   "date": "2026-12-15",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "The power to appoint the Chief Election Commissioner of India rests with:",
+   "options": [
+    "Union Cabinet",
+    "Speaker of Lok Sabha",
+    "President of India",
+    "Prime Minister of India"
+   ],
+   "answer": 2,
+   "explain": "Under Article 324 of the Constitution, the President appoints the Chief Election Commissioner based on a recommendation from a committee.",
+   "topic": "Polity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5b7852486f",
+   "date": "2026-12-15",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "The Simla Conference of 1945 was chaired by:",
+   "options": [
+    "Mahatma Gandhi",
+    "Sir Stafford Cripps",
+    "Lord Wavell",
+    "Lord Mountbatten"
+   ],
+   "answer": 2,
+   "explain": "The Viceroy, Lord Wavell, convened the Simla Conference to discuss India's constitutional future after World War II.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a366f35671e",
+   "date": "2026-12-15",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following correctly represents the balanced chemical equation for the reaction between magnesium metal and hydrochloric acid?",
+   "options": [
+    "2Mg + 2HCl → 2MgCl2 + H2",
+    "Mg + HCl → MgCl + H2",
+    "Mg + HCl → MgCl2 + H2",
+    "Mg + 2HCl → MgCl2 + H2"
+   ],
+   "answer": 3,
+   "explain": "Magnesium reacts with hydrochloric acid to give magnesium chloride and hydrogen gas; the balanced equation is Mg + 2HCl → MgCl2 + H2.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aee6e16431c",
+   "date": "2026-12-15",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which indicator turns from yellow to red at a pH around 3.0?",
+   "options": [
+    "Litmus",
+    "Bromothymol blue",
+    "Phenolphthalein",
+    "Methyl orange"
+   ],
+   "answer": 3,
+   "explain": "Methyl orange changes colour from yellow to red in the pH range 3.1 – 4.4, making it suitable for detecting acidic solutions near pH 3.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2db428ab2b",
+   "date": "2026-12-15",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, 1872, which of the following makes a contract voidable?",
+   "options": [
+    "Agreement lacking consideration, i.e., without any price or benefit",
+    "Agreement entered into by a minor",
+    "Agreement for an illegal purpose that is expressly prohibited by law",
+    "Agreement where parties are of legal age and fully competent"
+   ],
+   "answer": 1,
+   "explain": "A contract with a minor is voidable at the minor's option; contracts that are illegal or lack consideration are void, not merely voidable.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a191582b99d",
+   "date": "2026-12-15",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Consumer Protection Act, 2019, which body can entertain a complaint for deficiency of service where the value of goods or services does not exceed Rs 1 crore?",
+   "options": [
+    "Consumer Forum of India, a non‑statutory mediation centre",
+    "State Consumer Disputes Redressal Commission, which handles cases up to Rs 10 crore",
+    "National Consumer Disputes Redressal Commission, the apex consumer forum",
+    "District Consumer Disputes Redressal Commission"
+   ],
+   "answer": 3,
+   "explain": "The District Commission has jurisdiction for complaints up to Rs 1 crore; higher commissions deal with larger monetary limits.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a240932c9d8",
+   "date": "2026-12-15",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Hindu Marriage Act, 1955, what is the minimum legal age for a male to contract marriage in India?",
+   "options": [
+    "21 years",
+    "25 years, the age for senior citizens",
+    "23 years, as prescribed for special cases",
+    "18 years, the age for females"
+   ],
+   "answer": 0,
+   "explain": "The Act sets 21 years as the minimum age for males, while females must be at least 18 years old.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a119051f9c2",
+   "date": "2026-12-15",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "If the quadratic equation 3x² − 7x + 2 = 0 has roots α and β, what is the value of α² + β²?",
+   "options": [
+    "37/9",
+    "41/9",
+    "5/3",
+    "13/9"
+   ],
+   "answer": 0,
+   "explain": "For ax²+bx+c=0, α+β=−b/a=7/3 and αβ=c/a=2/3. Then α²+β²=(α+β)²−2αβ=(7/3)²−2·(2/3)=49/9−4/3=37/9.",
+   "topic": "Algebra, trigonometry & calculus",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3b76920cfa",
+   "date": "2026-12-15",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the speed of sound in dry air at 27 °C? (Take the speed at 0 °C as 331 m/s and use v = v₀√(1+T/273)).",
+   "options": [
+    "331 m/s",
+    "300 m/s",
+    "347 m/s",
+    "360 m/s"
+   ],
+   "answer": 2,
+   "explain": "v = 331 √(1+27/273) = 331 √1.099 ≈ 331 × 1.0488 ≈ 347 m/s.",
+   "topic": "Engineering physics & chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3be0701bad",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross AAbb × aaBB, what proportion of the F1 progeny will be heterozygous for both genes?",
+   "options": [
+    "3/4 (75%)",
+    "1/4 (25%)",
+    "1 (100%)",
+    "1/2 (50%)"
+   ],
+   "answer": 2,
+   "explain": "Each parent can produce only one type of gamete (Ab and aB); their union gives AaBb in every offspring, so 100% are heterozygous for both loci.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a04ea5c1807",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which hormone surge is primarily responsible for the LH surge that triggers ovulation in the menstrual cycle?",
+   "options": [
+    "Follicle‑stimulating hormone",
+    "Gonadotropin‑releasing hormone",
+    "Estrogen",
+    "Progesterone"
+   ],
+   "answer": 2,
+   "explain": "A rapid rise in estradiol during the late follicular phase provides positive feedback to the pituitary, inducing the pre‑ovulatory LH surge.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a40d00d33c6",
+   "date": "2026-12-15",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which type of RAM is volatile?",
+   "options": [
+    "DRAM",
+    "Flash",
+    "ROM",
+    "EPROM"
+   ],
+   "answer": 0,
+   "explain": "DRAM (Dynamic RAM) loses its stored data when power is removed, whereas ROM, EPROM and Flash retain data without power.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7d500002ae",
+   "date": "2026-12-15",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which Windows command displays the routing table?",
+   "options": [
+    "netstat -rn",
+    "route print",
+    "ipconfig",
+    "tracert"
+   ],
+   "answer": 1,
+   "explain": "The \"route print\" command lists all active routes in the routing table, while the other commands serve different network diagnostics.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6228348271",
+   "date": "2026-12-15",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, the Concrete Operational stage typically includes children of what age range?",
+   "options": [
+    "7–11 years",
+    "0–2 years",
+    "12–15 years",
+    "2–7 years"
+   ],
+   "answer": 0,
+   "explain": "Piaget placed the Concrete Operational stage between 7 and 11 years, when logical reasoning about concrete objects emerges.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1774db9951",
+   "date": "2026-12-15",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which legislation specifically guarantees the right to free and compulsory education for children with disabilities in India?",
+   "options": [
+    "Child Rights Act, 2005",
+    "Right to Education Act, 2009",
+    "National Education Policy, 2020",
+    "Persons with Disabilities Act, 1995"
+   ],
+   "answer": 1,
+   "explain": "Section 15 of the Right to Education Act, 2009 mandates free and compulsory education for children with disabilities.",
+   "topic": "Inclusive education & assessment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a042fe3b3ee",
+   "date": "2026-12-15",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which of the following is an example of a formative assessment technique?",
+   "options": [
+    "Summative report card at year‑end",
+    "Final project presentation",
+    "Weekly quiz for each chapter",
+    "End‑of‑term exam"
+   ],
+   "answer": 2,
+   "explain": "A weekly quiz provides immediate feedback and helps teachers adjust instruction, characteristic of formative assessment.",
+   "topic": "Inclusive education & assessment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a58aaaf7aaa",
+   "date": "2026-12-15",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "According to Indian wiring colour code for a single‑phase 230 V AC circuit, which combination is correct?",
+   "options": [
+    "Brown – phase, Blue – neutral, Green – earth",
+    "Red – phase, White – neutral, Green – earth",
+    "Black – phase, Red – neutral, Green‑yellow – earth",
+    "Red – phase, Black – neutral, Green‑yellow – earth"
+   ],
+   "answer": 3,
+   "explain": "IS 3048 specifies red for the phase conductor, black for neutral and green‑yellow for protective earth in single‑phase installations.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad7813bad5d",
+   "date": "2026-12-15",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What are the typical forward voltage drops of silicon and germanium diodes respectively?",
+   "options": [
+    "Silicon ~0.5 V, Germanium ~1.0 V",
+    "Silicon ~1.0 V, Germanium ~0.5 V",
+    "Silicon ~0.3 V, Germanium ~0.7 V",
+    "Silicon ~0.7 V, Germanium ~0.3 V"
+   ],
+   "answer": 3,
+   "explain": "A silicon diode conducts with a drop of about 0.6‑0.7 V, whereas a germanium diode drops roughly 0.2‑0.3 V.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6ec3a7febc",
+   "date": "2026-12-15",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "In cricket, what is the distance between the popping crease and the bowling crease?",
+   "options": [
+    "17 yards",
+    "22 yards",
+    "20 yards",
+    "19.5 yards"
+   ],
+   "answer": 1,
+   "explain": "The popping crease is 22 yards (20.12 m) ahead of the bowling crease, which is the standard length of the pitch.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7f7dbcc2b9",
+   "date": "2026-12-15",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which macronutrient provides the highest caloric value per gram?",
+   "options": [
+    "Protein – 4 kcal/g",
+    "Fat – 9 kcal/g",
+    "Alcohol – 7 kcal/g",
+    "Carbohydrate – 4 kcal/g"
+   ],
+   "answer": 1,
+   "explain": "Fat supplies about 9 kilocalories per gram, more than protein, carbohydrate, or alcohol.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a00e2815558",
+   "date": "2026-12-15",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "In badminton, what is the minimum height of the net at the centre?",
+   "options": [
+    "1.60 m",
+    "1.48 m",
+    "1.52 m",
+    "1.55 m"
+   ],
+   "answer": 2,
+   "explain": "The net height at the centre of a badminton court is 1.524 m (rounded to 1.52 m).",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acfcec8d665",
+   "date": "2026-12-15",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A solid cylindrical rod 120 mm long and 50 mm in diameter is turned to a final diameter of 45 mm. What is the volume of material removed (in mm³)?",
+   "options": [
+    "14,250 mm³",
+    "14,250π mm³",
+    "44,777.8 mm³",
+    "44,777π mm³"
+   ],
+   "answer": 1,
+   "explain": "Removed volume = π L (D₁²‑D₂²)/4 = 14,250π mm³ ≈ 44,777.8 mm³.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae8b8fd4f36",
+   "date": "2026-12-15",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A triangular plot of land has sides of 30 m, 40 m and 50 m. What is its area in square metres?",
+   "options": [
+    "700 m²",
+    "500 m²",
+    "1,200 m²",
+    "600 m²"
+   ],
+   "answer": 3,
+   "explain": "The sides form a right‑angled triangle; area = ½ × 30 × 40 = 600 m².",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a75a855217f",
+   "date": "2026-12-15",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which tool is used to check the flatness of a surface over a length of about 300 mm?",
+   "options": [
+    "Vernier caliper",
+    "Surface plate",
+    "Straightedge",
+    "Feeler gauge"
+   ],
+   "answer": 2,
+   "explain": "A straightedge is placed on the surface; any gaps indicate lack of flatness, making it the standard checking tool for that purpose.",
+   "topic": "Hand tools & measuring instruments",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa78dacae8a",
+   "date": "2026-12-15",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which fire‑extinguisher class is appropriate for electrical fires?",
+   "options": [
+    "Class C – electrical equipment",
+    "Class A – ordinary combustibles",
+    "Class B – flammable liquids",
+    "Class D – combustible metals"
+   ],
+   "answer": 0,
+   "explain": "Class C extinguishers contain non‑conductive agents that safely suppress fires involving energized electrical equipment.",
+   "topic": "Safety, fire & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ace7f7208c7",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "According to the van ’t Hoff equation, how does the equilibrium constant K change with temperature for an endothermic reaction (ΔH° > 0)?",
+   "options": [
+    "K remains unchanged with temperature.",
+    "K first increases then decreases with temperature.",
+    "K decreases as temperature increases.",
+    "K increases as temperature increases."
+   ],
+   "answer": 3,
+   "explain": "For ΔH° > 0, ln K = –ΔH°/RT + ΔS°/R, so K rises as T rises.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae99fd06029",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the Wolff–Kishner reduction, which reagent directly converts a carbonyl group into a methylene group?",
+   "options": [
+    "Lithium aluminium hydride",
+    "Diethyl zinc",
+    "Sodium borohydride",
+    "Hydrazine hydrate"
+   ],
+   "answer": 3,
+   "explain": "Hydrazine hydrate forms a hydrazone with the carbonyl, which under strong base and heat yields the alkane.",
+   "topic": "Organic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0c6f321eee",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "For a uniformly charged ring of radius R carrying total charge Q, the electric field at a point on its axis a distance x from the centre (x ≫ R) is approximately:",
+   "options": [
+    "(1/4πϵ0)·Q / (x²+R²)",
+    "(1/4πϵ0)·Q·R² / (x²+R²)^{3/2}",
+    "(1/4πϵ0)·Q·x / (x²+R²)^{3/2}",
+    "(1/4πϵ0)·Q / x²"
+   ],
+   "answer": 3,
+   "explain": "When x ≫ R the ring behaves like a point charge, giving E ≈ (1/4πϵ0)·Q/x².",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a55b0c3f94b",
+   "date": "2026-12-15",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The work function of a metal is 2.0 eV. Light of wavelength 400 nm (photon energy 3.1 eV) shines on it. Which statement is correct?",
+   "options": [
+    "Electrons emitted with KE = 0.1 eV",
+    "Electrons emitted with KE = 1.1 eV",
+    "Electrons emitted with KE = 2.0 eV",
+    "No electrons emitted; photon energy < work function"
+   ],
+   "answer": 1,
+   "explain": "Maximum kinetic energy = photon energy – work function = 3.1 eV – 2.0 eV = 1.1 eV.",
+   "topic": "Modern physics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a333c2e3136",
+   "date": "2026-12-15",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the maximum addressable memory space of a processor with a 16‑bit address bus?",
+   "options": [
+    "256 KB",
+    "128 KB",
+    "64 KB",
+    "32 KB"
+   ],
+   "answer": 2,
+   "explain": "A 16‑bit address bus can generate 2^16 = 65 536 distinct addresses, i.e., 64 KB of memory.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1abfda8390",
+   "date": "2026-12-15",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8051 microcontroller, which timer mode provides a 16‑bit timer without auto‑reload?",
+   "options": [
+    "Mode 0 (13‑bit)",
+    "Mode 2 (8‑bit auto‑reload)",
+    "Mode 3 (split)",
+    "Mode 1 (16‑bit)"
+   ],
+   "answer": 3,
+   "explain": "Mode 1 configures the timer as a 16‑bit counter; auto‑reload is available only in Mode 2.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a59f27e87c1",
+   "date": "2026-12-15",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Bharatiya Nagarik Suraksha Sanhita 2023, which section empowers a police officer to arrest without a warrant when a cognizable offence is suspected?",
+   "options": [
+    "Section 44",
+    "Section 46",
+    "Section 41",
+    "Section 50"
+   ],
+   "answer": 2,
+   "explain": "Section 41 of the BNSS authorises police to make an arrest without a warrant for cognizable offences when reasonable suspicion exists.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a627c0218e9",
+   "date": "2026-12-15",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In the general procedural order of a criminal case in India, which sequence is correct?",
+   "options": [
+    "Investigation → Charge → Trial → Sentencing",
+    "Investigation → Trial → Charge → Sentencing",
+    "Charge → Investigation → Trial → Sentencing",
+    "Trial → Investigation → Charge → Sentencing"
+   ],
+   "answer": 0,
+   "explain": "The standard progression is investigation, filing of a charge sheet, conducting the trial, and finally imposing a sentence.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af93f712355",
+   "date": "2026-12-15",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Nyaya Sanhita 2023, which section criminalises cruelty by a husband or his relatives towards a woman for dowry demands?",
+   "options": [
+    "Section 498C",
+    "Section 498D",
+    "Section 498B",
+    "Section 498A"
+   ],
+   "answer": 3,
+   "explain": "Section 498A of the BNS specifically addresses dowry harassment and cruelty by a husband or his relatives against a married woman.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d0b165734f4",
    "date": "2026-12-14",
@@ -19497,7 +20802,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-14",
- "subjects_on": "2026-12-14",
- "subjects_n": 25
+ "drafted_on": "2026-12-15",
+ "subjects_on": "2026-12-15",
+ "subjects_n": 36
 };
