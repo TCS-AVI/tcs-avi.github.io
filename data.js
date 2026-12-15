@@ -1,7 +1,1056 @@
 window.CA_DATA = {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dafefd4d793",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A father is 2 times as old as his son. The sum of their ages is 24 years. The son's age is:",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Let son = x: x + 2x = 24 so x = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8a2f761ddf",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A shop has 320 items and 12% of them are sold. How many items are sold?",
+   "options": [
+    "39",
+    "37",
+    "38.4",
+    "48"
+   ],
+   "answer": 2,
+   "explain": "12% of 320 = 38.4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d39df55f223",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 4 numbers is 12. If one number, 17, is removed, the average of the remaining numbers is:",
+   "options": [
+    "13",
+    "12",
+    "12.33",
+    "10.33"
+   ],
+   "answer": 3,
+   "explain": "Sum = 48; remaining sum = 31; average = 10.33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4c2042db11",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of the first 20 terms of the AP 5, 8, 11, ... is:",
+   "options": [
+    "670",
+    "804",
+    "1005",
+    "335"
+   ],
+   "answer": 0,
+   "explain": "S = n/2 [2a + (n-1)d] = 670.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d66458d43c4",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average age of 10 students is 30 years. When a new student joins, the average increases by 3 year(s). The age of the new student is:",
+   "options": [
+    "76",
+    "63",
+    "50",
+    "79"
+   ],
+   "answer": 1,
+   "explain": "New age = 30 + 3 x 11 = 63.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d68c1ce6837",
+   "date": "2026-12-16",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 2000 and sells it at a loss of 8%. The selling price (in Rs) is:",
+   "options": [
+    "1840",
+    "1656",
+    "920",
+    "2208"
+   ],
+   "answer": 0,
+   "explain": "SP = 2000 x 92/100 = 1840.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de0562e8c1c",
+   "date": "2026-12-16",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 34, Mohit is 8th from the top and Sam is 10th from the bottom. How many students are between them?",
+   "options": [
+    "18",
+    "15",
+    "17",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "Between = 34 - (8 + 10) = 16.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de4b108e9b7",
+   "date": "2026-12-16",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number in the series: 17, 24, 31, 38, 45, ?",
+   "options": [
+    "50",
+    "53",
+    "54",
+    "52"
+   ],
+   "answer": 3,
+   "explain": "Common difference is 7, so next = 45 + 7 = 52.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d43f759b00e",
+   "date": "2026-12-16",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Gopal is taller than Sohan. Sohan is taller than Shyam. Shyam is taller than Mohan. Mohan is taller than Ram. Who is in the middle when they are arranged by height?",
+   "options": [
+    "Sohan",
+    "Gopal",
+    "Mohan",
+    "Shyam"
+   ],
+   "answer": 3,
+   "explain": "Order Gopal > Sohan > Shyam > Mohan > Ram: the third is Shyam.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d50e3447852",
+   "date": "2026-12-16",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 17, 50, 22, 46, 27, 42, ?",
+   "options": [
+    "31",
+    "38",
+    "32",
+    "33"
+   ],
+   "answer": 2,
+   "explain": "Two interleaved series: +5 at odd places (17, 22, 27, ...) and -4 at even places. Next is 32.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a5513dce957",
+   "date": "2026-12-16",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the dichromate ion (Cr₂O₇²⁻), chromium is in the oxidation state:",
+   "options": [
+    "+7 oxidation state",
+    "+5",
+    "+3",
+    "+6"
+   ],
+   "answer": 3,
+   "explain": "Each chromium atom contributes +6 to balance the total charge of –2 on the ion.",
+   "topic": "Inorganic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab87bc72c33",
+   "date": "2026-12-16",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "How many σ‑bonds are present in a molecule of ethane (C₂H₆)?",
+   "options": [
+    "11",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "Ethane has one C–C σ bond and six C–H σ bonds, giving a total of 7 σ bonds.",
+   "topic": "Organic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ace7e51bcf2",
+   "date": "2026-12-16",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross between two heterozygous individuals (AaBb × AaBb), what is the phenotypic ratio observed in the F₂ generation?",
+   "options": [
+    "The phenotypic ratio is 1:2:1",
+    "The phenotypic ratio is 9:3:3:1",
+    "The phenotypic ratio observed is 12:3:1",
+    "The phenotypic ratio is 3:1"
+   ],
+   "answer": 1,
+   "explain": "A dihybrid cross of two heterozygotes yields the classic 9:3:3:1 phenotypic ratio for two independently assorting traits.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a961f02725b",
+   "date": "2026-12-16",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "During human oogenesis, how many functional ova are produced from a single primary oocyte?",
+   "options": [
+    "Four functional ova are formed",
+    "One functional ovum is formed",
+    "Three functional ova are formed",
+    "Two functional ova are formed"
+   ],
+   "answer": 1,
+   "explain": "Each primary oocyte completes meiosis to give one mature ovum and typically three polar bodies, so only one functional ovum results.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acf150498f3",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In surveying, which angular unit is most commonly displayed on a theodolite by default?",
+   "options": [
+    "Minute",
+    "Radian",
+    "Degree",
+    "Gradian"
+   ],
+   "answer": 2,
+   "explain": "Theodolites are typically set to display angles in degrees unless the user selects another unit.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a93f53401d5",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the characteristic compressive strength of M20 grade concrete at 28 days?",
+   "options": [
+    "35 MPa (max)",
+    "20 MPa",
+    "30 MPa",
+    "25 MPa"
+   ],
+   "answer": 1,
+   "explain": "M20 concrete is defined to achieve a minimum compressive strength of 20 MPa after 28 days of curing.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad52e35c3cd",
+   "date": "2026-12-16",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the primary purpose of the BIOS in a computer system?",
+   "options": [
+    "To manage hardware resources during boot-up",
+    "To provide a graphical user interface for users",
+    "To store user documents",
+    "To execute application programs"
+   ],
+   "answer": 0,
+   "explain": "The BIOS (Basic Input/Output System) initializes and tests hardware components and loads the operating system during the boot process.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0db9494e6c",
+   "date": "2026-12-16",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which of the following is a valid IPv4 address?",
+   "options": [
+    "192.168.1.256",
+    "255.255.255.255",
+    "10.0.0.1",
+    "172.16.300.5"
+   ],
+   "answer": 2,
+   "explain": "Each octet in an IPv4 address must be between 0 and 255; only 10.0.0.1 satisfies this rule.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8e6bec667f",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the phase sequence of a three‑phase Y‑connected system when the line voltages are Vab, Vbc, Vca?",
+   "options": [
+    "A‑B‑C",
+    "C‑A‑B",
+    "A‑C‑B",
+    "B‑C‑A"
+   ],
+   "answer": 0,
+   "explain": "The positive (normal) phase sequence for a three‑phase system is A‑B‑C, meaning Vab leads Vbc which leads Vca.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76446ff223",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which instrument is used to measure the reactive power (kVAR) in a three‑phase system?",
+   "options": [
+    "Power factor meter",
+    "Varimeter",
+    "Wattmeter",
+    "Energy meter"
+   ],
+   "answer": 1,
+   "explain": "A varimeter (or reactive power meter) directly indicates the amount of reactive power in kilovolt‑amperes reactive (kVAR).",
+   "topic": "Power systems & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7f23aba225",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Evaluate the definite integral \\(\\displaystyle\\int_{0}^{\\pi/2} \\sin^{3}x\\,dx\\).",
+   "options": [
+    "5/6",
+    "1/2",
+    "2/3",
+    "3/4"
+   ],
+   "answer": 2,
+   "explain": "Using \\(\\sin^3x = \\sin x(1-\\cos^2x)\\) and substitution, the integral equals \\(2/3\\).",
+   "topic": "Algebra, trigonometry & calculus",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abdc97f45ee",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "If \\(\\tan\\theta = 2\\), what is the value of \\(\\sin 2\\theta\\)?",
+   "options": [
+    "2/5",
+    "3/5",
+    "5/5",
+    "4/5"
+   ],
+   "answer": 3,
+   "explain": "From \\(\\tan\\theta=2\\) we get \\(\\sin\\theta=2/\\sqrt5\\) and \\(\\cos\\theta=1/\\sqrt5\\); thus \\(\\sin2\\theta=2\\sin\\theta\\cos\\theta=4/5\\).",
+   "topic": "Algebra, trigonometry & calculus",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afa6da0ac1d",
+   "date": "2026-12-16",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the pitch of an M10 × 1.5 ISO metric thread?",
+   "options": [
+    "2.0 mm",
+    "1.5 mm",
+    "1.0 mm",
+    "1.25 mm"
+   ],
+   "answer": 1,
+   "explain": "The pitch of an M10 × 1.5 thread is the distance between adjacent thread crests, which is 1.5 mm.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2c14896021",
+   "date": "2026-12-16",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the recommended cutting speed for machining mild steel with high‑speed‑steel (HSS) tools?",
+   "options": [
+    "30 m/min",
+    "45 m/min",
+    "60 m/min",
+    "90 m/min"
+   ],
+   "answer": 0,
+   "explain": "HSS tools on mild steel are usually run at 30–45 m/min; the lower value 30 m/min is the standard recommendation.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9e52367943",
+   "date": "2026-12-16",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the boiling point of refrigerant R‑134a at standard atmospheric pressure?",
+   "options": [
+    "-30 °C",
+    "-24 °C (approx.)",
+    "-26.3 °C",
+    "-28 °C"
+   ],
+   "answer": 2,
+   "explain": "R‑134a boils at roughly –26.3 °C at 1 atm, which makes it suitable for automotive air‑conditioning systems.",
+   "topic": "Diesel, tractor & refrigeration",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae318ef32ff",
+   "date": "2026-12-16",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the primary purpose of a catalytic converter in a gasoline‑engine vehicle?",
+   "options": [
+    "Increases engine power output",
+    "Stores fuel for emergency use",
+    "Lubricates the exhaust valves",
+    "Cuts CO, HC, NOx"
+   ],
+   "answer": 3,
+   "explain": "The converter catalytically reduces carbon monoxide, hydrocarbons and nitrogen oxides to less harmful gases.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae6190776d3",
+   "date": "2026-12-16",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Nyaya Sanhita 2023, which section defines the offence of rape?",
+   "options": [
+    "Section 376",
+    "Section 307 of BNS",
+    "Section 302 of BNS",
+    "Section 304 of BNS"
+   ],
+   "answer": 0,
+   "explain": "Section 376 of the BNS 2023 specifically defines the crime of rape, mirroring the provision in the earlier IPC.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad0b3669a66",
+   "date": "2026-12-16",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which section of the Bharatiya Sakshya Adhiniyam 2023 deals with the admissibility of electronic records?",
+   "options": [
+    "Section 3 of BSA",
+    "Section 45 of BSA",
+    "Section 115 of BSA",
+    "Section 65"
+   ],
+   "answer": 3,
+   "explain": "Section 65 of the BSA 2023 governs the admissibility of electronic records as evidence in court.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad48cb7290e",
+   "date": "2026-12-16",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Nagarik Suraksha Sanhita 2023, which section authorises police to arrest without a warrant when the offence is cognizable?",
+   "options": [
+    "Section 46 of BNSS",
+    "Section 50 of BNSS",
+    "Section 55 of BNSS",
+    "Section 41"
+   ],
+   "answer": 3,
+   "explain": "Section 41 of the BNSS 2023 empowers police to make an arrest without a warrant for cognizable offences.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5847fa2d73",
+   "date": "2026-12-16",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "A train covers 180 km at 45 km/h and returns the same distance at 60 km/h. What is its average speed for the whole journey?",
+   "options": [
+    "50.0 km/h",
+    "48.0 km/h",
+    "51.4 km/h",
+    "52.0 km/h"
+   ],
+   "answer": 2,
+   "explain": "Average speed = (2 × 45 × 60)/(45+60) = 5400/105 ≈ 51.43 km/h, which rounds to 51.4 km/h.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a526109ca0b",
+   "date": "2026-12-16",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "Who was the first Indian woman to receive a Nobel Prize?",
+   "options": [
+    "Kiran Bedi",
+    "Mother Teresa",
+    "Sarojini Naidu",
+    "Kalpana Chawla"
+   ],
+   "answer": 1,
+   "explain": "Mother Teresa, an Indian citizen, was awarded the Nobel Peace Prize in 1979, becoming the first Indian woman Nobel laureate.",
+   "topic": "General Knowledge & English",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a50294ddc66",
+   "date": "2026-12-16",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, which stage is characterized by the ability to think abstractly and reason hypothetically?",
+   "options": [
+    "Preoperational",
+    "Concrete operational",
+    "Sensorimotor",
+    "Formal operational"
+   ],
+   "answer": 3,
+   "explain": "The formal operational stage (typically from age 12 onward) enables abstract, systematic, and hypothetical reasoning.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3ecabb9c88",
+   "date": "2026-12-16",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In inclusive education, what does the acronym UDL stand for?",
+   "options": [
+    "Unique Differentiated Literacy",
+    "Unified Developmental Learning",
+    "Universal Design for Learning in Schools",
+    "Universal Design for Learning"
+   ],
+   "answer": 3,
+   "explain": "UDL means Universal Design for Learning, a framework that provides multiple means of representation, expression, and engagement.",
+   "topic": "Inclusive education & assessment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a469c69f9de",
+   "date": "2026-12-16",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which instructional strategy is most effective for developing conceptual understanding in mathematics?",
+   "options": [
+    "Lecture‑based explanation",
+    "Use of concrete manipulatives",
+    "Frequent timed quizzes",
+    "Memorization of formulas"
+   ],
+   "answer": 1,
+   "explain": "Concrete manipulatives help learners visualise and internalise mathematical ideas, fostering deeper conceptual grasp.",
+   "topic": "Pedagogy of subjects",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a87f5212303",
+   "date": "2026-12-16",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Consumer Protection Act, 2019, which authority entertains complaints for deficiency in services up to Rs 1 crore?",
+   "options": [
+    "State Consumer Disputes Redressal Commission",
+    "District Consumer Disputes Redressal Forum",
+    "National Consumer Disputes Redressal Commission",
+    "Central Consumer Protection Authority"
+   ],
+   "answer": 1,
+   "explain": "The District Consumer Disputes Redressal Forum has jurisdiction to entertain complaints where the value of goods or services does not exceed Rs 1 crore.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad92713e0de",
+   "date": "2026-12-16",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Hindu Marriage Act, 1955, what is the minimum age at which a male can marry without guardian's consent?",
+   "options": [
+    "18 years",
+    "25 years",
+    "23 years",
+    "21 years"
+   ],
+   "answer": 3,
+   "explain": "The Act stipulates that a male may contract marriage at the age of 21 years without needing parental or guardian approval.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad995897406",
+   "date": "2026-12-16",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In Indian wiring colour code for a single‑phase 230 V AC supply, which colour is used for the protective earth conductor?",
+   "options": [
+    "Blue‑white",
+    "Green‑yellow",
+    "Red‑brown",
+    "Black‑grey"
+   ],
+   "answer": 1,
+   "explain": "The protective earth (PE) conductor is identified by green‑yellow striped insulation as per IS 3048.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6678ad8a4b",
+   "date": "2026-12-16",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical forward voltage drop of a silicon PN‑junction diode at a forward current of 10 mA?",
+   "options": [
+    "0.3 V",
+    "0.6 V",
+    "1.2 V",
+    "0.9 V"
+   ],
+   "answer": 1,
+   "explain": "A silicon diode usually exhibits a forward voltage of about 0.6–0.7 V at moderate currents such as 10 mA.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2bdcd7cfe1",
+   "date": "2026-12-16",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which fundamental right is guaranteed under Article 21 of the Constitution?",
+   "options": [
+    "Right to Education",
+    "Right to Equality",
+    "Right to Freedom of Religion (Article 25)",
+    "Right to Life and Personal Liberty"
+   ],
+   "answer": 3,
+   "explain": "Article 21 protects the right to life and personal liberty.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a072c1243e1",
+   "date": "2026-12-16",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In the landmark case of Kesavananda Bharati v. State of Kerala (1973), the Supreme Court propounded which doctrine?",
+   "options": [
+    "Doctrine of Colourable Legislation",
+    "Basic Structure Doctrine",
+    "Doctrine of Pith and Substance",
+    "Doctrine of Judicial Review"
+   ],
+   "answer": 1,
+   "explain": "The case introduced the Basic Structure Doctrine, limiting Parliament's power to amend the Constitution's essential features.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a287dd5f923",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the opcode (in hexadecimal) for the HLT instruction in the Intel 8085 microprocessor?",
+   "options": [
+    "76H – Halt instruction",
+    "C3H – Jump to address",
+    "00H – No operation",
+    "3E H – Load accumulator immediate"
+   ],
+   "answer": 0,
+   "explain": "The HLT (halt) instruction in the 8085 has the fixed opcode 76H.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4892449b1a",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the typical propagation delay of a standard 74LS00 NAND gate?",
+   "options": [
+    "Roughly 50 nanoseconds typical",
+    "Approximately 25 nanoseconds typical",
+    "About 10 nanoseconds",
+    "Near 100 nanoseconds typical"
+   ],
+   "answer": 2,
+   "explain": "74LS00 NAND gates are specified with a typical propagation delay of about 10 ns.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a091b3734fa",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which machining process removes material by abrasive particles bonded together?",
+   "options": [
+    "Grinding",
+    "Precision turning",
+    "Deep hole drilling",
+    "High‑speed milling"
+   ],
+   "answer": 0,
+   "explain": "Grinding uses a wheel made of bonded abrasive grains to shear away material.",
+   "topic": "Manufacturing & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a92af61b733",
+   "date": "2026-12-16",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "At constant pressure, when the temperature of an ideal gas is doubled (in Kelvin), its volume:",
+   "options": [
+    "Doubles",
+    "Remains same",
+    "Triples",
+    "Halves"
+   ],
+   "answer": 0,
+   "explain": "According to Charles's law, V ∝ T at constant pressure, so doubling T doubles V.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a16d464a723",
+   "date": "2026-12-16",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which article of the Indian Constitution deals with the establishment of a Finance Commission?",
+   "options": [
+    "Article 312",
+    "Article 280",
+    "Article 275",
+    "Article 300"
+   ],
+   "answer": 1,
+   "explain": "Article 280 provides for the constitution of a Finance Commission every five years to recommend the distribution of tax revenues between the Centre and the States.",
+   "topic": "Polity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab9184f9b6d",
+   "date": "2026-12-16",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "The Treaty of Seringapatam, ending the Third Anglo‑Mysore War, was signed in which year?",
+   "options": [
+    "1799",
+    "1802",
+    "1815",
+    "1792"
+   ],
+   "answer": 3,
+   "explain": "The treaty was concluded on 18 February 1792, bringing the Third Anglo‑Mysore War to an end.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "a285ad0a7ca",
    "date": "2026-12-15",
@@ -1306,6 +2355,206 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a449c87deaf",
+   "date": "2026-12-15",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "During the G20 Summit, the Prime Minister of India delivered remarks in Session 2, which was dedicated to which of the following themes?",
+   "options": [
+    "Digital Transformation",
+    "Energy Abundance",
+    "Sustainable Agriculture",
+    "Global Supply Chains"
+   ],
+   "answer": 1,
+   "explain": "The Prime Minister of India delivered remarks during the G20 Summit in Session 2. The session was specifically titled 'Energy Abundance'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline does not mention Digital Transformation.",
+    "Correct; Session 2 was titled 'Energy Abundance'.",
+    "Incorrect; Sustainable Agriculture is not mentioned.",
+    "Incorrect; Global Supply Chains is not the title of the session mentioned."
+   ]
+  },
+  {
+   "id": "a7489036b49",
+   "date": "2026-12-15",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In which city was the China International Travel Mart (CITM) 2026 held, in which India's Ministry of Tourism participated?",
+   "options": [
+    "Beijing",
+    "Haikou",
+    "Shanghai",
+    "Guangzhou"
+   ],
+   "answer": 1,
+   "explain": "The Ministry of Tourism participated in the China International Travel Mart (CITM) 2026. The event was organized in Haikou, China.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
+   "verified": false,
+   "why": [
+    "Incorrect; Beijing was not the host city mentioned.",
+    "Correct; the event took place in Haikou, China.",
+    "Incorrect; Shanghai is not mentioned.",
+    "Incorrect; Guangzhou is not mentioned."
+   ]
+  },
+  {
+   "id": "ae16d56310e",
+   "date": "2026-12-15",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Indian Railways announced special preparations to facilitate travel for which edition of the Prakash Parv?",
+   "options": [
+    "350th",
+    "355th",
+    "360th",
+    "400th"
+   ],
+   "answer": 2,
+   "explain": "Indian Railways made special preparations for passengers for the 360th Prakash Parv.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifies the 360th edition, not 350th.",
+    "Incorrect; 355th is not mentioned in the headline.",
+    "Correct; Indian Railways made arrangements for the 360th Prakash Parv.",
+    "Incorrect; 400th is not the edition stated."
+   ]
+  },
+  {
+   "id": "ac4a7285323",
+   "date": "2026-12-15",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "Union Minister C. R. Patil celebrated India's milestone of lifting approximately how many citizens out of poverty, underscoring the critical role of water and sanitation?",
+   "options": [
+    "25 crore",
+    "35 crore",
+    "50 crore",
+    "60 crore"
+   ],
+   "answer": 2,
+   "explain": "Union Minister C. R. Patil celebrated India's achievement of pulling approximately 50 crore citizens out of poverty. He highlighted the significant contribution of water and sanitation in reaching this milestone.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline mentions 50 crore, not 25 crore.",
+    "Incorrect; 35 crore is not stated.",
+    "Correct; Union Minister C. R. Patil highlighted the milestone of lifting around 50 crore citizens out of poverty.",
+    "Incorrect; 60 crore is not the figure mentioned."
+   ]
+  },
+  {
+   "id": "abf658e0e4e",
+   "date": "2026-12-15",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "The Indian Post & Telecommunication Accounts and Finance Service (IP&TAFS) celebrated which edition of its Foundation Day as 'Sanchar Lekha Diwas 2026'?",
+   "options": [
+    "50th",
+    "51st",
+    "52nd",
+    "55th"
+   ],
+   "answer": 2,
+   "explain": "The Indian Post & Telecommunication Accounts and Finance Service (IP&TAFS) observed its 52nd Foundation Day. It was celebrated under the name 'Sanchar Lekha Diwas 2026'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016",
+   "verified": false,
+   "why": [
+    "Incorrect; it was not the 50th foundation day.",
+    "Incorrect; 51st is not mentioned.",
+    "Correct; IP&TAFS celebrated its 52nd foundation day as 'Sanchar Lekha Diwas 2026'.",
+    "Incorrect; 55th is not the edition stated."
+   ]
+  },
+  {
+   "id": "a716058db18",
+   "date": "2026-12-15",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding India's pharmaceutical trade:\n1. The United States will continue to provide tariff-free access to India's generic medicines.\n2. The tariff-free access also applies to India's pharmaceutical ingredients.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The United States will continue tariff-free access for India's generic medicines. This facility also extends to India's pharmaceutical ingredients.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also supported by the headline.",
+    "Incorrect; Statement 1 is also supported by the headline.",
+    "Correct; both statements are explicitly stated in the news headline.",
+    "Incorrect; neither statement is false."
+   ]
+  },
+  {
+   "id": "a187ad01476",
+   "date": "2026-12-15",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which initiative was launched by the Department of Posts to connect the youth of India with the world of postal services?",
+   "options": [
+    "'Postman for a Day'",
+    "'Dak Sewak Abhiyan'",
+    "'Yuva Post'",
+    "'Digital Post Mitra'"
+   ],
+   "answer": 0,
+   "explain": "The Department of Posts launched the 'Postman for a Day' ('एक दिन के लिए डाकिया') initiative. The initiative aims to connect young India to the world of postal services.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006",
+   "verified": false,
+   "why": [
+    "Correct; the initiative launched is titled 'Postman for a Day' ('एक दिन के लिए डाकिया').",
+    "Incorrect; 'Dak Sewak Abhiyan' is not mentioned.",
+    "Incorrect; 'Yuva Post' is not mentioned.",
+    "Incorrect; 'Digital Post Mitra' is not mentioned."
+   ]
   },
   {
    "id": "d0b165734f4",
@@ -20802,7 +22051,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-15",
- "subjects_on": "2026-12-15",
+ "drafted_on": "2026-12-16",
+ "subjects_on": "2026-12-16",
  "subjects_n": 36
 };
