@@ -1,7 +1,1049 @@
 window.CA_DATA = {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d6b0a32dcf1",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 660 at a profit of 10%. The cost price (in Rs) is:",
+   "options": [
+    "300",
+    "900",
+    "540",
+    "600"
+   ],
+   "answer": 3,
+   "explain": "CP = 660 x 100/110 = 600.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de84da47020",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 34, 17, 38, 21, 24 is:",
+   "options": [
+    "17",
+    "34",
+    "21",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "Sorted: 17, 21, 24, 34, 38; middle = 24.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6e019a51bf",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bill is Rs 2000 before tax. If 5% GST is added, the total bill (in Rs) is:",
+   "options": [
+    "3150",
+    "2625",
+    "2100",
+    "1680"
+   ],
+   "answer": 2,
+   "explain": "2000 x 105/100 = 2100.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d631f91dfd8",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 7:3 = 28:x, then x equals:",
+   "options": [
+    "11",
+    "14",
+    "12",
+    "22"
+   ],
+   "answer": 2,
+   "explain": "x = 3 x 28/7 = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4975ba1b81",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Time & Work",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A can do a piece of work in 6 days and B in 3 days. Working together, they finish it in (days):",
+   "options": [
+    "2",
+    "7",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Together = 6x3/(6+3) = 2 days.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db32de7097c",
+   "date": "2026-12-17",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 1372 is:",
+   "options": [
+    "14",
+    "11",
+    "13",
+    "12"
+   ],
+   "answer": 3,
+   "explain": "1372 = 7^3 x 2^2; factors = (3+1)(2+1) = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d15d98ca45a",
+   "date": "2026-12-17",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which number does not belong to the group: 36, 49, 4, 13",
+   "options": [
+    "49",
+    "4",
+    "36",
+    "13"
+   ],
+   "answer": 3,
+   "explain": "13 is not a perfect square; the others are.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dba24b1de2e",
+   "date": "2026-12-17",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "How many days are there in February of the year 2028?",
+   "options": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "answer": 1,
+   "explain": "2028 is a leap year, so February has 29 days.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d939081e98d",
+   "date": "2026-12-17",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, P = 2, S = 3, Q = 8, R = 7. What is the code for PQS?",
+   "options": [
+    "782",
+    "283",
+    "738",
+    "238"
+   ],
+   "answer": 1,
+   "explain": "Replace each letter with its number: 2 8 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d70c20e70f9",
+   "date": "2026-12-17",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the angle between the hour hand and the minute hand of a clock at 3:00?",
+   "options": [
+    "150 degrees",
+    "60 degrees",
+    "120 degrees",
+    "90 degrees"
+   ],
+   "answer": 3,
+   "explain": "Each hour mark is 30 degrees, so at 3:00 the angle is 90 degrees.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a6d7ebf6a81",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "For a first‑order reaction, the half‑life (t½) is given by:",
+   "options": [
+    "t½ = ln 2 × k",
+    "t½ = 0.693 / k",
+    "t½ = 2.303 divided by k",
+    "t½ = k / 0.693"
+   ],
+   "answer": 1,
+   "explain": "In a first‑order reaction, t½ = ln 2 / k = 0.693/k; it does not depend on the initial concentration.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af689bdf72c",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The standard cell potential for Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) is 1.10 V. What is the emf at 25 °C when [Zn²⁺] = 0.10 M and [Cu²⁺] = 1.0 M?",
+   "options": [
+    "0.97 V",
+    "1.13 V",
+    "1.13 volts (approx.)",
+    "1.10 V"
+   ],
+   "answer": 1,
+   "explain": "E = E° – (0.0592/2) log([Zn²⁺]/[Cu²⁺]) = 1.10 – 0.0296 log 0.10 ≈ 1.13 V.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1976241d84",
+   "date": "2026-12-17",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What does the abbreviation \"COPA\" stand for in the Indian ITI curriculum?",
+   "options": [
+    "Computer Operations and Peripheral Awareness",
+    "Computer Operations & Programming Assistant",
+    "Computer Oriented Practical Assignment",
+    "Computer Operations and Programming Aptitude"
+   ],
+   "answer": 1,
+   "explain": "COPA is defined as Computer Operations & Programming Assistant, the trade name for the ITI course.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abb3aa16363",
+   "date": "2026-12-17",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which of the following is the primary function of the BIOS in a computer system?",
+   "options": [
+    "Provides a user interface for file management",
+    "Manages hardware resources during runtime",
+    "Encrypts data stored on the hard disk",
+    "Initializes hardware and loads boot loader"
+   ],
+   "answer": 3,
+   "explain": "The BIOS performs power‑on self‑test, initializes hardware components, and loads the boot loader to start the operating system.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a480cacdbc8",
+   "date": "2026-12-17",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which principle requires that the prosecution must prove the guilt of the accused beyond reasonable doubt?",
+   "options": [
+    "Doctrine of double jeopardy",
+    "Doctrine of estoppel",
+    "Doctrine of res ipsa loquitur",
+    "Presumption of innocence"
+   ],
+   "answer": 3,
+   "explain": "The presumption of innocence embodies the rule that an accused is considered innocent until proven guilty beyond reasonable doubt.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a494390bd62",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A rectangular loop is pulled with constant speed out of a uniform magnetic field directed into the page. Which statement about the induced emf is correct?",
+   "options": [
+    "The emf is zero because the magnetic flux does not change.",
+    "The emf remains constant until the loop leaves the field.",
+    "The emf increases exponentially with time.",
+    "The emf magnitude decreases linearly with time."
+   ],
+   "answer": 1,
+   "explain": "While part of the loop is exiting, the rate of change of magnetic flux (dΦ/dt) is constant, so the induced emf stays constant.",
+   "topic": "Magnetism & induction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad995e11635",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In an n‑type semiconductor doped with donor concentration ND at room temperature, which statement is true?",
+   "options": [
+    "The majority carrier concentration is approximately equal to ND.",
+    "The minority carrier concentration is independent of ND.",
+    "The conductivity decreases as ND increases.",
+    "The Fermi level lies closer to the valence‑band edge."
+   ],
+   "answer": 0,
+   "explain": "Donor atoms donate electrons, so the electron (majority) concentration ≈ ND; holes (minority) are much fewer and depend inversely on ND.",
+   "topic": "Semiconductors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adb8ed10cb5",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which statement correctly describes the principle of independent assortment?",
+   "options": [
+    "Linked genes may still assort independently via crossing over.",
+    "Genes on the same chromosome always assort independently.",
+    "Genes on different chromosomes assort independently.",
+    "Only dominant alleles are passed on to the gametes."
+   ],
+   "answer": 2,
+   "explain": "Independent assortment applies to genes located on different chromosomes (or far apart on the same chromosome), allowing them to segregate into gametes independently.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af87e928546",
+   "date": "2026-12-17",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which hormone surge triggers ovulation in the human menstrual cycle?",
+   "options": [
+    "Estrogen produced by developing ovarian follicles",
+    "Follicle‑stimulating hormone secreted by the anterior pituitary",
+    "Luteinizing hormone surge from the anterior pituitary",
+    "Progesterone secreted by the corpus luteum after ovulation"
+   ],
+   "answer": 2,
+   "explain": "A rapid rise in luteinizing hormone (LH) from the anterior pituitary induces the rupture of the mature follicle, resulting in ovulation.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae937751e8a",
+   "date": "2026-12-17",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which class of fire involves flammable liquids such as petrol and kerosene?",
+   "options": [
+    "Class A",
+    "Class B",
+    "Class D",
+    "Class C"
+   ],
+   "answer": 1,
+   "explain": "Class B fires are caused by flammable liquids, gases or greases like petrol, kerosene, diesel, etc.",
+   "topic": "Safety, fire & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7e8f3b17d7",
+   "date": "2026-12-17",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the purpose of \"deburring\" a machined part?",
+   "options": [
+    "To increase surface hardness",
+    "To remove sharp edges",
+    "To enlarge hole diameter",
+    "To apply protective coating"
+   ],
+   "answer": 1,
+   "explain": "Deburring eliminates the small, sharp burrs left after machining, improving safety and surface finish.",
+   "topic": "Workshop operations & materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab60c2b25b5",
+   "date": "2026-12-17",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which type of fit ensures a minimum clearance between a shaft and a hole?",
+   "options": [
+    "Interference fit",
+    "Transition fit",
+    "Force fit with key",
+    "Clearance fit"
+   ],
+   "answer": 3,
+   "explain": "A clearance fit is designed so that the smallest shaft is always smaller than the largest hole, guaranteeing a clearance.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af15eff2b00",
+   "date": "2026-12-17",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What spindle speed (rpm) is required to cut a 50 mm diameter steel workpiece at a cutting speed of 30 m/min?",
+   "options": [
+    "318 rpm",
+    "254 rpm",
+    "400 rpm",
+    "191 rpm"
+   ],
+   "answer": 3,
+   "explain": "Using N = (1000 × V)/(π × D), N = (1000 × 30)/(π × 50) ≈ 191 rpm.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3e89535ea8",
+   "date": "2026-12-17",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Kohlberg’s conventional level of moral development is best described as:",
+   "options": [
+    "Moral reasoning driven by self‑interest and personal gain.",
+    "Moral reasoning focused on obeying rules to avoid punishment.",
+    "Moral reasoning aimed at gaining social approval and maintaining law and order.",
+    "Moral reasoning based on abstract principles of justice, human rights, and universal ethical standards."
+   ],
+   "answer": 2,
+   "explain": "At the conventional level, individuals judge actions by how well they uphold social norms, authority, and the desire for approval.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab3c0a772e0",
+   "date": "2026-12-17",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In teaching mathematics, which instructional strategy most effectively promotes conceptual understanding?",
+   "options": [
+    "Using concrete manipulatives followed by symbolic representation to develop understanding.",
+    "Introducing abstract symbols before any concrete experiences to build mental models and logical reasoning.",
+    "Emphasizing rote memorization of formulas for quick problem solving.",
+    "Providing only verbal explanations without visual aids to focus attention."
+   ],
+   "answer": 0,
+   "explain": "Manipulatives allow learners to explore ideas concretely before transitioning to abstract symbols, fostering deeper conceptual grasp.",
+   "topic": "Pedagogy of subjects",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa86b69214a",
+   "date": "2026-12-17",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the thermal efficiency of an ideal Carnot engine operating between a high temperature of 500 K and a low temperature of 300 K?",
+   "options": [
+    "40 %",
+    "60 % (maximum possible)",
+    "45 % (approx.)",
+    "50 % (theoretical)"
+   ],
+   "answer": 0,
+   "explain": "Carnot efficiency = 1 – Tc/Th = 1 – 300/500 = 0.40, i.e., 40 %.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a09e09edb9b",
+   "date": "2026-12-17",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In turning, which parameter directly determines the surface roughness (Ra) of the finished part?",
+   "options": [
+    "Feed rate (mm/rev)",
+    "Cutting speed (m/min)",
+    "Depth of cut (mm)",
+    "Tool material (HSS)"
+   ],
+   "answer": 0,
+   "explain": "Higher feed rates increase the distance between successive tool marks, raising Ra; the other parameters affect tool life and forces more than Ra.",
+   "topic": "Manufacturing & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a501359376e",
+   "date": "2026-12-17",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Using the ideal gas constant \\(R = 0.0821\\;\\text{L·atm·K}^{-1}\\text{·mol}^{-1}\\), what is the pressure (in atm) of 2.0 mol of an ideal gas at 300 K occupying a volume of 5.0 L?",
+   "options": [
+    "15.0 atm",
+    "6.5 atm",
+    "9.85 atm",
+    "12.0 atm (approx)"
+   ],
+   "answer": 2,
+   "explain": "From \\(PV = nRT\\), \\(P = nRT/V = 2\\times0.0821\\times300/5 = 9.85\\) atm.",
+   "topic": "Engineering physics & chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a987c88f393",
+   "date": "2026-12-17",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A simply supported beam 2.0 m long carries a central point load of 10 kN. If the flexural rigidity \\(EI = 200\\;\\text{kN·m}^2\\), what is the maximum vertical deflection at the load point?",
+   "options": [
+    "5.0 mm (approx)",
+    "12.5 mm",
+    "10.0 mm",
+    "8.33 mm"
+   ],
+   "answer": 3,
+   "explain": "Maximum deflection for a central load is \\(\\delta = PL^{3}/(48EI) = 10\\times8/(48\\times200)=0.00833\\) m = 8.33 mm.",
+   "topic": "Applied mechanics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2396aea770",
+   "date": "2026-12-17",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A steel rod of 20 mm diameter is to be turned to a final diameter of 15 mm over a length of 250 mm. What is the volume of material removed (in cm³)?",
+   "options": [
+    "36.45 cm³ (approx.)",
+    "34.36 cm³",
+    "30.12 cm³",
+    "28.90 cm³"
+   ],
+   "answer": 1,
+   "explain": "Removed volume = π × L × [(d₁/2)²‑(d₂/2)²] = π × 25 cm × (1²‑0.75²) ≈ 34.36 cm³.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1ab1f62e07",
+   "date": "2026-12-17",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A cylindrical water tank has an internal diameter of 2.4 m and a height of 5.0 m. If it is filled to 80 % of its capacity, what is the volume of water (in m³)?",
+   "options": [
+    "16.78 m³",
+    "18.10 m³",
+    "20.45 m³",
+    "18.10 cubic metres (approx.)"
+   ],
+   "answer": 1,
+   "explain": "Total volume = π × (1.2 m)² × 5 m ≈ 22.62 m³; 80 % of this is 0.8 × 22.62 ≈ 18.10 m³.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aebc4cd7646",
+   "date": "2026-12-17",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "The act passed by the British Parliament in 1909, known as the Morley‑Minto Reforms, is:",
+   "options": [
+    "Indian Independence Act 1947",
+    "Indian Councils Act 1909",
+    "Government of India Act 1919",
+    "Indian Penal Code 1860"
+   ],
+   "answer": 1,
+   "explain": "The Indian Councils Act 1909 introduced separate electorates and expanded legislative councils, and is popularly called the Morley‑Minto Reforms.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a319fc681a2",
+   "date": "2026-12-17",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which of the following is the primary cause of ocean acidification?",
+   "options": [
+    "Higher CO₂ absorption",
+    "Plastic waste dumping",
+    "Widespread deforestation",
+    "Ozone layer depletion"
+   ],
+   "answer": 0,
+   "explain": "Increasing atmospheric CO₂ dissolves in seawater, forming carbonic acid and lowering the ocean's pH.",
+   "topic": "Environment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af724847694",
+   "date": "2026-12-17",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which of the following is NOT listed as a core employability skill by the Ministry of Skill Development?",
+   "options": [
+    "Adaptability",
+    "Technical skill",
+    "Team work",
+    "Problem solving"
+   ],
+   "answer": 1,
+   "explain": "Core employability skills emphasize soft attributes; technical skill pertains to job‑specific knowledge rather than a generic employability trait.",
+   "topic": "Employability, soft & entrepreneurship skills",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab6fd85e57a",
+   "date": "2026-12-17",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which scheme under the Skill India Mission specifically promotes apprenticeship training through financial incentives?",
+   "options": [
+    "PMKVY",
+    "NSDC",
+    "NAPS",
+    "SDF"
+   ],
+   "answer": 2,
+   "explain": "The National Apprenticeship Promotion Scheme (NAPS) is the dedicated component that encourages establishments to take on apprentices.",
+   "topic": "Apprentices Act & NAPS",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9cdcd22426",
+   "date": "2026-12-17",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical forward voltage drop of a silicon PN‑junction diode at room temperature (25 °C) when conducting a moderate current?",
+   "options": [
+    "≈ 0.3 V",
+    "≈ 0.7 V",
+    "≈ 2.0 V",
+    "≈ 1.2 V"
+   ],
+   "answer": 1,
+   "explain": "A silicon diode forward‑biases at about 0.6–0.7 V for normal operating currents.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2378108dad",
+   "date": "2026-12-17",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A three‑phase induction motor runs at 1440 rpm on a 50 Hz supply. Its synchronous speed is 1500 rpm. What is the slip percentage?",
+   "options": [
+    "4 percent (approx)",
+    "4 percent",
+    "8 percent",
+    "6 percent"
+   ],
+   "answer": 1,
+   "explain": "Slip = (Ns − N)/Ns × 100 = (1500 − 1440)/1500 × 100 ≈ 4 %.",
+   "topic": "Electrical machines & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adf6909046c",
+   "date": "2026-12-17",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "In a certain code, 'APPLE' is written as 'BQQMF'. How is 'GRAPE' written in the same code?",
+   "options": [
+    "HSBQE",
+    "HSBQG",
+    "HSBQF",
+    "HSBQFJ"
+   ],
+   "answer": 2,
+   "explain": "Each letter is shifted forward by one position in the alphabet (A→B, P→Q, etc.). Applying the same shift to G,R,A,P,E gives H,S,B,Q,F.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a081c9f796e",
+   "date": "2026-12-17",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the value of \\((7^2 - 5^2) \\div (8 - 6)\\)?",
+   "options": [
+    "12",
+    "10",
+    "12 units",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "First compute the numerator: 7²‑5² = 49‑25 = 24. The denominator is 8‑6 = 2. 24 ÷ 2 = 12.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaad2275a8c",
+   "date": "2026-12-17",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the function of the crankshaft in a four‑stroke internal combustion engine?",
+   "options": [
+    "Times the opening of the fuel injectors to match the engine's combustion cycle.",
+    "Operates the exhaust valves to release burnt gases after each power stroke.",
+    "Transforms the pistons' up‑and‑down motion into rotary motion for the drivetrain.",
+    "Pressurises the lubrication system to ensure oil reaches all moving parts."
+   ],
+   "answer": 2,
+   "explain": "The crankshaft converts the reciprocating motion of the pistons into rotary motion that drives the vehicle's drivetrain.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac28f2ce174",
+   "date": "2026-12-17",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which sensor provides the engine control unit (ECU) with data on the amount of air entering the intake manifold?",
+   "options": [
+    "Throttle Position Sensor (TPS) that detects throttle valve angle.",
+    "Engine Coolant Temperature sensor that measures coolant temperature.",
+    "Mass Air Flow (MAF) sensor that measures the mass of incoming air.",
+    "Oxygen (O2) sensor that monitors exhaust gas oxygen content."
+   ],
+   "answer": 2,
+   "explain": "The MAF sensor measures the mass of air entering the engine, enabling the ECU to calculate the correct fuel quantity.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af27d8536cd",
+   "date": "2026-12-17",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following rivers originates from the Amarkantak plateau in central India?",
+   "options": [
+    "River Tapti",
+    "River Kaveri",
+    "River Narmada",
+    "River Mahanadi"
+   ],
+   "answer": 2,
+   "explain": "The Narmada River rises from the Amarkantak plateau in Madhya Pradesh and flows westward to the Arabian Sea.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6b90548826",
+   "date": "2026-12-17",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the expenditure method of calculating GDP, which term represents the value of exports minus imports?",
+   "options": [
+    "Personal consumption",
+    "Net exports",
+    "Gross capital formation",
+    "Government consumption"
+   ],
+   "answer": 1,
+   "explain": "Net exports (NX) are calculated as total exports less total imports and form one component of GDP (Y = C + I + G + NX).",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab846203dd0",
+   "date": "2026-12-17",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which writ is issued by a higher court to compel a public authority to perform a duty imposed upon it by law?",
+   "options": [
+    "Habeas Corpus",
+    "Prohibition",
+    "Certiorari",
+    "Mandamus"
+   ],
+   "answer": 3,
+   "explain": "A writ of mandamus commands a public authority to fulfill a legal duty.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9d1b1ca472",
+   "date": "2026-12-17",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under which clause of Article 19 can the State impose reasonable restrictions on the freedom of speech and expression?",
+   "options": [
+    "Article 19(1)",
+    "Article 22",
+    "Article 19(2)",
+    "Article 21"
+   ],
+   "answer": 2,
+   "explain": "Article 19(2) allows the State to impose reasonable restrictions on freedom of speech for reasons such as security, public order, etc.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a057ffad80c",
+   "date": "2026-12-17",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In which landmark Supreme Court case was the ‘basic structure doctrine’ propounded?",
+   "options": [
+    "Minerva Mills Ltd. v. Union of India",
+    "Golaknath v. Punjab",
+    "Kesavananda Bharati v. Kerala",
+    "S. R. Bommai v. Karnataka"
+   ],
+   "answer": 2,
+   "explain": "The basic structure doctrine was articulated in Kesavananda Bharati v. Kerala (1973).",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "dafefd4d793",
    "date": "2026-12-16",
@@ -1050,6 +2092,202 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af44b8813bd",
+   "date": "2026-12-16",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which department recently organized an industry awareness session regarding PLI 2.0 for the medical devices sector?",
+   "options": [
+    "Department of Pharmaceuticals",
+    "Department of Health Research",
+    "Department of Commerce",
+    "Department of Biotechnology"
+   ],
+   "answer": 0,
+   "explain": "The Department of Pharmaceuticals organized an industry awareness session regarding PLI 2.0. The session specifically focused on the medical devices sector.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630",
+   "verified": false,
+   "why": [
+    "Correct, the Department of Pharmaceuticals organized the awareness session.",
+    "Incorrect, the headline specifies the Department of Pharmaceuticals.",
+    "Incorrect, the Department of Commerce did not organize this session.",
+    "Incorrect, the Department of Biotechnology is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a5113d3726f",
+   "date": "2026-12-16",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Which organization released the report titled 'Role and Future of Dredging in Maritime Infrastructure Development'?",
+   "options": [
+    "Inland Waterways Authority of India",
+    "NITI Aayog",
+    "Ministry of Ports, Shipping and Waterways",
+    "Sagarmala Development Company"
+   ],
+   "answer": 1,
+   "explain": "NITI Aayog has released the report titled 'Role and Future of Dredging in Maritime Infrastructure Development'. The report addresses the role of dredging in developing maritime infrastructure.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350594",
+   "verified": false,
+   "why": [
+    "Incorrect, the report was released by NITI Aayog.",
+    "Correct, NITI Aayog released this specific report.",
+    "Incorrect, the headline mentions NITI Aayog, not the Ministry.",
+    "Incorrect, Sagarmala Development Company is not mentioned."
+   ]
+  },
+  {
+   "id": "a62bc53935e",
+   "date": "2026-12-16",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which ministry celebrated the historic milestone of lifting 50 crore citizens out of poverty?",
+   "options": [
+    "Ministry of Rural Development",
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Women and Child Development",
+    "Ministry of Housing and Urban Affairs"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Women and Child Development celebrated the achievement of bringing 50 crore citizens out of poverty. This was highlighted as a historic milestone.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350599",
+   "verified": false,
+   "why": [
+    "Incorrect, the Ministry of Rural Development was not mentioned.",
+    "Incorrect, the Ministry of Social Justice and Empowerment was not mentioned.",
+    "Correct, the Ministry of Women and Child Development celebrated this milestone.",
+    "Incorrect, the headline explicitly names the Ministry of Women and Child Development."
+   ]
+  },
+  {
+   "id": "ab7d9b5fb3f",
+   "date": "2026-12-16",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which body organized a nationwide Constitution quiz and speech competition for the first time?",
+   "options": [
+    "National Human Rights Commission",
+    "National Commission for Scheduled Castes",
+    "Law Commission of India",
+    "National Commission for Backward Classes"
+   ],
+   "answer": 1,
+   "explain": "The National Commission for Scheduled Castes organized a nationwide Constitution quiz and speech competition. This marks the first time such an event has been organized by the Commission.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350552",
+   "verified": false,
+   "why": [
+    "Incorrect, the NHRC is not mentioned in the headline.",
+    "Correct, the National Commission for Scheduled Castes organized this event for the first time.",
+    "Incorrect, the Law Commission of India was not the organizer.",
+    "Incorrect, the headline states it was organized by the National Commission for Scheduled Castes."
+   ]
+  },
+  {
+   "id": "aed0db827f8",
+   "date": "2026-12-16",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the Indian Chamber of Commerce (ICC) event:\n1. The Vice President graced the Foundation Day celebrations of the Indian Chamber of Commerce.\n2. The ICC Centenary Souvenir was released during the event.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Vice President attended the Foundation Day celebrations of the Indian Chamber of Commerce. During this event, the ICC Centenary Souvenir was also released.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350545",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statements are directly mentioned in the headline.",
+    "Incorrect, both statements are verified by the headline."
+   ]
+  },
+  {
+   "id": "ae425a5bff6",
+   "date": "2026-12-16",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "JKSSB"
+   ],
+   "q": "For which state did the Election Commission of India (ECI) recently review preparations for the upcoming 2027 Assembly General Elections?",
+   "options": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Punjab",
+    "Goa"
+   ],
+   "answer": 1,
+   "explain": "The Election Commission of India (ECI) reviewed the preparations for the upcoming assembly elections scheduled for 2027. The state under review was Uttarakhand.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350518",
+   "verified": false,
+   "why": [
+    "Incorrect, the review was not for Himachal Pradesh.",
+    "Correct, Uttarakhand's upcoming 2027 assembly elections were reviewed by the ECI.",
+    "Incorrect, Punjab is not mentioned.",
+    "Incorrect, Goa is not mentioned."
+   ]
+  },
+  {
+   "id": "ad21b77a2a3",
+   "date": "2026-12-16",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Insolvency and Bankruptcy Code (IBC), 2016:\n1. The Ministry of Corporate Affairs celebrated the completion of 10 years of the IBC, 2016.\n2. The celebration was held in Mumbai.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Corporate Affairs observed the completion of 10 years of the Insolvency and Bankruptcy Code (IBC), 2016. The event took place in Mumbai.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350570",
+   "verified": false,
+   "why": [
+    "Incorrect, as statement 2 is also true based on the headline.",
+    "Incorrect, as statement 1 is also true based on the headline.",
+    "Correct, both statements are explicitly verified by the headline.",
+    "Incorrect, since both statements are supported by the headline."
+   ]
   },
   {
    "id": "a285ad0a7ca",
@@ -22051,7 +23289,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-16",
- "subjects_on": "2026-12-16",
+ "drafted_on": "2026-12-17",
+ "subjects_on": "2026-12-17",
  "subjects_n": 36
 };
