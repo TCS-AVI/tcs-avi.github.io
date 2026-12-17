@@ -1,7 +1,545 @@
 window.CA_DATA = {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d5fada2514d",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 1200 at a profit of 20%. The cost price (in Rs) is:",
+   "options": [
+    "1500",
+    "2000",
+    "1000",
+    "800"
+   ],
+   "answer": 2,
+   "explain": "CP = 1200 x 100/120 = 1000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dab3282570f",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 4 + 10 x 9 - 11:",
+   "options": [
+    "83",
+    "124",
+    "42",
+    "104"
+   ],
+   "answer": 0,
+   "explain": "Multiply first: 90; then 4 + 90 - 11 = 83.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4154526934",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (2 + 11) x 10",
+   "options": [
+    "112",
+    "120",
+    "130",
+    "140"
+   ],
+   "answer": 2,
+   "explain": "(13) x 10 = 130.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d75b1a359a6",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 210 is divided between P and Q in the ratio 3:4. Q's share (in Rs) is:",
+   "options": [
+    "120",
+    "144",
+    "240",
+    "132"
+   ],
+   "answer": 0,
+   "explain": "Q = 210 x 4/7 = 120.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db247753644",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The volume of a cylinder with radius 14 cm and height 15 cm (pi = 22/7) is (cu cm):",
+   "options": [
+    "10164",
+    "4620",
+    "9240",
+    "13860"
+   ],
+   "answer": 2,
+   "explain": "V = 22/7 x 14^2 x 15 = 9240.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d9b023aa31d",
+   "date": "2026-12-18",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two trains of total length 300 m run in opposite directions at 90 km/h and 72 km/h. The time they take to cross each other is (in seconds):",
+   "options": [
+    "8.67",
+    "7.67",
+    "1.67",
+    "6.67"
+   ],
+   "answer": 3,
+   "explain": "Relative speed = 162 km/h = 45 m/s; time = 300/45 = 6.67 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d73b81c8b2c",
+   "date": "2026-12-18",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 14th from the left and 3th from the right. How many people are in the row?",
+   "options": [
+    "17",
+    "18",
+    "16",
+    "15"
+   ],
+   "answer": 2,
+   "explain": "Total = 14 + 3 - 1 = 16.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d63db927af4",
+   "date": "2026-12-18",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 15, 60, 17, 55, 19, 50, ?",
+   "options": [
+    "20",
+    "21",
+    "45",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "Two interleaved series: +2 at odd places (15, 17, 19, ...) and -5 at even places. Next is 21.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d33499e94b2",
+   "date": "2026-12-18",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rohit walks 5 km towards the east and then 8 km towards the west. How far is he from the starting point (in km)?",
+   "options": [
+    "13",
+    "3",
+    "8",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "East and west cancel out: |5 - 8| = 3 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d924b4457b3",
+   "date": "2026-12-18",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 23, 39, 17, 5",
+   "options": [
+    "23",
+    "39",
+    "17",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "39 is composite; the others are prime.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "afa2a7d8e73",
+   "date": "2026-12-18",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, which of the following agreements is void at the time of its formation?",
+   "options": [
+    "Agreement to perform an impossible act",
+    "Agreement with a minor",
+    "Agreement for sale of goods at a fixed price",
+    "Agreement entered into under coercion"
+   ],
+   "answer": 0,
+   "explain": "An agreement that involves the performance of an act impossible to carry out is void ab initio under Section 10 of the Indian Contract Act.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a95856eaf18",
+   "date": "2026-12-18",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Maternity Benefit (Amendment) Act, 2017, what is the maximum duration of paid maternity leave for a woman working in the organized sector?",
+   "options": [
+    "210 days with additional benefits",
+    "180 days",
+    "90 days",
+    "365 days with full salary"
+   ],
+   "answer": 1,
+   "explain": "The amendment increased the paid maternity leave to 180 days for women in the organized sector, with a provision for an additional 30 days of optional extended leave.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac4b641e2ca",
+   "date": "2026-12-18",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which statement correctly describes the doctrine of privity of contract under Indian law?",
+   "options": [
+    "Anyone who provides consideration can sue under the contract",
+    "Only the parties to the contract may enforce it",
+    "A third‑party beneficiary can also enforce the contract",
+    "The doctrine applies solely to contracts that are void"
+   ],
+   "answer": 1,
+   "explain": "The doctrine of privity holds that only the parties who have entered into a contract have the right to enforce its terms.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac182e5c450",
+   "date": "2026-12-18",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the distance between the two wickets in a standard cricket pitch?",
+   "options": [
+    "24 yards",
+    "20 meters (approx.)",
+    "18 meters",
+    "22 yards"
+   ],
+   "answer": 3,
+   "explain": "The distance between the two wickets is exactly 22 yards (20.12 metres).",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a766e340add",
+   "date": "2026-12-18",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which city hosted the first modern Olympic Games in 1896?",
+   "options": [
+    "London",
+    "Marseille",
+    "Paris",
+    "Athens"
+   ],
+   "answer": 3,
+   "explain": "The inaugural modern Olympics were held in Athens, Greece, in 1896.",
+   "topic": "Olympics, awards & sports GK",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad9b40d7198",
+   "date": "2026-12-18",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "In basketball, how many players from each team are on the court at one time?",
+   "options": [
+    "Seven players",
+    "Six players",
+    "Five players",
+    "Eight players"
+   ],
+   "answer": 2,
+   "explain": "Each basketball team fields five players on the court during play.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a07948a4368",
+   "date": "2026-12-18",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which instrument is used to measure the pitch of a screw thread directly?",
+   "options": [
+    "Micrometer screw gauge",
+    "Vernier caliper",
+    "Feeler gauge",
+    "Thread pitch gauge"
+   ],
+   "answer": 3,
+   "explain": "A thread pitch gauge has blades cut to the exact pitch of standard threads, allowing direct measurement.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3dc08d1115",
+   "date": "2026-12-18",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "The surface speed (V) in m/min for a turning operation is given by V = πDN/1000, where D is in mm. What is the surface speed for D = 100 mm at N = 500 rpm?",
+   "options": [
+    "157 m/min",
+    "785 m/min",
+    "628 m/min",
+    "314 m/min"
+   ],
+   "answer": 0,
+   "explain": "V = π × 100 × 500 / 1000 = π × 50 ≈ 157 m/min.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afd24e41e66",
+   "date": "2026-12-18",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the primary purpose of a timing belt in a four‑stroke petrol engine?",
+   "options": [
+    "Circulate coolant through the engine block",
+    "Control the timing of fuel injection pulses",
+    "Synchronize crankshaft with camshaft rotation",
+    "Drive the vehicle’s power‑train wheels directly"
+   ],
+   "answer": 2,
+   "explain": "The timing belt keeps the crankshaft and camshaft turning in exact proportion, ensuring valves open and close at the correct moments.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3e3b6e218f",
+   "date": "2026-12-18",
+   "subject": "ITI: Auto, Diesel & Refrigeration",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In a vehicle, what does the term “over‑run clutch” refer to?",
+   "options": [
+    "A clutch that disengages when engine speed exceeds wheel speed",
+    "A clutch that automatically engages at high vehicle speeds",
+    "A clutch that provides torque multiplication in low gears",
+    "A clutch that locks the transmission during hill‑start"
+   ],
+   "answer": 0,
+   "explain": "An over‑run (or free‑wheel) clutch disconnects the drivetrain when the wheels drive the engine faster than the engine’s own speed, preventing engine braking.",
+   "topic": "Engine & vehicle systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a472fcd630c",
+   "date": "2026-12-18",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The magnetic declination at a place is the angle between:",
+   "options": [
+    "Magnetic north and true north",
+    "True north and celestial north",
+    "Geographic north and celestial north",
+    "Geographic and magnetic north"
+   ],
+   "answer": 0,
+   "explain": "Magnetic declination is the angular difference between the direction to the magnetic north pole and the true (geographic) north.",
+   "topic": "Magnetism & environment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a845bc61c2a",
+   "date": "2026-12-18",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a single‑phase half‑wave rectifier, the peak inverse voltage (PIV) across the diode equals",
+   "options": [
+    "Vmax/2",
+    "√2 Vmax",
+    "Vmax",
+    "2 Vmax"
+   ],
+   "answer": 2,
+   "explain": "During the negative half‑cycle the diode blocks the full peak of the input, so its PIV is equal to the maximum input voltage Vmax.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8613f0392f",
+   "date": "2026-12-18",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A 10 kΩ resistor dissipates 2 W when connected to a DC source. What is the voltage across the resistor?",
+   "options": [
+    "141 V",
+    "200 V",
+    "447 V",
+    "100 V"
+   ],
+   "answer": 0,
+   "explain": "Using P = V²/R, V = √(P·R) = √(2 W × 10 kΩ) ≈ 141 V.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d6b0a32dcf1",
    "date": "2026-12-17",
@@ -1043,6 +1581,206 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab2b1f9eea4",
+   "date": "2026-12-17",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which of the following vessels is the Indian Navy set to induct into service at Visakhapatnam?",
+   "options": [
+    "Anti-Submarine Warfare Shallow Water Craft 'Amini' and Diving Support Craft 'DSC A22'",
+    "Aircraft Carrier 'Vikrant' and Submarine 'Kaveri'",
+    "Destroyer 'Visakhapatnam' and Frigate 'Nilgiri'",
+    "Offshore Patrol Vessel 'Vikram' and Survey Vessel 'Sandhayak'"
+   ],
+   "answer": 0,
+   "explain": "The Indian Navy will induct the Anti-Submarine Warfare Shallow Water Craft 'Amini' and Diving Support Craft 'DSC A22' in Visakhapatnam. No other vessels are specified in the official headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
+   "verified": false,
+   "why": [
+    "Correct, the Indian Navy is inducting 'Amini' and 'DSC A22' at Visakhapatnam.",
+    "Incorrect, these vessels are not stated in the headline.",
+    "Incorrect, these vessels are not stated in the headline.",
+    "Incorrect, these vessels are not stated in the headline."
+   ]
+  },
+  {
+   "id": "abe6e42b743",
+   "date": "2026-12-17",
+   "subject": "J&K: General Awareness",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The 3rd Vande Bharat train flagged off by Union Railway Minister Ashwini Vaishnaw and MoS Jitendra Singh operates on which route?",
+   "options": [
+    "Jammu Tawi – Srinagar route",
+    "Delhi – Katra route",
+    "Srinagar – Baramulla route",
+    "Jammu Tawi – Leh route"
+   ],
+   "answer": 0,
+   "explain": "Union Railway Minister Ashwini Vaishnaw and Minister of State Jitendra Singh flagged off the 3rd Vande Bharat train service specifically on the Jammu Tawi-Srinagar route. This headline highlights a key rail transport milestone for Jammu & Kashmir.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
+   "verified": false,
+   "why": [
+    "Correct, the 3rd Vande Bharat train was flagged off on the Jammu Tawi-Srinagar route.",
+    "Incorrect, Delhi-Katra route is not mentioned in the headline.",
+    "Incorrect, Srinagar-Baramulla route is not mentioned in the headline.",
+    "Incorrect, Jammu Tawi-Leh route is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a3108d366dc",
+   "date": "2026-12-17",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Universities & Entrances"
+   ],
+   "q": "According to Union Health Minister J.P. Nadda, when will the OPD and IPD services of AIIMS Madurai commence as part of its operational targets for 2027?",
+   "options": [
+    "OPD services on Pongal and IPD services on Tamil New Year",
+    "OPD services on Tamil New Year and IPD services on Pongal",
+    "OPD services on New Year Day and IPD services on Pongal",
+    "OPD services on Pongal and IPD services on Diwali"
+   ],
+   "answer": 0,
+   "explain": "Union Health Minister J.P. Nadda announced that AIIMS Madurai is preparing for operational achievements in 2027. Its OPD services will commence on Pongal and IPD services on Tamil New Year.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
+   "verified": false,
+   "why": [
+    "Correct, OPD services start on Pongal and IPD services on Tamil New Year according to the headline statement.",
+    "Incorrect, the launch timeline occasions for OPD and IPD services are reversed.",
+    "Incorrect, New Year Day was not mentioned for OPD services.",
+    "Incorrect, Diwali was not mentioned for IPD services."
+   ]
+  },
+  {
+   "id": "a0d29d841ea",
+   "date": "2026-12-17",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Where did Union Textiles Minister Giriraj Singh inaugurate the first meeting of the Coordination Committee of Export Promotion Councils?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Ahmedabad"
+   ],
+   "answer": 0,
+   "explain": "Union Minister of Textiles Shri Giriraj Singh inaugurated the first meeting of the Coordination Committee of Export Promotion Councils in New Delhi. No other location was stated.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351153",
+   "verified": false,
+   "why": [
+    "Correct, the meeting was inaugurated in New Delhi.",
+    "Incorrect, Mumbai is not mentioned in the headline.",
+    "Incorrect, Kolkata is not mentioned in the headline.",
+    "Incorrect, Ahmedabad is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aa2f1a5cc1f",
+   "date": "2026-12-17",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the DISHA 2.0 scheme, a regional workshop was recently organized at which institution?",
+   "options": [
+    "National Law University, Jodhpur",
+    "National Law School of India University, Bengaluru",
+    "NALSAR University of Law, Hyderabad",
+    "Gujarat National Law University, Gandhinagar"
+   ],
+   "answer": 0,
+   "explain": "A regional workshop was organized under the DISHA 2.0 scheme at the National Law University, Jodhpur. The headline specifies this university as the venue.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123",
+   "verified": false,
+   "why": [
+    "Correct, National Law University, Jodhpur hosted the DISHA 2.0 regional workshop.",
+    "Incorrect, NLSIU Bengaluru was not mentioned.",
+    "Incorrect, NALSAR Hyderabad was not mentioned.",
+    "Incorrect, GNLU Gandhinagar was not mentioned."
+   ]
+  },
+  {
+   "id": "a8739d9b214",
+   "date": "2026-12-17",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Dr. Mansukh Mandaviya honored India's Youth Olympic medalists following their historic performance in which city?",
+   "options": [
+    "Dakar",
+    "Paris",
+    "Tokyo",
+    "Beijing"
+   ],
+   "answer": 0,
+   "explain": "Dr. Mansukh Mandaviya honored India's Youth Olympic medalists following their historic performance in Dakar. The venue mentioned in the headline is Dakar.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351171",
+   "verified": false,
+   "why": [
+    "Correct, Dakar is the host city mentioned for the Youth Olympic performance.",
+    "Incorrect, Paris is not mentioned in the headline.",
+    "Incorrect, Tokyo is not mentioned in the headline.",
+    "Incorrect, Beijing is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a3db635fe01",
+   "date": "2026-12-17",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Prime Minister Narendra Modi recently met His Majesty King Philippe of which country?",
+   "options": [
+    "Belgium",
+    "Netherlands",
+    "Denmark",
+    "Spain"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Narendra Modi held a meeting with His Majesty King Philippe of Belgium. No other country or monarch was referenced in the news headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
+   "verified": false,
+   "why": [
+    "Correct, King Philippe is the monarch of Belgium.",
+    "Incorrect, Netherlands is not mentioned in the headline.",
+    "Incorrect, Denmark is not mentioned in the headline.",
+    "Incorrect, Spain is not mentioned in the headline."
+   ]
   },
   {
    "id": "dafefd4d793",
@@ -23289,7 +24027,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-17",
- "subjects_on": "2026-12-17",
- "subjects_n": 36
+ "drafted_on": "2026-12-18",
+ "subjects_on": "2026-12-18",
+ "subjects_n": 13
 };
