@@ -241,10 +241,11 @@ var RV=window.CA_REVIEW||{ok:[],hide:[]},rvOk={},rvHide={};(RV.ok||[]).forEach(f
 D.mcqs=D.mcqs.filter(function(m){return !rvHide[m.id]});D.mcqs.forEach(function(m){if(rvOk[m.id])m.reviewed=true;if(m.static&&m.subject==="Quant")m.computed=true});
 var byId={};D.mcqs.forEach(function(m){byId[m.id]=m});
 var TABS=[["today","Today"],["practice","Practice MCQs"],["quiz","Quick Quiz"],["mock","Mock Test"],["progress","Progress"],["lab","Study Tools"],["interesting","Interesting"],["saved","Saved"],["typing","Typing Practice"]];
-var EXAMS=["SSC","Banking","Railways","JKSSB","JKPSC","Universities & Entrances","Pharmacy","Health & Nursing","Law","Teaching","Physical Education","School Boards","School Entrances","UPSC","ITI & Apprenticeship","Polytechnic"];
-var TRACK=/^(Pharmacy|J&K|Health|Law|Teaching|Physical Education|School|Entrance|UPSC|ITI|Polytechnic): /;
+var TRADE_COMMON="Common to all trades";
+var EXAMS=["SSC","Banking","Railways","JKSSB","JKPSC","Universities & Entrances","Pharmacy","Health & Nursing","Law","Teaching","Physical Education","School Boards","School Entrances","UPSC","ITI & Apprenticeship","Polytechnic","Engineering (GATE / JE)"];
+var TRACK=/^(Pharmacy|J&K|Health|Law|Teaching|Physical Education|School|Entrance|UPSC|ITI|Polytechnic|Engineering): /;
 function isPh(m){return TRACK.test(m.subject||"")||((m.exams||[]).length===1&&m.exams[0]==="Pharmacy")}
-var state={tab:"today",exam:"",subject:"",topic:"",search:"",days:"0"};
+var state={tab:"today",exam:"",trade:"",subject:"",topic:"",search:"",days:"0"};
 var saved={};
 try{saved=JSON.parse(localStorage.getItem("ed_saved")||"{}")}catch(e){}
 function persist(){try{localStorage.setItem("ed_saved",JSON.stringify(saved))}catch(e){}}
@@ -306,26 +307,26 @@ TMORE.onclick=function(){var g=el("div",{class:"mt-g"}),D2={quiz:"A quick 10-que
 tabsEl.appendChild(TMORE);
 
 
-var EXAM_GROUPS=[["Government jobs",["SSC","Banking","Railways","JKSSB","JKPSC"]],["Professional exams",["Pharmacy","Health & Nursing","Law","Teaching","Physical Education"]],["Trades and diplomas",["ITI & Apprenticeship","Polytechnic"]],["School and entrances",["School Boards","School Entrances","Universities & Entrances","UPSC"]]];
+var EXAM_GROUPS=[["Government jobs",["SSC","Banking","Railways","JKSSB","JKPSC"]],["Professional exams",["Pharmacy","Health & Nursing","Law","Teaching","Physical Education"]],["Trades, diplomas and degrees",["ITI & Apprenticeship","Polytechnic","Engineering (GATE / JE)"]],["School and entrances",["School Boards","School Entrances","Universities & Entrances","UPSC"]]];
 function sel(label,opts,key,groups){
   var s=el("select",{"aria-label":label});
   s.appendChild(el("option",{value:""},[label]));
   function add(par,o){var op=el("option",{value:o},[o]);if(state[key]===o)op.selected=true;par.appendChild(op)}
   if(groups){groups.forEach(function(g){var og=el("optgroup",{label:g[0]});g[1].forEach(function(o){add(og,o)});s.appendChild(og)})}
   else opts.forEach(function(o){add(s,o)});
-  s.onchange=function(){state[key]=s.value;if(key==="subject")state.topic="";state.limit=50;render()};return s}
+  s.onchange=function(){state[key]=s.value;if(key==="subject")state.topic="";if(key==="exam"){state.trade=""}if(key==="trade"){state.subject="";state.topic=""}state.limit=50;render()};return s}
 function searchBox(){var i=el("input",{type:"search",placeholder:"Search...","aria-label":"Search",value:state.search});i.oninput=function(){state.search=i.value;state.limit=50;clearTimeout(i._t);i._t=setTimeout(function(){render(true)},250)};return i}
 function filters(opts){
   var f=el("div",{class:"filters"});
   if(opts.exam)f.appendChild(sel("All exams",EXAMS,"exam",EXAM_GROUPS));
-  if(opts.subject){var sbs=subjects;if(state.exam){sbs=uniq(D.mcqs.filter(function(m){return(m.exams||[]).indexOf(state.exam)>-1}).map(function(m){return m.subject}));if(state.subject&&sbs.indexOf(state.subject)<0){state.subject="";state.topic=""}}f.appendChild(sel("All subjects",sbs,"subject"));if(state.subject){var tps=uniq(D.mcqs.filter(function(m){return m.subject===state.subject&&m.topic}).map(function(m){return m.topic}));if(tps.length>1)f.appendChild(sel("All topics",tps,"topic"))}}
+  if(opts.subject){var sbs=subjects;if(state.exam==="ITI & Apprenticeship"){var tg=uniq(D.mcqs.filter(function(m){return m.trade&&m.trade!==TRADE_COMMON}).map(function(m){return m.trade}));f.appendChild(sel("All trade groups",tg,"trade"))}else if(state.trade)state.trade="";if(state.exam){sbs=uniq(D.mcqs.filter(function(m){return(m.exams||[]).indexOf(state.exam)>-1&&(!state.trade||m.trade===state.trade||m.trade===TRADE_COMMON)}).map(function(m){return m.subject}));if(state.subject&&sbs.indexOf(state.subject)<0){state.subject="";state.topic=""}}f.appendChild(sel("All subjects",sbs,"subject"));if(state.subject){var tps=uniq(D.mcqs.filter(function(m){return m.subject===state.subject&&m.topic}).map(function(m){return m.topic}));if(tps.length>1)f.appendChild(sel("All topics",tps,"topic"))}}
   if(opts.rev){f.appendChild(sel("All questions",["Reviewed or computed only"],"rev"));f.appendChild(sel("All levels",["Advanced (statement-based)"],"lvl"))}
   f.appendChild(searchBox());return f}
 
 function filterMcqs(){
   var q=state.search.toLowerCase();
   return D.mcqs.filter(function(m){
-    return ((state.exam||state.subject||!isPh(m))&&(!state.exam||(m.exams||[]).indexOf(state.exam)>-1)&&(!state.subject||m.subject===state.subject)&&(!state.topic||m.topic===state.topic)&&(!state.rev||m.reviewed||m.computed||m.verified)&&(!state.lvl||m.level==="advanced")&&(!q||(m.q+" "+m.options.join(" ")).toLowerCase().indexOf(q)>-1))
+    return ((state.exam||state.subject||!isPh(m))&&(!state.exam||(m.exams||[]).indexOf(state.exam)>-1)&&(!state.trade||m.trade===state.trade||m.trade===TRADE_COMMON)&&(!state.subject||m.subject===state.subject)&&(!state.topic||m.topic===state.topic)&&(!state.rev||m.reviewed||m.computed||m.verified)&&(!state.lvl||m.level==="advanced")&&(!q||(m.q+" "+m.options.join(" ")).toLowerCase().indexOf(q)>-1))
   }).sort(function(a,b){return a.date<b.date?1:-1});
 }
 function badges(m){
@@ -477,6 +478,21 @@ var PRESETS=[
  {name:"J&K exams (JKSSB / JKPSC)",desc:"40 questions, 40 min, +1 / -0.25",min:40,pos:1,neg:0.25,parts:[["J&K History",["J&K: History"],5],["J&K Geography",["J&K: Geography"],5],["J&K Polity & Administration",["J&K: Polity & Administration"],4],["J&K Culture & Tourism",["J&K: Culture & Tourism"],3],["J&K Defence & Economy",["J&K: Defence & Conflict","J&K: Economy & Schemes","J&K: General Awareness"],3],["Polity",["Polity & Governance"],4],["History",["History"],4],["Geography",["Geography"],4],["Science",["Science & Tech","General Science"],4],["Economy",["Economy & Banking"],4]]},
  {name:"Teacher exam style (JKSSB / TET practice)",desc:"30 questions, 30 min, +1 / -0.25",min:30,pos:1,neg:0.25,parts:[["Child Development",["Teaching & Child Development"],12],["English",["English"],6],["Hindi & Urdu",["Hindi & Urdu"],6],["General Awareness",GA,6]]},
  {name:"Health and Nursing style (JKSSB paramedical)",desc:"30 questions, 30 min, +1 / -0.25",min:30,pos:1,neg:0.25,parts:[["Anatomy & Physiology",["Health: Anatomy & Physiology"],10],["Nursing & First Aid",["Health: Nursing & First Aid"],10],["Public Health",["Health: Public Health & Programmes"],10]]},
+ {name:"ITI: Electrical and Electronics trades",desc:"40 questions, 40 min, +1 / -0.25. Electrician, Wireman, Electronics, Instrument, Solar",min:40,pos:1,neg:0.25,parts:[["Trade theory",["ITI: Electrical & Electronics Trades","ITI: Instrument, Solar & Electronics Trades"],20],["Workshop practice & safety",["ITI: Workshop Practice & Safety"],8],["Trade calculation & drawing",["ITI: Trade Calculation & Drawing"],8],["Apprenticeship & employability",["ITI: Apprenticeship & Employability"],4]]},
+ {name:"ITI: Mechanical trades",desc:"40 questions, 40 min, +1 / -0.25. Fitter, Turner, Machinist, Welder, Plumber, Carpenter",min:40,pos:1,neg:0.25,parts:[["Trade theory",["ITI: Mechanical Trades"],20],["Workshop practice & safety",["ITI: Workshop Practice & Safety"],8],["Trade calculation & drawing",["ITI: Trade Calculation & Drawing"],8],["Apprenticeship & employability",["ITI: Apprenticeship & Employability"],4]]},
+ {name:"ITI: Auto, Diesel and Refrigeration",desc:"40 questions, 40 min, +1 / -0.25",min:40,pos:1,neg:0.25,parts:[["Trade theory",["ITI: Auto, Diesel & Refrigeration"],20],["Workshop practice & safety",["ITI: Workshop Practice & Safety"],8],["Trade calculation & drawing",["ITI: Trade Calculation & Drawing"],8],["Apprenticeship & employability",["ITI: Apprenticeship & Employability"],4]]},
+ {name:"ITI: COPA and IT",desc:"40 questions, 40 min, +1 / -0.25",min:40,pos:1,neg:0.25,parts:[["COPA & IT",["ITI: COPA & IT Trades"],24],["Workshop practice & safety",["ITI: Workshop Practice & Safety"],6],["Trade calculation & drawing",["ITI: Trade Calculation & Drawing"],6],["Apprenticeship & employability",["ITI: Apprenticeship & Employability"],4]]},
+ {name:"ITI: Draughtsman and Construction trades",desc:"40 questions, 40 min, +1 / -0.25",min:40,pos:1,neg:0.25,parts:[["Trade theory",["ITI: Draughtsman & Construction Trades"],20],["Workshop practice & safety",["ITI: Workshop Practice & Safety"],8],["Trade calculation & drawing",["ITI: Trade Calculation & Drawing"],8],["Apprenticeship & employability",["ITI: Apprenticeship & Employability"],4]]},
+ {name:"Polytechnic: Electrical and Electronics",desc:"40 questions, 45 min, +1 / -0.25",min:45,pos:1,neg:0.25,parts:[["Maths & science",["Polytechnic: Engineering Mathematics & Science"],12],["Electrical Engineering",["Polytechnic: Electrical Engineering"],14],["Electronics & Communication",["Polytechnic: Electronics & Communication Engineering","Polytechnic: Computer & Electronics Engineering"],14]]},
+ {name:"Polytechnic: Civil and Mechanical",desc:"40 questions, 45 min, +1 / -0.25",min:45,pos:1,neg:0.25,parts:[["Maths & science",["Polytechnic: Engineering Mathematics & Science"],12],["Civil Engineering",["Polytechnic: Civil Engineering"],14],["Mechanical, Automobile & Chemical",["Polytechnic: Mechanical Engineering","Polytechnic: Automobile Engineering","Polytechnic: Chemical Engineering"],14]]},
+ {name:"Engineering: Mechanical",desc:"30 questions, 45 min, +1 / -0.33. GATE / JE style",min:45,pos:1,neg:0.33,parts:[["Mechanical",["Engineering: Mechanical"],22],["Mathematics & aptitude",["Engineering: Mathematics & Aptitude"],8]]},
+ {name:"Engineering: Electrical",desc:"30 questions, 45 min, +1 / -0.33. GATE / JE style",min:45,pos:1,neg:0.33,parts:[["Electrical",["Engineering: Electrical"],22],["Mathematics & aptitude",["Engineering: Mathematics & Aptitude"],8]]},
+ {name:"Engineering: Computer Science",desc:"30 questions, 45 min, +1 / -0.33. GATE style",min:45,pos:1,neg:0.33,parts:[["Computer Science",["Engineering: Computer Science"],22],["Mathematics & aptitude",["Engineering: Mathematics & Aptitude"],8]]},
+ {name:"Engineering: Civil",desc:"30 questions, 45 min, +1 / -0.33. GATE / JE style",min:45,pos:1,neg:0.33,parts:[["Civil",["Engineering: Civil"],22],["Mathematics & aptitude",["Engineering: Mathematics & Aptitude"],8]]},
+ {name:"Engineering: Electronics & Communication",desc:"30 questions, 45 min, +1 / -0.33. GATE / JE style",min:45,pos:1,neg:0.33,parts:[["Electronics & Communication",["Engineering: Electronics & Communication"],22],["Mathematics & aptitude",["Engineering: Mathematics & Aptitude"],8]]},
+ {name:"SSC JE style: Civil",desc:"60 questions, 60 min, +1 / -0.25. Reasoning 10, General Awareness 10, Technical 40",min:60,pos:1,neg:0.25,parts:[["Reasoning",["Reasoning"],10],["General Awareness",GA,10],["Technical (Civil)",["Engineering: Civil"],40]]},
+ {name:"SSC JE style: Mechanical",desc:"60 questions, 60 min, +1 / -0.25. Reasoning 10, General Awareness 10, Technical 40",min:60,pos:1,neg:0.25,parts:[["Reasoning",["Reasoning"],10],["General Awareness",GA,10],["Technical (Mechanical)",["Engineering: Mechanical"],40]]},
+ {name:"SSC JE style: Electrical",desc:"60 questions, 60 min, +1 / -0.25. Reasoning 10, General Awareness 10, Technical 40",min:60,pos:1,neg:0.25,parts:[["Reasoning",["Reasoning"],10],["General Awareness",GA,10],["Technical (Electrical)",["Engineering: Electrical"],40]]},
  {name:"General Science (SSC / Railways)",desc:"25 questions, 20 min, +1 / -0.25",min:20,pos:1,neg:0.25,parts:[["General Science",["General Science"],25]]},
 ];
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -1032,7 +1048,7 @@ function viewLab(v){
   var S=300,cx=150,cy=150,rr=100,ns="http://www.w3.org/2000/svg",sv=document.createElementNS(ns,"svg");sv.setAttribute("viewBox","-50 0 400 "+S);sv.setAttribute("class","radar");sv.setAttribute("role","img");sv.setAttribute("aria-label","Radar chart of accuracy by subject");
   var h="",pts=[];for(var r=1;r<=4;r++){var pp=[];ks.forEach(function(k,i){var a=-Math.PI/2+i*2*Math.PI/ks.length;pp.push((cx+rr*r/4*Math.cos(a)).toFixed(1)+","+(cy+rr*r/4*Math.sin(a)).toFixed(1))});h+='<polygon points="'+pp.join(" ")+'" fill="none" stroke="var(--line)"/>'}
   ks.forEach(function(k,i){var a=-Math.PI/2+i*2*Math.PI/ks.length,f=st[k].c/st[k].a;h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+rr*Math.cos(a)).toFixed(1)+'" y2="'+(cy+rr*Math.sin(a)).toFixed(1)+'" stroke="var(--line)"/>';pts.push((cx+rr*f*Math.cos(a)).toFixed(1)+","+(cy+rr*f*Math.sin(a)).toFixed(1));
-   var lx=cx+(rr+22)*Math.cos(a),ly=cy+(rr+22)*Math.sin(a),nm=k.replace(/^Pharmacy: /,"Ph: ").replace(/^J&K: /,"JK: ").replace(/^Health: /,"He: ").replace(/^Physical Education: /,"PE: ").replace(/^Teaching: /,"Tch: ").replace(/^School: /,"Sch: ").replace(/^Entrance: /,"Ent: ").replace(/^Polytechnic: /,"Poly: ").replace(/Computer & Tech/,"Computers");nm=nm.length>12?nm.slice(0,11)+"\u2026":nm;h+='<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" font-size="10" text-anchor="'+(Math.abs(Math.cos(a))<.2?"middle":Math.cos(a)>0?"start":"end")+'" dominant-baseline="middle" fill="var(--ink)">'+nm.replace(/&/g,"&amp;")+'</text>'});
+   var lx=cx+(rr+22)*Math.cos(a),ly=cy+(rr+22)*Math.sin(a),nm=k.replace(/^Pharmacy: /,"Ph: ").replace(/^J&K: /,"JK: ").replace(/^Health: /,"He: ").replace(/^Physical Education: /,"PE: ").replace(/^Teaching: /,"Tch: ").replace(/^School: /,"Sch: ").replace(/^Entrance: /,"Ent: ").replace(/^Polytechnic: /,"Poly: ").replace(/^Engineering: /,"Eng: ").replace(/Computer & Tech/,"Computers");nm=nm.length>12?nm.slice(0,11)+"\u2026":nm;h+='<text x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" font-size="10" text-anchor="'+(Math.abs(Math.cos(a))<.2?"middle":Math.cos(a)>0?"start":"end")+'" dominant-baseline="middle" fill="var(--ink)">'+nm.replace(/&/g,"&amp;")+'</text>'});
   h+='<polygon points="'+pts.join(" ")+'" fill="var(--acc)" fill-opacity=".28" stroke="var(--acc)" stroke-width="2"/>';sv.innerHTML=h;v.appendChild(el("div",{class:"card"},[sv]));
   var weak=ks.slice().sort(function(a,b){return st[a].c/st[a].a-st[b].c/st[b].a})[0],wb=el("button",{class:"btn",type:"button"},["Practise weakest: "+weak]);wb.onclick=function(){var pool=D.mcqs.filter(function(m){return m.subject===weak});var miss=pool.filter(function(m){return prog[m.id]&&prog[m.id].c<prog[m.id].a}),rest=pool.filter(function(m){return !prog[m.id]});startQuiz(sShuffle(miss,Math.random).slice(0,5).concat(sShuffle(rest,Math.random)).slice(0,10),"Weak topic: "+weak)};v.appendChild(wb);return}
  if(L.mode==="speedset"||L.mode==="negset"){var kind=L.mode==="speedset"?"speed":"neg",sel=el("select",{"aria-label":"Choose subject"},[el("option",{value:""},["Mixed (general subjects)"])].concat(subjects.map(function(s){return el("option",{value:s},[s])})));
@@ -1650,7 +1666,7 @@ render();
 </style>
 <script>
 (function(){
-var VER="2026.12.69",KEY="ed_ver",later="";
+var VER="2026.12.73",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}

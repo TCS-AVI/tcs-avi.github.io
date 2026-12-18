@@ -1,6 +1,6 @@
 {
  "_note": "One entry per subject bot. enabled=true bots draft new questions every day. mode: 'publish' = cross-checked questions go live labelled unverified; 'review' = never published automatically, written to review/pending.json for a human to approve. To add a subject: add an entry here, add its name to EXAMS and TRACK in index.html.",
- "daily_total": 36,
+ "daily_total": 52,
  "subjects": [
   {
    "name": "Law: Constitution",
@@ -407,6 +407,165 @@
     "Programming, networks & databases"
    ],
    "brief": "Diploma-level digital electronics, microprocessors, C and Python basics, DBMS and SQL, networks, operating systems"
+  },
+  {
+   "name": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Draughtsman (Civil & Mechanical)",
+    "Mason, Painter & Building Maintenance",
+    "Surveyor"
+   ],
+   "brief": "ITI trade theory for Draughtsman, Surveyor, Mason, Painter and building maintenance trades (NCVT syllabus)"
+  },
+  {
+   "name": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Instrument Mechanic & PLC",
+    "Solar Technician & renewable energy",
+    "Mechanic Consumer Electronics & Mobile"
+   ],
+   "brief": "ITI trade theory for Instrument Mechanic, Solar Technician and Consumer Electronics trades (NCVT syllabus)"
+  },
+  {
+   "name": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Tool & Die, Grinder & Foundry",
+    "Stenography & Secretarial Practice",
+    "Fashion, Tailoring & Cosmetology"
+   ],
+   "brief": "ITI trade theory for tool and die, stenography, fashion and cosmetology trades (NCVT syllabus)"
+  },
+  {
+   "name": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Analog electronics & communication",
+    "Embedded systems & control"
+   ],
+   "brief": "Diploma level electronics and communication engineering: analog circuits, communication systems, microcontrollers, control"
+  },
+  {
+   "name": "Polytechnic: Automobile Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Automobile engineering"
+   ],
+   "brief": "Diploma level automobile engineering: engines, transmission, brakes, steering, electrical systems"
+  },
+  {
+   "name": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Chemical engineering basics"
+   ],
+   "brief": "Diploma level chemical engineering: unit operations, stoichiometry, heat transfer, process industries"
+  },
+  {
+   "name": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Thermodynamics, fluids & heat transfer",
+    "Strength of materials & machine design",
+    "Manufacturing, industrial & theory of machines"
+   ],
+   "brief": "B.Tech mechanical engineering for GATE and JE exams"
+  },
+  {
+   "name": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Machines & power systems",
+    "Circuits, networks & control systems",
+    "Measurements & power electronics"
+   ],
+   "brief": "B.Tech electrical engineering for GATE and JE exams"
+  },
+  {
+   "name": "Engineering: Computer Science",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Data structures & algorithms",
+    "OS, DBMS & networks",
+    "Computer organization, theory & compilers"
+   ],
+   "brief": "B.Tech computer science for GATE"
+  },
+  {
+   "name": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Structures & concrete design",
+    "Geotechnical, hydraulics & environmental",
+    "Transportation, surveying & estimating"
+   ],
+   "brief": "B.Tech civil engineering for GATE and JE exams"
+  },
+  {
+   "name": "Engineering: Electronics & Communication",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "enabled": true,
+   "mode": "publish",
+   "quota": 2,
+   "topics": [
+    "Analog, digital & signals",
+    "Communication, EM & VLSI"
+   ],
+   "brief": "B.Tech electronics and communication for GATE and JE exams"
   }
  ]
 }

@@ -1,7 +1,11 @@
 {
- "version": "2026.12.69",
- "date": "2026.12.69",
+ "version": "2026.12.73",
+ "date": "2026.12.73",
  "notes": [
+  "Engineering (GATE / JE): about 300 more questions across all branches",
+  "Three SSC JE style Mock Tests: Civil, Mechanical and Electrical",
+  "New exam: Engineering (GATE / JE) with Mechanical, Electrical, Computer Science, Civil and Electronics questions, plus 5 Mock Test presets",
+  "ITI and Polytechnic: 375 more questions, a trade-group filter for ITI, and 7 new Mock Test presets",
   "Quick tools row: every tool (calculator, timer, saved, dark mode, vault and more) is one tap away as a coloured key",
   "New tabs: coloured icon keys that press down when tapped, a thumb-friendly bottom bar on phones, and every section is its own tab",
   "On laptops and desktops every section (Quick Quiz, Interesting Qs, Saved, Typing, Legal) is now its own tab, so More is not needed",
