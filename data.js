@@ -1,7 +1,291 @@
 window.CA_DATA = {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d0d3ed68e0a",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 15 is:",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "15 = 5^1 x 3^1; factors = (1+1)(1+1) = 4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de7b9dca4de",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 20 and 36 is:",
+   "options": [
+    "4",
+    "2",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "HCF(20,36) = 4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d70f866ce04",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The roots of x^2 - 10x + 16 = 0 are:",
+   "options": [
+    "8 and 2",
+    "9 and 2",
+    "-8 and -2",
+    "8 and 3"
+   ],
+   "answer": 0,
+   "explain": "Sum = 10, product = 16, so roots are 8 and 2.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d87ed233dcc",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 2/5 or 3/7?",
+   "options": [
+    "2/5",
+    "Cannot be determined",
+    "Both are equal",
+    "3/7"
+   ],
+   "answer": 3,
+   "explain": "2/5 = 0.400, 3/7 = 0.429.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0f1257ab00",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 6% simple interest per annum, a sum earns Rs 2400 in 4 years. The sum (in Rs) is:",
+   "options": [
+    "20000",
+    "15000",
+    "10000",
+    "12000"
+   ],
+   "answer": 2,
+   "explain": "P = I x 100/(r x t) = 2400 x 100/(6 x 4) = 10000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d982ae7a357",
+   "date": "2026-12-19",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The volume of a cylinder with radius 7 cm and height 20 cm (pi = 22/7) is (cu cm):",
+   "options": [
+    "6160",
+    "3080",
+    "2464",
+    "3696"
+   ],
+   "answer": 1,
+   "explain": "V = 22/7 x 7^2 x 20 = 3080.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d14a147a71a",
+   "date": "2026-12-19",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 15, 30, 35, 62",
+   "options": [
+    "15",
+    "35",
+    "30",
+    "62"
+   ],
+   "answer": 3,
+   "explain": "Three numbers are multiples of 5; 62 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db049b6bbe7",
+   "date": "2026-12-19",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Gopal is taller than Ram. Ram is taller than Shyam. Shyam is taller than Mohan. Mohan is taller than Sohan. Who is the shortest?",
+   "options": [
+    "Shyam",
+    "Ram",
+    "Sohan",
+    "Gopal"
+   ],
+   "answer": 2,
+   "explain": "The order is Gopal > Ram > Shyam > Mohan > Sohan, so Sohan is the shortest.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1a7d7a1191",
+   "date": "2026-12-19",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "How many days are there in February of the year 2027?",
+   "options": [
+    "28",
+    "30",
+    "27",
+    "29"
+   ],
+   "answer": 0,
+   "explain": "2027 is not a leap year, so February has 28 days.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dad031de78c",
+   "date": "2026-12-19",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next letter in the series: D, E, F, G, H, ?",
+   "options": [
+    "K",
+    "H",
+    "J",
+    "I"
+   ],
+   "answer": 3,
+   "explain": "Each letter moves 1 step(s) forward in the alphabet, so after H comes I.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ae48d4d9b49",
+   "date": "2026-12-19",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What function does the 74LS00 integrated circuit provide?",
+   "options": [
+    "Four independent NOR gates",
+    "Four independent NAND gates",
+    "Eight independent NAND gates",
+    "Eight independent NAND gates with open‑collector outputs"
+   ],
+   "answer": 1,
+   "explain": "The 74LS00 TTL chip contains four two‑input NAND gates.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a92e6f02125",
+   "date": "2026-12-19",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8085 microprocessor, which opcode corresponds to the HLT instruction?",
+   "options": [
+    "FFH",
+    "C3H",
+    "76H",
+    "00H"
+   ],
+   "answer": 2,
+   "explain": "HLT halts the processor and its opcode is 76H.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d5fada2514d",
    "date": "2026-12-18",
@@ -24028,6 +24312,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-18",
- "subjects_on": "2026-12-18",
- "subjects_n": 13
+ "subjects_on": "2026-12-19",
+ "subjects_n": 2
 };
