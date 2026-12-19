@@ -61,12 +61,17 @@ def page(path_rel, title, desc, body, noindex=False):
     depth = path_rel.count("/")
     canon = SITE + "/" + path_rel.replace("index.html", "")
     robots = '<meta name="robots" content="noindex,nofollow">' if noindex else ""
+    import json as _j
+    crumbs = _j.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "The Computer Services", "item": SITE + "/"},
+        {"@type": "ListItem", "position": 2, "name": title.split(" | ")[0], "item": canon}]}, ensure_ascii=False).replace("</", "<\\/")
+    ld = "" if (noindex or path_rel in ("index.html", "")) else '<script type="application/ld+json">' + crumbs + "</script>"
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">{robots}
 <link rel="canonical" href="{canon}"><link rel="icon" href="/icon-192.png">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}/icon-512.png"><meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">
+<meta property="og:image" content="{SITE}/icon-512.png"><meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">{ld}
 <style>{CSS}</style></head><body>
 <header><img src="/logo.png" alt="The Computer Services logo" width="48" height="48"><div><a href="/">The Computer Services</a><br><span class="mut">Free exam preparation: MCQs, mock tests, exam updates</span></div></header>
 <main><nav><a href="/">App</a><a href="/practice/">Practice by subject</a><a href="https://tcs-toolkit.web.app/touch/">Typing practice</a></nav>
