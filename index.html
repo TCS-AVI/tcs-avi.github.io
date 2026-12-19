@@ -777,10 +777,11 @@ function viewToday0(v){try{v.appendChild(thoughtCard())}catch(e){}
   var sb=el("button",{class:"btn ghost"},["Share this site on WhatsApp"]);sb.onclick=function(){shareWA("Free MCQs, mock tests and daily practice for SSC, Banking, RRB, JKSSB, JKPSC - The Computer Services")};
   sc.appendChild(sb);v.appendChild(sc)}
 
+function bkpBtn(v){var c=el("div",{class:"card"},[el("p",{class:"q"},["Keep your progress safe"]),el("div",{class:"src"},["Save a backup file, or restore one on a new phone."])]);var b=el("button",{class:"btn ghost",type:"button",style:"margin-top:8px"},["Back up or restore"]);b.onclick=function(){openBackup()};c.appendChild(b);v.appendChild(c)}
 function viewProgress(v){
   var st=subjectStats(),keys=Object.keys(st).sort();
   var A=0,C=0;keys.forEach(function(k){A+=st[k].a;C+=st[k].c});
-  if(!A){v.appendChild(el("div",{class:"empty"},["Your progress appears here after you answer questions. It is saved only in this browser."]));var eb=el("button",{class:"btn",type:"button"},["Answer 10 questions now"]);eb.onclick=function(){var s2=dailySet();if(s2.length)startQuiz(s2,"Daily Challenge",true)};v.appendChild(eb);return}
+  if(!A){v.appendChild(el("div",{class:"empty"},["Your progress appears here after you answer questions. It is saved only in this browser."]));var eb=el("button",{class:"btn",type:"button"},["Answer 10 questions now"]);eb.onclick=function(){var s2=dailySet();if(s2.length)startQuiz(s2,"Daily Challenge",true)};v.appendChild(eb);bkpBtn(v);return}
   var top=el("div",{class:"card"},[el("div",{class:"big"},[Math.round(C*100/A)+"%"]),el("div",{class:"src"},[C+" correct out of "+A+" answers. Best streak: "+(streak.best||0)+" day(s)."])]);
   v.appendChild(top);
   var due=dueList(),wait=waitingCount();
@@ -802,7 +803,7 @@ function viewProgress(v){
       var set=sShuffle(missed,Math.random).slice(0,5);set=set.concat(rest).slice(0,10);if(set.length)startQuiz(set,"Weak topic: "+w)};
     wc.appendChild(wb);v.appendChild(wc)}
   var rs=el("button",{class:"btn ghost"},["Reset my progress"]);rs.onclick=function(){if(window.confirm("Delete your saved progress, streak and revision list from this browser?")){prog={};streak={n:0,last:"",best:0};saveProg();saveStreak();render()}};
-  v.appendChild(rs)}
+  bkpBtn(v);v.appendChild(rs)}
 
 /* ================= Study Tools + top tools (all data stays on this device) ================= */
 var LK="ed_lab",labIv=null,L={mode:null};
@@ -1716,7 +1717,7 @@ setTimeout(function(){var st=[];try{st=JSON.parse(localStorage.getItem("ed_fams"
 </style>
 <script>
 (function(){
-var VER="2026.12.80",KEY="ed_ver",later="";
+var VER="2026.12.81",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
