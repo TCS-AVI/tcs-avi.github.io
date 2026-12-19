@@ -1,5 +1,36 @@
 [
 {
+"d": "2026-12-19",
+"g": "University",
+"n": "Jamia Millia",
+"t": "NOTICE: List of candidates shortlisted for the Typing Test for the post of LDC scheduled to be held on 29.12.2026, 30.12.2026 and 31.12.2026",
+"h": "https://jmi.ac.in/upload/advertisement/jobs_notice_rps_LDC_2026december18.pdf",
+"urgent": false,
+"dates": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31"
+]
+},
+{
+"d": "2026-12-19",
+"g": "University",
+"n": "AMU",
+"t": "AMU Dental College Organises Online Career Counselling Programme for BDS and MDS Students",
+"h": "https://www.amu.ac.in/news/2026/12/19/amu-dental-college-organises-online-career-counselling-programme-for-bds-and-mds-students",
+"urgent": false,
+"dates": []
+},
+{
+"d": "2026-12-19",
+"g": "University",
+"n": "AMU",
+"t": "AMU Radiotherapy Department Organises Extension Lecture on Immunotherapy in Lung Cancer",
+"h": "https://www.amu.ac.in/news/2026/12/19/amu-radiotherapy-department-organises-extension-lecture-on-immunotherapy-in-lung-cancer",
+"urgent": true,
+"dates": []
+},
+{
 "d": "2026-12-18",
 "g": "University",
 "n": "JNU",
