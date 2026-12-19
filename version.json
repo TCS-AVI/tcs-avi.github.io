@@ -1,7 +1,10 @@
 {
- "version": "2026.12.73",
- "date": "2026.12.73",
+ "version": "2026.12.80",
+ "date": "2026.12.80",
  "notes": [
+  "Each exam's questions now download only when you open that exam, so the app uses less data",
+  "Numerical-answer questions and diagram questions for Engineering, 25 more Civil questions, and a Christmas splash",
+  "Christmas app icon, and a much faster start: the app opens first and loads the rest of the questions in the background",
   "Engineering (GATE / JE): about 300 more questions across all branches",
   "Three SSC JE style Mock Tests: Civil, Mechanical and Electrical",
   "New exam: Engineering (GATE / JE) with Mechanical, Electrical, Computer Science, Civil and Electronics questions, plus 5 Mock Test presets",
