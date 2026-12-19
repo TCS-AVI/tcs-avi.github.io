@@ -287,6 +287,229 @@ window.CA_DATA = {
    "source": "AI-drafted, cross-checked by a second model, unverified"
   },
   {
+   "id": "a8b55507a6a",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Home and Cooperation Minister Amit Shah addressed the ‘World Hindu Congress – 2026’ in which city?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Varanasi",
+    "Ahmedabad"
+   ],
+   "answer": 1,
+   "explain": "Union Home and Cooperation Minister Amit Shah addressed the 'World Hindu Congress – 2026' in Mumbai, Maharashtra. No other host city was mentioned.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
+   "verified": false,
+   "why": [
+    "Incorrect, New Delhi was not the location.",
+    "Correct, the event was addressed in Mumbai, Maharashtra.",
+    "Incorrect, Varanasi is not mentioned.",
+    "Incorrect, Ahmedabad is not mentioned."
+   ]
+  },
+  {
+   "id": "aafbfbe5c01",
+   "date": "2026-12-19",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "The IndiaAI Mission and which institution jointly organized a special lecture by Dr. Vishal Sikka on 'Building Trustworthy and Purposeful AI for a Billion Entrepreneurs'?",
+   "options": [
+    "IIT Bombay",
+    "IIT Delhi",
+    "IIT Madras",
+    "IISc Bengaluru"
+   ],
+   "answer": 1,
+   "explain": "The IndiaAI Mission and IIT Delhi jointly organized the special lecture delivered by Dr. Vishal Sikka. The topic was building trustworthy and purposeful AI for a billion entrepreneurs.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351762",
+   "verified": false,
+   "why": [
+    "Incorrect, IIT Bombay was not the partner institution.",
+    "Correct, the lecture was organized by IndiaAI Mission and IIT Delhi.",
+    "Incorrect, IIT Madras is not the institution mentioned.",
+    "Incorrect, IISc Bengaluru is not mentioned."
+   ]
+  },
+  {
+   "id": "a99226162f8",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "At which edition of the Indian Pharmaceutical Congress did the Lok Sabha Speaker state that India should advance towards becoming a global pharmaceutical superpower from the 'Pharmacy of the World' by 2047?",
+   "options": [
+    "70th",
+    "72nd",
+    "75th",
+    "80th"
+   ],
+   "answer": 2,
+   "explain": "The Lok Sabha Speaker made the address at the 75th Indian Pharmaceutical Congress, emphasizing India's transition to a global pharmaceutical superpower by 2047.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351670",
+   "verified": false,
+   "why": [
+    "Incorrect, it was not the 70th edition.",
+    "Incorrect, it was not the 72nd edition.",
+    "Correct, the address was delivered at the 75th Indian Pharmaceutical Congress.",
+    "Incorrect, it was not the 80th edition."
+   ]
+  },
+  {
+   "id": "a5f81312e52",
+   "date": "2026-12-19",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Around 24,000 participants took part in the nationwide 'Nasha Mukt Bharat Quiz' organized under the aegis of which Union Ministry?",
+   "options": [
+    "Ministry of Youth Affairs and Sports",
+    "Ministry of Health and Family Welfare",
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Education"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Social Justice and Empowerment appealed for greater public participation following the participation of around 24,000 people in the nationwide 'Nasha Mukt Bharat Quiz'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
+   "verified": false,
+   "why": [
+    "Incorrect, not organized/appealed by the Ministry of Youth Affairs and Sports.",
+    "Incorrect, not the Ministry of Health and Family Welfare.",
+    "Correct, the Ministry of Social Justice and Empowerment is specified in the headline.",
+    "Incorrect, not the Ministry of Education."
+   ]
+  },
+  {
+   "id": "a1781c0b8f2",
+   "date": "2026-12-19",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "The Department of Official Language, which organized a Rajbhasha Sangoshthi with all States and Union Territories in New Delhi, functions under which ministry?",
+   "options": [
+    "Ministry of Parliamentary Affairs",
+    "Ministry of Culture",
+    "Ministry of Home Affairs",
+    "Ministry of Education"
+   ],
+   "answer": 2,
+   "explain": "The Department of Official Language is part of the Ministry of Home Affairs, which organized the Rajbhasha Sangoshthi in New Delhi with all States and UTs.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351634",
+   "verified": false,
+   "why": [
+    "Incorrect, it does not belong to the Ministry of Parliamentary Affairs.",
+    "Incorrect, it does not belong to the Ministry of Culture.",
+    "Correct, the headline explicitly identifies it as the Department of Official Language of the Ministry of Home Affairs.",
+    "Incorrect, it does not belong to the Ministry of Education."
+   ]
+  },
+  {
+   "id": "a4244480730",
+   "date": "2026-12-19",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Defence"
+   ],
+   "q": "In which state has the National Cadet Corps (NCC) recently established an independent Directorate?",
+   "options": [
+    "Bihar",
+    "Jharkhand",
+    "Odisha",
+    "Chhattisgarh"
+   ],
+   "answer": 1,
+   "explain": "The National Cadet Corps (NCC) established an independent Directorate in the state of Jharkhand.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351660",
+   "verified": false,
+   "why": [
+    "Incorrect, Bihar is not mentioned.",
+    "Correct, the NCC set up an independent Directorate in Jharkhand.",
+    "Incorrect, Odisha is not mentioned.",
+    "Incorrect, Chhattisgarh is not mentioned."
+   ]
+  },
+  {
+   "id": "a46cd9bbc8e",
+   "date": "2026-12-19",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Universities & Entrances"
+   ],
+   "q": "In which city did the National Human Rights Commission (NHRC) conclude its two-day open hearing and camp sitting of Karnataka?",
+   "options": [
+    "Mysuru",
+    "Bengaluru",
+    "Hubballi",
+    "Mangaluru"
+   ],
+   "answer": 1,
+   "explain": "The National Human Rights Commission (NHRC) concluded a two-day open hearing and camp sitting of Karnataka in Bengaluru.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351648",
+   "verified": false,
+   "why": [
+    "Incorrect, Mysuru was not the venue.",
+    "Correct, the NHRC meeting and open hearing took place in Bengaluru.",
+    "Incorrect, Hubballi is not mentioned.",
+    "Incorrect, Mangaluru is not mentioned."
+   ]
+  },
+  {
+   "id": "aa331a8098a",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Employment News launched a new website while celebrating how many years of connecting youth to government job opportunities?",
+   "options": [
+    "25 years",
+    "40 years",
+    "50 years",
+    "60 years"
+   ],
+   "answer": 2,
+   "explain": "Employment News launched a new website to mark the completion of 50 years of connecting youth to government job opportunities.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351631",
+   "verified": false,
+   "why": [
+    "Incorrect, it was not 25 years.",
+    "Incorrect, it was not 40 years.",
+    "Correct, Employment News celebrated the completion of 50 years.",
+    "Incorrect, it was not 60 years."
+   ]
+  },
+  {
    "id": "d5fada2514d",
    "date": "2026-12-18",
    "subject": "Quant",
@@ -24311,7 +24534,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-18",
+ "drafted_on": "2026-12-19",
  "subjects_on": "2026-12-19",
  "subjects_n": 2
 };
