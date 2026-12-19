@@ -1,7 +1,319 @@
 window.CA_DATA = {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d2e5d6cc8da",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (4 + 10) x 7",
+   "options": [
+    "91",
+    "105",
+    "98",
+    "74"
+   ],
+   "answer": 2,
+   "explain": "(14) x 7 = 98.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddce07feefc",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Mixed",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of different arrangements of the letters of the word MOON is:",
+   "options": [
+    "14",
+    "12",
+    "2",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "4!/repeats = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1437795a5e",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 9/5 or 3/7?",
+   "options": [
+    "Cannot be determined",
+    "9/5",
+    "3/7",
+    "Both are equal"
+   ],
+   "answer": 1,
+   "explain": "9/5 = 1.800, 3/7 = 0.429.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6fb9ba1489",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 14 is:",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "14 = 7^1 x 2^1; factors = (1+1)(1+1) = 4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd0c862c8b8",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A father is 2 times as old as his son. The sum of their ages is 45 years. The son's age is:",
+   "options": [
+    "19",
+    "13",
+    "17",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "Let son = x: x + 2x = 45 so x = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc2bad48be8",
+   "date": "2026-12-20",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of 5 consecutive integers is 105. The smallest of them is:",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "18"
+   ],
+   "answer": 1,
+   "explain": "Middle = 105/5 = 21; smallest = 19.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8fb043131d",
+   "date": "2026-12-20",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, P = 9, Q = 6, R = 1, S = 5. What is the code for PRS?",
+   "options": [
+    "569",
+    "156",
+    "915",
+    "596"
+   ],
+   "answer": 2,
+   "explain": "Replace each letter with its number: 9 1 5.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d243b63cccb",
+   "date": "2026-12-20",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number in the series: 25, 27, 29, 31, 33, ?",
+   "options": [
+    "30",
+    "39",
+    "35",
+    "40"
+   ],
+   "answer": 2,
+   "explain": "Common difference is 2, so next = 33 + 2 = 35.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d70604744dd",
+   "date": "2026-12-20",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Saturday, what day of the week will it be after 2 days?",
+   "options": [
+    "Tuesday",
+    "Thursday",
+    "Wednesday",
+    "Monday"
+   ],
+   "answer": 3,
+   "explain": "Saturday plus 2 day(s) is Monday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d66084573a5",
+   "date": "2026-12-20",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rohit walks 6 km towards the east and then 8 km towards the west. How far is he from the starting point (in km)?",
+   "options": [
+    "6",
+    "2",
+    "14",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "East and west cancel out: |6 - 8| = 2 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a1b72452362",
+   "date": "2026-12-20",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article of the Indian Constitution originally introduced the Right to Education as a Fundamental Right?",
+   "options": [
+    "Article 30",
+    "Article 21A",
+    "Article 19(1)(g) of the Constitution",
+    "Article 45"
+   ],
+   "answer": 1,
+   "explain": "Article 21A, inserted by the 86th Amendment in 2002, guarantees free and compulsory education for children aged 6‑14 as a Fundamental Right.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2aea09ff74",
+   "date": "2026-12-20",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which Supreme Court case established the \"Basic Structure\" doctrine of the Constitution?",
+   "options": [
+    "S. R. Bommai v. Union of India",
+    "Minerva Mills Ltd. v. Union of India (1991)",
+    "Maneka Gandhi v. Union of India",
+    "Kesavananda Bharati v. State of Kerala"
+   ],
+   "answer": 3,
+   "explain": "In Kesavananda Bharati (1973), the Court held that Parliament cannot amend the basic structure of the Constitution.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acfa7ff8cea",
+   "date": "2026-12-20",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under which article is the Right to Constitutional Remedies guaranteed?",
+   "options": [
+    "Article 14",
+    "Article 32 of the Constitution",
+    "Article 21",
+    "Article 19"
+   ],
+   "answer": 1,
+   "explain": "Article 32 empowers the Supreme Court to issue writs for the enforcement of Fundamental Rights.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d0d3ed68e0a",
    "date": "2026-12-19",
@@ -507,6 +819,209 @@ window.CA_DATA = {
     "Incorrect, it was not 40 years.",
     "Correct, Employment News celebrated the completion of 50 years.",
     "Incorrect, it was not 60 years."
+   ]
+  },
+  {
+   "id": "a5aeb9ac0e2",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which edition of the annual convocation was recently organized at the National Institute of Pharmaceutical Education and Research (NIPER), Hajipur?",
+   "options": [
+    "5th",
+    "8th",
+    "10th",
+    "12th"
+   ],
+   "answer": 1,
+   "explain": "The National Institute of Pharmaceutical Education and Research (NIPER) Hajipur organized its 8th annual convocation. During the event, 70 students were awarded degrees and four received gold medals.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351979",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifies it was the 8th convocation.",
+    "Correct; the 8th annual convocation was held at NIPER Hajipur.",
+    "Incorrect; the convocation edition mentioned is 8th.",
+    "Incorrect; 8th annual convocation is the correct detail."
+   ]
+  },
+  {
+   "id": "a75007c5f25",
+   "date": "2026-12-19",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which institute has invited applications for the 'Geriatric Care Provider' course aimed at building a skilled workforce for the care of senior citizens?",
+   "options": [
+    "National Institute of Social Defence",
+    "National Institute of Health and Family Welfare",
+    "All India Institute of Medical Sciences",
+    "National Institute of Rural Development"
+   ],
+   "answer": 0,
+   "explain": "The National Institute of Social Defence has invited applications for the 'Geriatric Care Provider' course. The objective of this course is to prepare a skilled workforce for senior citizen care.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351976",
+   "verified": false,
+   "why": [
+    "Correct; the National Institute of Social Defence invited applications for this course.",
+    "Incorrect; the announcement was made by the National Institute of Social Defence.",
+    "Incorrect; AIIMS is not the institute named in the headline.",
+    "Incorrect; NIRD is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a64a49a1cae",
+   "date": "2026-12-19",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Roosevelt Skerrit was recently re-elected as the Prime Minister of which country?",
+   "options": [
+    "Barbados",
+    "Dominica",
+    "Mauritius",
+    "Fiji"
+   ],
+   "answer": 1,
+   "explain": "Roosevelt Skerrit has been re-elected as the Prime Minister of Dominica. The Prime Minister of India congratulated him on his re-election.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915",
+   "verified": false,
+   "why": [
+    "Incorrect; Roosevelt Skerrit was re-elected in Dominica.",
+    "Correct; Roosevelt Skerrit was re-elected as the Prime Minister of Dominica.",
+    "Incorrect; Mauritius is not the country he was re-elected to lead.",
+    "Incorrect; Dominica is the country specified in the headline."
+   ]
+  },
+  {
+   "id": "a9ff6036eea",
+   "date": "2026-12-19",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the recent inductions into the Indian Navy:\n1. INS Amini has been inducted as an Anti-Submarine Warfare (ASW) Shallow Water Craft.\n2. DSC A22 has been inducted as a Diving Support Craft.\n\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "According to the official announcement, the Indian Navy inducted the ASW Shallow Water Craft INS Amini and the Diving Support Craft DSC A22 into service. Therefore, both statements 1 and 2 are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
+   "verified": false,
+   "why": [
+    "Incorrect; statement 2 is also correct.",
+    "Incorrect; statement 1 is also correct.",
+    "Correct; both statements accurately reflect the inductions stated in the headline.",
+    "Incorrect; both statements are factually correct."
+   ]
+  },
+  {
+   "id": "a3f38472a93",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Health Minister J. P. Nadda recently addressed which edition of the convocation ceremony of AIIMS, New Delhi?",
+   "options": [
+    "45th",
+    "50th",
+    "52nd",
+    "55th"
+   ],
+   "answer": 2,
+   "explain": "Union Health Minister J. P. Nadda addressed the 52nd convocation ceremony of the All India Institute of Medical Sciences (AIIMS), New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline mentions the 52nd convocation.",
+    "Incorrect; it was the 52nd convocation, not the 50th.",
+    "Correct; the Union Health Minister addressed the 52nd convocation of AIIMS, New Delhi.",
+    "Incorrect; the convocation edition specified is the 52nd."
+   ]
+  },
+  {
+   "id": "ac4f8e58f73",
+   "date": "2026-12-19",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The National Workshop 2.0 organized recently focused on the application of which technology in rural development?",
+   "options": [
+    "Blockchain Technology",
+    "Artificial Intelligence (AI)",
+    "Internet of Things (IoT)",
+    "Drones and Remote Sensing"
+   ],
+   "answer": 1,
+   "explain": "The National Workshop 2.0 was held on the use of Artificial Intelligence (AI) in rural development, as stated in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980",
+   "verified": false,
+   "why": [
+    "Incorrect; the workshop focused on AI, not blockchain.",
+    "Correct; the national workshop 2.0 focused on the use of AI in rural development.",
+    "Incorrect; IoT was not the subject of the workshop mentioned.",
+    "Incorrect; the headline explicitly specifies Artificial Intelligence (AI)."
+   ]
+  },
+  {
+   "id": "ad18aaacb88",
+   "date": "2026-12-19",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements:\n1. The Indian Navy assisted the Mauritius National Coast Guard in a counter-narcotics operation.\n2. The operation took place off the coast of Mauritius.\n\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Indian Navy assisted the Mauritius National Coast Guard in an operation conducted against narcotics off the coast of Mauritius. Hence, both statements are correct.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857",
+   "verified": false,
+   "why": [
+    "Incorrect; statement 2 is also correct.",
+    "Incorrect; statement 1 is also correct.",
+    "Correct; both statements correctly match the facts reported in the headline.",
+    "Incorrect; both statements are accurate."
    ]
   },
   {
@@ -24534,7 +25049,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-19",
- "subjects_on": "2026-12-19",
- "subjects_n": 2
+ "drafted_on": "2026-12-20",
+ "subjects_on": "2026-12-20",
+ "subjects_n": 3
 };
