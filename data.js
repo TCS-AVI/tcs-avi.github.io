@@ -1,7 +1,606 @@
 window.CA_DATA = {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d1bb9d8fcc0",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 20 cm and height 9 cm is (sq cm):",
+   "options": [
+    "180",
+    "90",
+    "45",
+    "112.5"
+   ],
+   "answer": 1,
+   "explain": "Area = 1/2 x 20 x 9 = 90.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2fc5266e98",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 800 is sold for Rs 920. The profit percent is:",
+   "options": [
+    "20%",
+    "10%",
+    "30%",
+    "15%"
+   ],
+   "answer": 3,
+   "explain": "Profit = 120; % = 120/800 x 100 = 15%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc541dfec90",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The population of a town is 40000. If it increases by 20% in a year, the population after one year will be:",
+   "options": [
+    "24000",
+    "57600",
+    "43200",
+    "48000"
+   ],
+   "answer": 3,
+   "explain": "40000 x 120/100 = 48000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d399fb43ec7",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 12 + 4 x 2 - 11:",
+   "options": [
+    "9",
+    "8",
+    "10",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Multiply first: 8; then 12 + 8 - 11 = 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d60cbf41912",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 5% simple interest per annum, a sum earns Rs 400 in 2 years. The sum (in Rs) is:",
+   "options": [
+    "3200",
+    "5000",
+    "4000",
+    "3600"
+   ],
+   "answer": 2,
+   "explain": "P = I x 100/(r x t) = 400 x 100/(5 x 2) = 4000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6ef359daca",
+   "date": "2026-12-21",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rs 5000 gives simple interest of Rs 600 in 3 years. The rate of interest per annum is:",
+   "options": [
+    "8%",
+    "4%",
+    "2%",
+    "6%"
+   ],
+   "answer": 1,
+   "explain": "r = 600 x 100/(5000 x 3) = 4%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddf824bddb1",
+   "date": "2026-12-21",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Sunday, what day will it be after 24 days?",
+   "options": [
+    "Wednesday",
+    "Monday",
+    "Tuesday",
+    "Thursday"
+   ],
+   "answer": 0,
+   "explain": "24 days = 3 weeks and 3 day(s); Sunday + 3 = Wednesday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "def2eff5216",
+   "date": "2026-12-21",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next term: 1, 8, 27, 64, 125, ?",
+   "options": [
+    "243",
+    "189",
+    "216",
+    "225"
+   ],
+   "answer": 2,
+   "explain": "Cubes of consecutive numbers; next is 6^3 = 216.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d988810b343",
+   "date": "2026-12-21",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "EH : FI :: PS : ?",
+   "options": [
+    "SP",
+    "QT",
+    "PT",
+    "RU"
+   ],
+   "answer": 1,
+   "explain": "Each letter moves one step ahead, so PS becomes QT.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dec66c226c2",
+   "date": "2026-12-21",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A girl faces East. She turns left, then turns right. Which direction does she face now?",
+   "options": [
+    "North",
+    "West",
+    "South",
+    "East"
+   ],
+   "answer": 3,
+   "explain": "East -> North -> East.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a3e61d0d107",
+   "date": "2026-12-21",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For a simply supported beam with a central point load, the maximum bending moment occurs at:",
+   "options": [
+    "mid‑span",
+    "quarter‑span from left",
+    "quarter‑span from right",
+    "at the supports"
+   ],
+   "answer": 0,
+   "explain": "The bending moment diagram is triangular with its peak at the load point, which is the mid‑span of the beam.",
+   "topic": "Strength of materials & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6efddf6f63",
+   "date": "2026-12-21",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a turning operation, the chip thickness is directly proportional to:",
+   "options": [
+    "depth of cut",
+    "feed rate",
+    "tool nose radius",
+    "cutting speed"
+   ],
+   "answer": 1,
+   "explain": "Chip thickness equals the feed per revolution; increasing feed rate increases chip thickness linearly.",
+   "topic": "Manufacturing, industrial & theory of machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae4d52b0b10",
+   "date": "2026-12-21",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is NOT a ground for declaring a contract voidable under the Indian Contract Act, 1872?",
+   "options": [
+    "Agreement entered into by a minor.",
+    "Agreement between competent adults for lawful purpose.",
+    "Agreement executed under physical coercion.",
+    "Agreement induced by fraudulent misrepresentation of material facts."
+   ],
+   "answer": 1,
+   "explain": "A contract between competent adults for a lawful purpose is valid and enforceable; the other three are recognized grounds for voidability.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad7fa34661e",
+   "date": "2026-12-21",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Right to Information Act, 2005, a public authority must provide the requested information within how many days of the application?",
+   "options": [
+    "Within 60 days of the request.",
+    "Within 30 days of the request.",
+    "Within 45 days of the request.",
+    "Within 15 days of the request."
+   ],
+   "answer": 1,
+   "explain": "Section 7 of the RTI Act mandates that the information be furnished within 30 days, extendable by 15 days for certain cases.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76b9661c0f",
+   "date": "2026-12-21",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Hindu Marriage Act, 1955, the minimum legal age for marriage of a bride is:",
+   "options": [
+    "16 years",
+    "18 years",
+    "20 years",
+    "21 years"
+   ],
+   "answer": 1,
+   "explain": "The Act sets the minimum age for a bride at 18 years; the groom’s minimum age is 21 years.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad1b7e0c34d",
+   "date": "2026-12-21",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A 2.00 L container holds O₂ gas at 27 °C and 0.80 atm. How many moles of O₂ are present? (R = 0.0821 L·atm·K⁻¹·mol⁻¹)",
+   "options": [
+    "0.050 mol",
+    "0.065 mol",
+    "0.080 mol",
+    "0.065 mol (approx.)"
+   ],
+   "answer": 1,
+   "explain": "Applying PV = nRT gives \\(n = \\frac{0.80\\times2.00}{0.0821\\times300}=0.065\\) mol.",
+   "topic": "Engineering physics & chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1ddd1a3b9b",
+   "date": "2026-12-21",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A 250 g mass is attached to a spring of stiffness 500 N/m. What is its natural frequency in Hz? (Use \\(f=\\frac{1}{2\\pi}\\sqrt{k/m}\\))",
+   "options": [
+    "7.1 Hz",
+    "10.0 Hz",
+    "5.0 Hz",
+    "12.5 Hz"
+   ],
+   "answer": 0,
+   "explain": "With \\(m=0.250\\) kg, \\(\\omega=\\sqrt{500/0.250}=44.72\\) rad/s, so \\(f=44.72/(2\\pi)\\approx7.1\\) Hz.",
+   "topic": "Applied mechanics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae82f37650f",
+   "date": "2026-12-21",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following is a peninsular plateau?",
+   "options": [
+    "Indo‑Gangetic Plains",
+    "Thar Desert",
+    "Deccan Plateau",
+    "Sundarbans Mangroves"
+   ],
+   "answer": 2,
+   "explain": "The Deccan Plateau occupies most of southern India and is bounded by the Western and Eastern Ghats.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa768ad075b",
+   "date": "2026-12-21",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The primary objective of the RBI's monetary policy is to:",
+   "options": [
+    "Control inflation",
+    "Reduce fiscal deficit",
+    "Balance foreign trade",
+    "Achieve full employment"
+   ],
+   "answer": 0,
+   "explain": "The Reserve Bank of India focuses on price stability, aiming to keep inflation within the target band.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a74c95a52a1",
+   "date": "2026-12-21",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In potassium permanganate (KMnO₄), the oxidation state of manganese is:",
+   "options": [
+    "+4",
+    "+7",
+    "+5",
+    "+6"
+   ],
+   "answer": 1,
+   "explain": "With K = +1 and each O = –2, the sum of oxidation numbers must be zero, giving Mn a +7 oxidation state.",
+   "topic": "Inorganic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3004d02327",
+   "date": "2026-12-21",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "For the elementary gas‑phase reaction 2NO₂(g) → 2NO(g) + O₂(g), the rate law is:",
+   "options": [
+    "Rate = k[O₂]",
+    "Rate = k[NO]²",
+    "Rate = k[NO₂]",
+    "Rate = k[NO₂]²"
+   ],
+   "answer": 3,
+   "explain": "An elementary step follows the molecularity; here two NO₂ molecules collide, giving rate = k[NO₂]².",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7cea512024",
+   "date": "2026-12-21",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In Bloom's taxonomy, which domain involves the ability to apply learned knowledge to new situations?",
+   "options": [
+    "Affective",
+    "Cognitive",
+    "Psychomotor",
+    "Metacognitive"
+   ],
+   "answer": 1,
+   "explain": "The cognitive domain of Bloom's taxonomy covers knowledge, comprehension, application, analysis, synthesis, and evaluation; 'application' refers to using knowledge in new contexts.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2dc81c5cea",
+   "date": "2026-12-21",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "If every A is B and some B are C, which statement must be true?",
+   "options": [
+    "Some A are also C.",
+    "Some C are also B.",
+    "Every single C must be an A.",
+    "No A are also C."
+   ],
+   "answer": 1,
+   "explain": "Since some B are C, those C are certainly B; therefore 'Some C are also B' is always true.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a782c3f287d",
+   "date": "2026-12-21",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "All engineers are logical. Some logical people are artists. Which conclusion follows necessarily?",
+   "options": [
+    "No engineers are artists.",
+    "Some engineers are artists.",
+    "All artists are engineers.",
+    "Some artists are logical."
+   ],
+   "answer": 3,
+   "explain": "The second premise directly states that some logical people are artists, so 'Some artists are logical' is guaranteed.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2b7facc9cf",
+   "date": "2026-12-21",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In a PLC ladder diagram, which instruction is used to introduce a timed delay before turning on an output?",
+   "options": [
+    "NOP (No Operation)",
+    "TMR (Timer Reset)",
+    "CTU (Count Up)",
+    "TON (Timer ON)"
+   ],
+   "answer": 3,
+   "explain": "TON starts timing when its rung becomes energized and activates the associated output after the preset time elapses.",
+   "topic": "Instrument Mechanic & PLC",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3fc91ef01f",
+   "date": "2026-12-21",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which solar cell type typically has the highest conversion efficiency under standard test conditions?",
+   "options": [
+    "Thin‑film cadmium telluride",
+    "Amorphous silicon",
+    "Polycrystalline silicon",
+    "Monocrystalline silicon"
+   ],
+   "answer": 3,
+   "explain": "Monocrystalline silicon cells have the most ordered crystal structure, giving them the highest efficiency among common photovoltaic technologies.",
+   "topic": "Solar Technician & renewable energy",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d2e5d6cc8da",
    "date": "2026-12-20",
@@ -313,6 +912,177 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ade0994cfc8",
+   "date": "2026-12-20",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the 10th 'Siddha Day':\n1. It will be celebrated in Chennai.\n2. The theme for the event is 'Siddha for One Health'.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "According to the official release, the 10th Siddha Day will be celebrated in Chennai. The theme designated for this celebration is 'Siddha for One Health'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but statement 2 is also correct.",
+    "Statement 2 is correct, but statement 1 is also correct.",
+    "Both statements 1 and 2 are accurate as per the headline.",
+    "Neither is incorrect because both statements are factually supported by the headline."
+   ]
+  },
+  {
+   "id": "abc3a9c7338",
+   "date": "2026-12-20",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The National Seminar on 'NAKSHA' concluded with a focus on strengthening urban land administration and expanding its coverage to how many Urban Local Bodies (ULBs)?",
+   "options": [
+    "500 ULBs",
+    "1,000 ULBs",
+    "1,500 ULBs",
+    "2,000 ULBs"
+   ],
+   "answer": 1,
+   "explain": "The National Seminar on NAKSHA concluded with an objective to expand coverage to 1,000 ULBs. It also focused on utilizing learnings from the seminar to strengthen urban land administration.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083",
+   "verified": false,
+   "why": [
+    "Incorrect; the target mentioned is 1,000 ULBs, not 500.",
+    "Correct; the headline specifies expanding coverage to one thousand (1,000) ULBs.",
+    "Incorrect; 1,500 ULBs is not stated in the headline.",
+    "Incorrect; 2,000 ULBs is not stated in the headline."
+   ]
+  },
+  {
+   "id": "a6ac00400b5",
+   "date": "2026-12-20",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "The Defence Minister of India is scheduled to hold bilateral talks in New Delhi with the Defence Minister of which country?",
+   "options": [
+    "Egypt",
+    "France",
+    "Russia",
+    "Oman"
+   ],
+   "answer": 0,
+   "explain": "India's Defence Minister will engage in bilateral talks with the Defence Minister of Egypt. The meeting is scheduled to take place in New Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+   "verified": false,
+   "why": [
+    "Correct; the headline specifies bilateral talks with the Defence Minister of Egypt in New Delhi.",
+    "Incorrect; France is not mentioned.",
+    "Incorrect; Russia is not mentioned.",
+    "Incorrect; Oman is not mentioned."
+   ]
+  },
+  {
+   "id": "a1395ae763a",
+   "date": "2026-12-20",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which edition of the 'Sunday Bird Walk' was organized by the National Zoological Park to promote wildlife conservation awareness and nature education?",
+   "options": [
+    "24th",
+    "25th",
+    "26th",
+    "28th"
+   ],
+   "answer": 2,
+   "explain": "The National Zoological Park organized the 26th 'Sunday Bird Walk'. The initiative aims to promote wildlife conservation awareness and nature education.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
+   "verified": false,
+   "why": [
+    "Incorrect; 24th is not the edition mentioned.",
+    "Incorrect; 25th is not the edition mentioned.",
+    "Correct; the headline explicitly states the 26th 'Sunday Bird Walk' was organized.",
+    "Incorrect; 28th is not the edition mentioned."
+   ]
+  },
+  {
+   "id": "a9f34448b56",
+   "date": "2026-12-20",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKSSB"
+   ],
+   "q": "Who among the following serves as the Union Health Secretary who recently visited NDDTC, AIIMS New Delhi to review de-addiction treatment initiatives across India?",
+   "options": [
+    "Punya Salila Srivastava",
+    "Apurva Chandra",
+    "Rajesh Bhushan",
+    "Sudhansh Pant"
+   ],
+   "answer": 0,
+   "explain": "Union Health Secretary Punya Salila Srivastava visited NDDTC, AIIMS New Delhi. She reviewed initiatives aimed at strengthening de-addiction treatment services across the country.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
+   "verified": false,
+   "why": [
+    "Correct; Punya Salila Srivastava is identified as the Union Health Secretary in the headline.",
+    "Incorrect; Apurva Chandra is not mentioned in the headline.",
+    "Incorrect; Rajesh Bhushan is not mentioned in the headline.",
+    "Incorrect; Sudhansh Pant is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a837c1e6e25",
+   "date": "2026-12-20",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Prime Minister Narendra Modi recently extended greetings to the personnel of which border guarding force on its Raising Day?",
+   "options": [
+    "Border Security Force",
+    "Sashastra Seema Bal",
+    "Indo-Tibetan Border Police",
+    "Assam Rifles"
+   ],
+   "answer": 1,
+   "explain": "Prime Minister Narendra Modi extended greetings to the personnel of Sashastra Seema Bal (SSB) on the occasion of its Raising Day.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline does not refer to the Border Security Force.",
+    "Correct; the headline mentions the Raising Day of Sashastra Seema Bal (सशस्त्र सीमा बल).",
+    "Incorrect; ITBP is not mentioned in the headline.",
+    "Incorrect; Assam Rifles is not mentioned in the headline."
+   ]
   },
   {
    "id": "d0d3ed68e0a",
@@ -25049,7 +25819,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-20",
- "subjects_on": "2026-12-20",
- "subjects_n": 3
+ "drafted_on": "2026-12-21",
+ "subjects_on": "2026-12-21",
+ "subjects_n": 16
 };
