@@ -84,6 +84,7 @@ weatherwell/brand-112.png
 weatherwell/brand-384.png
 weatherwell/favicon-32.png
 weatherwell/firebase-config.js
+weatherwell/hi.js
 weatherwell/icon-192.png
 weatherwell/icon-512.png
 weatherwell/icon-maskable-512.png
@@ -93,4 +94,5 @@ weatherwell/manifest.webmanifest
 weatherwell/privacy.html
 weatherwell/screenshot-narrow.png
 weatherwell/screenshot-wide.png
+weatherwell/status.html
 weatherwell/sw.js
