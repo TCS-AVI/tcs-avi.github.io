@@ -1,0 +1,61 @@
+name: Weekly backup
+on:
+  schedule:
+    - cron: "30 18 * * 6"   # 18:30 UTC Saturday = midnight at the start of Sunday, India time
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Make the backup files
+        run: |
+          D=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          echo "D=$D" >> "$GITHUB_ENV"
+          mkdir -p /tmp/bk
+          git archive --format=zip HEAD -o "/tmp/bk/site-backup-$D.zip"
+          git bundle create "/tmp/bk/full-history-$D.bundle" --all
+          ls -lh /tmp/bk
+      - name: Save as a GitHub Release (GitHub can email you about it)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "backup-$D" /tmp/bk/* --title "Weekly backup $D" \
+            --notes "Site files as a zip, plus the full history as a git bundle. Made automatically." --latest=false
+          # keep only the newest 8 weekly backups
+          gh release list --limit 100 --json tagName,createdAt \
+            --jq '[.[]|select(.tagName|startswith("backup-"))]|sort_by(.createdAt)|reverse|.[8:]|.[].tagName' \
+          | while read -r t; do gh release delete "$t" --cleanup-tag --yes; done
+      - name: Email the zip (only if mail settings are saved)
+        env:
+          MAIL_USER: ${{ secrets.BACKUP_MAIL_USER }}
+          MAIL_PASS: ${{ secrets.BACKUP_MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.BACKUP_MAIL_TO }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$MAIL_USER" ] || [ -z "$MAIL_PASS" ] || [ -z "$MAIL_TO" ]; then
+            echo "Mail settings not saved, skipping the email. The Release was still made."; exit 0
+          fi
+          python3 - <<'PY'
+          import os, smtplib, ssl
+          from email.message import EmailMessage
+          d = os.environ["D"]; repo = os.environ["REPO"]
+          zp = f"/tmp/bk/site-backup-{d}.zip"
+          m = EmailMessage()
+          m["Subject"] = f"Study app weekly backup {d}"
+          m["From"] = os.environ["MAIL_USER"]; m["To"] = os.environ["MAIL_TO"]
+          size = os.path.getsize(zp)
+          body = f"Weekly backup of {repo}, made {d}.\n\nAll backups (zip plus full history): https://github.com/{repo}/releases\n"
+          if size < 20*1024*1024:
+              m.set_content(body + "\nThe site zip is attached.")
+              m.add_attachment(open(zp,"rb").read(), maintype="application", subtype="zip", filename=os.path.basename(zp))
+          else:
+              m.set_content(body + "\nThe zip was too big to attach. Download it from the link above.")
+          with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
+              s.login(os.environ["MAIL_USER"], os.environ["MAIL_PASS"]); s.send_message(m)
+          print("email sent")
+          PY
