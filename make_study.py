@@ -29,6 +29,9 @@ s = open(p("index.html"), encoding="utf-8").read()
 s = s.replace("<head>", '<head><base href="/study/">', 1)
 s = s.replace('navigator.serviceWorker.register("sw.js")', 'navigator.serviceWorker.register("sw.js",{scope:"/study"})')
 s = s.replace("https://tcs-avi.github.io/", "https://%s/study/" % HOST).replace("tcs-avi.github.io", "%s/study" % HOST)
+# the copy-guard compares location.hostname, so the allowed host must be the bare host name
+s = s.replace('ok=["%s/study"' % HOST, 'ok=["%s"' % HOST)
+assert 'ok=["%s","localhost"' % HOST in s, "copy guard host list not fixed"
 assert 'scope:"/study"' in s and '<base href="/study/">' in s
 open(p("index.html"), "w", encoding="utf-8").write(s)
 sub(p("manifest.webmanifest"), [('"start_url": "./"', '"id": "/study",\n "start_url": "/study"'), ('"scope": "./"', '"scope": "/study"')])
