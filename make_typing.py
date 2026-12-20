@@ -52,5 +52,9 @@ assert '<a href="/study">Exam MCQs</a>' in s and 'scope:"/apps/typing"' in s and
 assert "tcs-toolkit.web.app/touch" not in s.replace('"tcs-toolkit.web.app",', "")
 open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(s)
 edit("manifest.webmanifest", [('"start_url": "./"', '"id": "/apps/typing",\n  "start_url": "/apps/typing"'), ('"scope": "./"', '"scope": "/apps/typing"')])
-edit("sw.js", [('const V="touch-v12"', 'const V="typing-v1"'), ('"./",', '"/apps/typing",'), ('caches.match("./index.html")', 'caches.match("/apps/typing")')])
+p = os.path.join(out, "sw.js"); w = open(p, encoding="utf-8").read()
+w, n = re.subn(r'const V="touch-v\d+"', 'const V="typing-v1"', w)
+assert n == 1, "cache name not found in sw.js"
+open(p, "w", encoding="utf-8").write(w)
+edit("sw.js", [('"./",', '"/apps/typing",'), ('caches.match("./index.html")', 'caches.match("/apps/typing")')])
 print("built", out, len(os.listdir(out)), "files")
