@@ -1,7 +1,8 @@
 {
- "version": "2026.12.81",
- "date": "2026.12.81",
+ "version": "2026.12.82",
+ "date": "2026.12.82",
  "notes": [
+  "The study app has moved to thecomputerservices-jakh.web.app/study. This address shows a notice with a backup button so you can keep your progress",
   "Progress tab now has a Back up or restore button, so you can save your streak and results to a file and move them to a new phone",
   "Each exam's questions now download only when you open that exam, so the app uses less data",
   "Numerical-answer questions and diagram questions for Engineering, 25 more Civil questions, and a Christmas splash",
