@@ -48,6 +48,7 @@ def fix_links(s):
     s = re.sub(re.escape(OLD) + r'/(?=[^"\'\s<])', NEWB + "/", s)     # .../logo.png, .../img/x.png
     s = re.sub(re.escape(OLD) + "/?", NEWB, s)                           # the bare address
     s = s.replace('href="https://tcs-avi.github.io/" rel="noopener"', 'href="/study" rel="noopener"')
+    s = re.sub(r'src="/(diary|enough|khatabot|ledgerbot|weatherwell)/', lambda m: 'src="%s/' % ("/toolkit/" + m.group(1) if m.group(1) in MOVED else OLD + "/" + m.group(1)), s)
     # 3. last of all, the links that open an app (moved apps open here, the rest at the old address)
     s = re.sub(r'href="/(diary|enough|khatabot|ledgerbot|weatherwell|touch)/"', lambda m: 'href="%s"' % app_url(m.group(1)), s)
     return s

@@ -5,7 +5,8 @@ H = "https://thecomputerservices-jakh.web.app"
 bad = 0
 for path, must in (("/", None), ("/study", "The Computer Services"), ("/apps/typing", "Touch"),
                    ("/study/sw.js", None), ("/apps/typing/sw.js", None),
-                   ("/toolkit", "NKD Toolkit"), ("/toolkit/khatabot", None), ("/toolkit/khatabot/sw.js", None)):
+                   ("/toolkit", "NKD Toolkit"), ("/toolkit/khatabot", None), ("/toolkit/khatabot/sw.js", None),
+                   ("/toolkit/weatherwell", "WeatherWell"), ("/toolkit/weatherwell/sw.js", None)):
     try:
         r = urllib.request.urlopen(urllib.request.Request(H + path, headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"}), timeout=30)
         body = r.read(400000).decode("utf-8", "ignore")
