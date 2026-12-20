@@ -1425,6 +1425,22 @@ function openBackup(){var body=el("div",{});openSheet("Back up my progress",body
  body.appendChild(el("div",{class:"row"},[sv,rs]));body.appendChild(fi);body.appendChild(msg);
  body.appendChild(el("p",{class:"src"},["Restoring replaces matching data on this phone. Appointments and your terms acceptance are not included."]))}
 
+
+/* ===== "We have moved" notice: shown only on the old GitHub address ===== */
+(function(){try{
+ var OLD="tcs-avi"+".github.io";   /* written in two pieces so the /study build keeps it */
+ if(location.hostname!==OLD)return;
+ var NEW="https://thecomputerservices-jakh.web.app/study";
+ var bar=el("div",{role:"region","aria-label":"We have moved",style:"position:sticky;top:0;z-index:9998;background:#0b3d91;color:#fff;padding:10px 14px;font:600 14px/1.4 system-ui,sans-serif;text-align:center"},[]);
+ bar.appendChild(document.createTextNode("We have moved! The study app now lives at thecomputerservices-jakh.web.app/study. "));
+ bar.appendChild(el("br",{},[]));
+ bar.appendChild(document.createTextNode("To keep your streak and results: 1) save a backup here, 2) open the new app, 3) tap Back up or restore, then Restore. "));
+ var bk=el("button",{class:"btn",type:"button",style:"margin:6px 6px 0"},["1. Save my backup"]);bk.onclick=function(){openBackup()};
+ var go=el("a",{class:"btn",href:NEW,style:"margin:6px 6px 0;display:inline-block;text-decoration:none"},["2. Open the new app"]);
+ bar.appendChild(bk);bar.appendChild(go);
+ document.body.insertBefore(bar,document.body.firstChild);
+}catch(e){}})();
+
 paintCount();
 /* ===== small Book / Call / Directions icons at the very top, beside the Aa button ===== */
 (function(){if(document.getElementById("topact"))return;var w=el("div",{id:"topact",role:"group","aria-label":"Book, call and directions"},[]);
@@ -1717,7 +1733,7 @@ setTimeout(function(){var st=[];try{st=JSON.parse(localStorage.getItem("ed_fams"
 </style>
 <script>
 (function(){
-var VER="2026.12.81",KEY="ed_ver",later="";
+var VER="2026.12.82",KEY="ed_ver",later="";
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
 function cmp(a,b){a=String(a).split(".");b=String(b).split(".");for(var i=0;i<Math.max(a.length,b.length);i++){var x=+a[i]||0,y=+b[i]||0;if(x!==y)return x>y?1:-1}return 0}
 function info(){return fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
