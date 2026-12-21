@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d018386b2c5",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (4 + 3) x 8",
+   "options": [
+    "56",
+    "28",
+    "64",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "(7) x 8 = 56.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db0d7affee4",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The unit digit of 7^46 is:",
+   "options": [
+    "3",
+    "5",
+    "9",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "Powers of 7 repeat; unit digit = 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ded72b8a0b8",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 18 years old and his father is 42 years old. After 4 years, the sum of their ages will be:",
+   "options": [
+    "60",
+    "68",
+    "64",
+    "72"
+   ],
+   "answer": 1,
+   "explain": "(18+4) + (42+4) = 68.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d9ce5237930",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two angles of a triangle are 64 degrees and 70 degrees. The third angle is:",
+   "options": [
+    "66 degrees",
+    "46 degrees",
+    "56 degrees",
+    "36 degrees"
+   ],
+   "answer": 1,
+   "explain": "180 - 64 - 70 = 46.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d38227d2c0b",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A father is 3 times as old as his son. The sum of their ages is 56 years. The son's age is:",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Let son = x: x + 3x = 56 so x = 14.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc3f4241d15",
+   "date": "2026-12-22",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of the first 10 terms of the AP 3, 7, 11, ... is:",
+   "options": [
+    "189",
+    "231",
+    "210",
+    "262"
+   ],
+   "answer": 2,
+   "explain": "S = n/2 [2a + (n-1)d] = 210.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dab35d8458e",
+   "date": "2026-12-22",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the angle between the hour hand and the minute hand of a clock at 6:00?",
+   "options": [
+    "240 degrees",
+    "210 degrees",
+    "150 degrees",
+    "180 degrees"
+   ],
+   "answer": 3,
+   "explain": "Each hour mark is 30 degrees, so at 6:00 the angle is 180 degrees.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d26d4061c9f",
+   "date": "2026-12-22",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: January, May, March, June",
+   "options": [
+    "June",
+    "March",
+    "May",
+    "January"
+   ],
+   "answer": 0,
+   "explain": "June has 30 days; the rest have 31.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfbf172bed2",
+   "date": "2026-12-22",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd number out: 6, 2, 27, 10",
+   "options": [
+    "6",
+    "10",
+    "27",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "27 is odd; the others are even.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d738ffbb821",
+   "date": "2026-12-22",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Knife : Cut :: Pen : ?",
+   "options": [
+    "Ocean",
+    "Library",
+    "Office",
+    "Write"
+   ],
+   "answer": 3,
+   "explain": "Knife goes with Cut in the same way that Pen goes with Write.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d1bb9d8fcc0",
    "date": "2026-12-21",
@@ -600,6 +840,207 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5ebe9cdcac",
+   "date": "2026-12-21",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At which of the following locations did the President of India inaugurate the 3rd edition of Udyan Utsav-2027?",
+   "options": [
+    "Rashtrapati Nilayam",
+    "Rashtrapati Bhavan",
+    "Rashtrapati Niwas",
+    "Raj Bhavan"
+   ],
+   "answer": 0,
+   "explain": "The President of India inaugurated the third edition of Udyan Utsav-2027 at Rashtrapati Nilayam. No other presidential retreat or Raj Bhavan was mentioned.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673",
+   "verified": false,
+   "why": [
+    "Correct, explicitly stated as the venue for the 3rd edition of Udyan Utsav-2027.",
+    "Incorrect, the event was inaugurated at Rashtrapati Nilayam.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a1073b9f879",
+   "date": "2026-12-21",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the river cruise circuit reviewed by the Inland Waterways Authority of India:\n1. The cruise circuit operates on the Narmada river.\n2. It connects the 'Statue of Unity' to the 'Statue of Oneness'.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Inland Waterways Authority of India reviewed the progress of the Narmada river cruise circuit. This circuit connects the 'Statue of Unity' with the 'Statue of Oneness'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631",
+   "verified": false,
+   "why": [
+    "Incorrect, because statement 2 is also correct.",
+    "Incorrect, because statement 1 is also correct.",
+    "Correct, both statements correctly describe the river and the connectivity of the cruise circuit.",
+    "Incorrect, as both statements are true according to the headline."
+   ]
+  },
+  {
+   "id": "a4eb205186b",
+   "date": "2026-12-21",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "A Bhumi Pujan ceremony scheduled for December 24 for a Telecom Manufacturing Zone is associated with which city?",
+   "options": [
+    "Gwalior",
+    "Bhopal",
+    "Indore",
+    "Jabalpur"
+   ],
+   "answer": 0,
+   "explain": "Union Minister Jyotiraditya M. Scindia addressed a press conference regarding the Telecom Manufacturing Zone ahead of its Bhumi Pujan ceremony scheduled for December 24 in Gwalior.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698",
+   "verified": false,
+   "why": [
+    "Correct, Gwalior is the designated venue for the Bhumi Pujan ceremony on December 24.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a66bff996bd",
+   "date": "2026-12-21",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which Union Ministry has been spearheading efforts towards the goal of 'Nasha Mukt Bharat' through the National Action Plan for Drug Demand Reduction?",
+   "options": [
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Health and Family Welfare",
+    "Ministry of Home Affairs",
+    "Ministry of Youth Affairs and Sports"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Social Justice and Empowerment has strengthened nationwide efforts towards a 'Nasha Mukt Bharat' through the National Action Plan for Drug Demand Reduction.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743",
+   "verified": false,
+   "why": [
+    "Correct, explicitly named in the headline as the responsible ministry.",
+    "Incorrect, not the ministry mentioned in the headline.",
+    "Incorrect, not the ministry mentioned in the headline.",
+    "Incorrect, not the ministry mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a6061d7ca64",
+   "date": "2026-12-21",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "The President of India attended the 2nd convocation of the English and Foreign Languages University (EFLU), which is situated in which city?",
+   "options": [
+    "Hyderabad",
+    "Bengaluru",
+    "Chennai",
+    "New Delhi"
+   ],
+   "answer": 0,
+   "explain": "The President of India attended the 2nd convocation of the English and Foreign Languages University situated in Hyderabad.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644",
+   "verified": false,
+   "why": [
+    "Correct, Hyderabad is specifically mentioned as the location of the university.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ad5c25c29d1",
+   "date": "2026-12-21",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Home and Cooperation Minister Amit Shah addressed the Golden Jubilee Mahotsav of Shree Swaminarayan Gurukul located at which place?",
+   "options": [
+    "Memnagar",
+    "Gandhinagar",
+    "Rajkot",
+    "Vadodara"
+   ],
+   "answer": 0,
+   "explain": "Union Home and Cooperation Minister Amit Shah addressed the Golden Jubilee celebrations of Shree Swaminarayan Gurukul, Memnagar via video conferencing.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646",
+   "verified": false,
+   "why": [
+    "Correct, Memnagar is the location of Shree Swaminarayan Gurukul specified in the headline.",
+    "Incorrect, not the location mentioned.",
+    "Incorrect, not the location mentioned.",
+    "Incorrect, not the location mentioned."
+   ]
+  },
+  {
+   "id": "a34fb44cb59",
+   "date": "2026-12-21",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "At which research council was World Meditation Day 2026 celebrated?",
+   "options": [
+    "Central Council for Research in Yoga and Naturopathy",
+    "Morarji Desai National Institute of Yoga",
+    "National Institute of Naturopathy",
+    "Central Council for Research in Ayurvedic Sciences"
+   ],
+   "answer": 0,
+   "explain": "World Meditation Day 2026 was celebrated at the Central Council for Research in Yoga and Naturopathy.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616",
+   "verified": false,
+   "why": [
+    "Correct, specifically named as the council where World Meditation Day 2026 was celebrated.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline.",
+    "Incorrect, not mentioned in the headline."
+   ]
   },
   {
    "id": "d2e5d6cc8da",
@@ -25819,7 +26260,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-21",
- "subjects_on": "2026-12-21",
- "subjects_n": 16
+ "drafted_on": "2026-12-22",
+ "subjects_on": "2026-12-22",
+ "subjects_n": 0
 };
