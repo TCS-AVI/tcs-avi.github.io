@@ -45,5 +45,11 @@
 {"g":"University","n":"AMU","u":"https://www.amu.ac.in/"},
 {"g":"University","n":"Jamia Millia","u":"https://www.jmi.ac.in/"},
 {"g":"University","n":"IGNOU","u":"https://www.ignou.ac.in/"},
-{"g":"University","n":"IGNOU announcements","u":"https://www.ignou.ac.in/announcements/0?nav=6"}
+{"g":"University","n":"IGNOU announcements","u":"https://www.ignou.ac.in/announcements/0?nav=6"},
+{"g":"Central","n":"UGC NET (NTA)","u":"https://ugcnet.nta.nic.in/"},
+{"g":"Central","n":"CSIR NET (NTA)","u":"https://csirnet.nta.nic.in/"},
+{"g":"University","n":"JKSET (Univ. of Kashmir)","u":"https://set.uok.edu.in/"},
+{"g":"Central","n":"NIOS","u":"https://www.nios.ac.in/"},
+{"g":"Forces","n":"Agniveervayu (IAF)","u":"https://agnipathvayu.cdac.in/"},
+{"g":"University","n":"Univ. of Jammu admissions","u":"https://www.jammuuniversity.ac.in/Adm/2026-27"}
 ]}
