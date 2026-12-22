@@ -243,6 +243,122 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a541578b6ce",
+   "date": "2026-12-22",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which authority is the first forum for a consumer complaint regarding deficiency in services where the claim value is up to Rs. 1 crore?",
+   "options": [
+    "District Consumer Disputes Redressal Commission (DCRDC).",
+    "National Consumer Disputes Redressal Commission (NCRDC).",
+    "Consumer Protection Authority of India (CPAI).",
+    "State Consumer Disputes Redressal Commission (SCRDC)."
+   ],
+   "answer": 0,
+   "explain": "For claims up to Rs. 1 crore, the District Consumer Disputes Redressal Commission has jurisdiction as per the Consumer Protection Act, 2019.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a96c711bbbb",
+   "date": "2026-12-22",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following categories of information is exempt from disclosure under Section 8 of the RTI Act?",
+   "options": [
+    "Procedural guidelines for issuing a passport.",
+    "Statistical data on the performance of a government department.",
+    "Minutes of a meeting of a municipal corporation.",
+    "Details of the personal financial assets of a public servant."
+   ],
+   "answer": 3,
+   "explain": "Section 8 exempts personal information that would invade an individual's privacy unless it is required for a larger public interest.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a62f151578c",
+   "date": "2026-12-22",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Protection of Women from Domestic Violence Act, 2005, which relief is NOT available to an aggrieved woman?",
+   "options": [
+    "Maintenance payment to the husband for his livelihood.",
+    "Award of monetary compensation for injury or loss.",
+    "Order granting exclusive possession of the shared household.",
+    "Custody of minor children residing in the household."
+   ],
+   "answer": 0,
+   "explain": "The Act provides relief to the woman; it does not grant maintenance to the husband.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2596da0004",
+   "date": "2026-12-22",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In the per‑unit system, the base voltage on the low‑voltage side of a transformer is related to the base voltage on the high‑voltage side by:",
+   "options": [
+    "Inverse of the turns ratio",
+    "Product of the turns ratio",
+    "Square root of the turns ratio",
+    "Ratio of the turns"
+   ],
+   "answer": 3,
+   "explain": "V_base,LV = V_base,HV × (N_LV / N_HV), i.e., the turns ratio.",
+   "topic": "Machines & power systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3f3539f412",
+   "date": "2026-12-22",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "The undamped natural frequency ωₙ of a series RLC circuit is:",
+   "options": [
+    "1 / (R C)",
+    "1 / √(LC)",
+    "√(R / L)",
+    "R / L"
+   ],
+   "answer": 1,
+   "explain": "For a series RLC, ωₙ = 1/√(LC).",
+   "topic": "Circuits, networks & control systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d1bb9d8fcc0",
    "date": "2026-12-21",
    "subject": "Quant",
@@ -26262,5 +26378,5 @@ window.CA_DATA = {
  "news": [],
  "drafted_on": "2026-12-22",
  "subjects_on": "2026-12-22",
- "subjects_n": 0
+ "subjects_n": 5
 };
