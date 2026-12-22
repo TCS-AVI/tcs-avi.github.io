@@ -1,7 +1,827 @@
 window.CA_DATA = {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dd3794a9c12",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 25 and 10 is:",
+   "options": [
+    "15",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "HCF(25,10) = 5.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d65a83e9048",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A trader buys a fan for Rs 2000 and sells it at a loss of 20%. The selling price (in Rs) is:",
+   "options": [
+    "1760",
+    "1600",
+    "3200",
+    "800"
+   ],
+   "answer": 1,
+   "explain": "SP = 2000 x 80/100 = 1600.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dba313f2651",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The volume of a cylinder with radius 7 cm and height 5 cm (pi = 22/7) is (cu cm):",
+   "options": [
+    "693",
+    "770",
+    "616",
+    "962"
+   ],
+   "answer": 1,
+   "explain": "V = 22/7 x 7^2 x 5 = 770.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2388469cfa",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Mixed",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A fair die is thrown once. The probability of getting a number less than 3 is:",
+   "options": [
+    "1/4",
+    "1/3",
+    "5/6",
+    "1/6"
+   ],
+   "answer": 1,
+   "explain": "Favourable = 2, total = 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d00bb11af31",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 3:4 = 6:x, then x equals:",
+   "options": [
+    "7",
+    "18",
+    "8",
+    "13"
+   ],
+   "answer": 2,
+   "explain": "x = 4 x 6/3 = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dcd1dea5823",
+   "date": "2026-12-23",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 5% simple interest per annum, a sum earns Rs 400 in 4 years. The sum (in Rs) is:",
+   "options": [
+    "2000",
+    "2400",
+    "2500",
+    "1800"
+   ],
+   "answer": 0,
+   "explain": "P = I x 100/(r x t) = 400 x 100/(5 x 4) = 2000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dce9ce71395",
+   "date": "2026-12-23",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Gopal is taller than Shyam. Shyam is taller than Ram. Ram is taller than Mohan. Mohan is taller than Sohan. Who is the shortest?",
+   "options": [
+    "Ram",
+    "Shyam",
+    "Sohan",
+    "Gopal"
+   ],
+   "answer": 2,
+   "explain": "The order is Gopal > Shyam > Ram > Mohan > Sohan, so Sohan is the shortest.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dac535e2bb6",
+   "date": "2026-12-23",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number in the series: 11, 14, 17, 20, 23, ?",
+   "options": [
+    "28",
+    "26",
+    "23",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "Common difference is 3, so next = 23 + 3 = 26.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db674a8af36",
+   "date": "2026-12-23",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man walks 8 km south and then 6 km east. How far is he from the starting point (in km)?",
+   "options": [
+    "12",
+    "10",
+    "13",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Straight-line distance = sqrt(8^2 + 6^2) = 10 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5eca39c4ef",
+   "date": "2026-12-23",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Complete the series: 8, 10, 14, 20, 28, ?",
+   "options": [
+    "39",
+    "38",
+    "37",
+    "44"
+   ],
+   "answer": 1,
+   "explain": "Differences are 2, 4, 6, 8 (rising by 2); next difference 10, so 38.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "acc46e2223c",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8085 microprocessor, the instruction \"MVI A, 0x3C\" requires how many machine cycles?",
+   "options": [
+    "5 machine cycles",
+    "3 machine cycles",
+    "4 machine cycles",
+    "2 machine cycles"
+   ],
+   "answer": 3,
+   "explain": "MVI r, data is a two‑byte instruction and is executed in two machine cycles (M1 and M2).",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a95c53eb99d",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which statement about the sizeof operator in C is true?",
+   "options": [
+    "Can be used only with variables, not type names",
+    "Returns the size of the operand's type in bytes",
+    "Evaluates the operand during program execution",
+    "Gives the number of bits needed to store the operand"
+   ],
+   "answer": 1,
+   "explain": "The sizeof operator yields the size, in bytes, of the type of its operand and is evaluated at compile time.",
+   "topic": "Programming, networks & databases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae71f8b6d6d",
+   "date": "2026-12-23",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard pitch (in mm) of an M6 ISO metric thread?",
+   "options": [
+    "1.0 mm",
+    "1.25 mm",
+    "0.75 mm",
+    "0.5 mm"
+   ],
+   "answer": 0,
+   "explain": "The ISO metric thread M6 has a pitch of 1.0 mm; the designation M6 × 1.0 explicitly states this pitch.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae2eadf9ef5",
+   "date": "2026-12-23",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "For turning mild steel with a high‑speed‑steel (HSS) tool, which cutting speed is normally recommended?",
+   "options": [
+    "120 m/min",
+    "30 m/min",
+    "90 m/min",
+    "60 m/min"
+   ],
+   "answer": 1,
+   "explain": "HSS tools on steel are typically used at cutting speeds of about 30–40 m/min; 30 m/min is the closest standard value.",
+   "topic": "Machining, turning & milling",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac8308cb256",
+   "date": "2026-12-23",
+   "subject": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A simply supported reinforced concrete beam has span 6 m, effective depth 250 mm, width 300 mm, concrete grade M30 and steel grade Fe500. Ignoring shear reinforcement, what is the design shear capacity Vc (in kN) according to IS 456 (Clause 6.5.2)?",
+   "options": [
+    "246 kN",
+    "210 kN",
+    "320 kN",
+    "280 kN"
+   ],
+   "answer": 0,
+   "explain": "Vc = 0.6 √fck · b · d = 0.6 × √30 MPa × 300 mm × 250 mm ≈ 246 kN.",
+   "topic": "Structures & concrete design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6a8b671b84",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the International System of Units (SI), which base unit is used to measure the amount of substance?",
+   "options": [
+    "second – unit of time measurement",
+    "kilogram – mass",
+    "mole – amount of substance",
+    "meter – length"
+   ],
+   "answer": 2,
+   "explain": "The mole (mol) is the SI base unit that quantifies the amount of substance.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abad07ca063",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which law states that at constant temperature the total pressure of a gas mixture equals the sum of the partial pressures of its components?",
+   "options": [
+    "Dalton's law",
+    "Henry's law",
+    "Raoult's law",
+    "Graham's law"
+   ],
+   "answer": 0,
+   "explain": "Dalton's law of partial pressures gives the relationship P_total = Σ P_i for ideal gas mixtures.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2623840eb8",
+   "date": "2026-12-23",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to the National Education Policy (NEP) 2020, universal Early Childhood Care and Education (ECCE) is targeted for children of which age group?",
+   "options": [
+    "6-9 years",
+    "3-6 years",
+    "9-12 years",
+    "0-3 years"
+   ],
+   "answer": 1,
+   "explain": "NEP 2020 emphasizes universal ECCE for all children aged three to six years before they enter formal schooling.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abbb015d7ca",
+   "date": "2026-12-23",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which body is responsible for preparing the National Curriculum Framework (NCF) for school education in India?",
+   "options": [
+    "All India Council for Technical Education (AICTE)",
+    "National Council of Educational Research and Training (NCERT)",
+    "National Institute of Educational Planning and Administration (NIEPA)",
+    "University Grants Commission (UGC)"
+   ],
+   "answer": 1,
+   "explain": "The NCF is drafted by the National Council of Educational Research and Training (NCERT) under the Ministry of Education.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a03dd73c809",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A photon has an energy of 2.5 eV. What is its wavelength in nanometres (nm)? (Use \\(h=6.626\\times10^{-34}\\) J·s, \\(c=3.00\\times10^{8}\\) m/s, \\(1\\,eV=1.602\\times10^{-19}\\) J.)",
+   "options": [
+    "502 nm",
+    "498 nm",
+    "496 nm",
+    "490 nm"
+   ],
+   "answer": 2,
+   "explain": "Convert energy to joules (2.5 eV = 4.005×10⁻¹⁹ J) and apply \\(\\lambda=\\frac{hc}{E}\\) to get \\(\\lambda≈4.96\\times10^{-7}\\) m = 496 nm.",
+   "topic": "Engineering physics & chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a50ca064c2e",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Engineering Mathematics & Science",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A mass‑spring system has a mass of 0.5 kg and a spring constant of 200 N/m. What is its natural frequency in hertz (Hz)?",
+   "options": [
+    "4.00 Hz",
+    "3.18 Hz",
+    "5.00 Hz",
+    "2.50 Hz"
+   ],
+   "answer": 1,
+   "explain": "Natural angular frequency \\(\\omega=\\sqrt{k/m}=\\sqrt{200/0.5}=20\\) rad/s; frequency \\(f=\\omega/(2\\pi)=20/(2\\pi)≈3.18\\) Hz.",
+   "topic": "Applied mechanics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76daffea1c",
+   "date": "2026-12-23",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Which of the following gases is the most potent ozone‑depleting substance?",
+   "options": [
+    "CH4",
+    "HCFC-22",
+    "N2O",
+    "CFC-12"
+   ],
+   "answer": 3,
+   "explain": "CFC‑12 (trichlorofluoromethane) has a very high ozone‑depletion potential, far exceeding that of HCFC‑22, methane or nitrous oxide.",
+   "topic": "Environment",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aed8728f96e",
+   "date": "2026-12-23",
+   "subject": "UPSC: Prelims General Studies",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "What is the primary purpose of India's satellite navigation system, NAVIC?",
+   "options": [
+    "Facilitate deep‑space communication",
+    "Monitor weather patterns",
+    "Provide regional navigation",
+    "Track maritime vessels globally"
+   ],
+   "answer": 2,
+   "explain": "NAVIC (Navigation with Indian Constellation) is designed to offer accurate position, navigation and timing services over the Indian region and its surrounding area.",
+   "topic": "Science & tech",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a993e8a6af1",
+   "date": "2026-12-23",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Consumer Protection Act, 2019, which authority can entertain a complaint for deficiency in services valued up to ₹1 crore?",
+   "options": [
+    "National Consumer Disputes Redressal Commission",
+    "Consumer Forum of India",
+    "District Consumer Disputes Redressal Commission",
+    "State Consumer Disputes Redressal Commission"
+   ],
+   "answer": 2,
+   "explain": "The District Commission has jurisdiction over complaints where the value of goods or services does not exceed ₹1 crore.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1836173e50",
+   "date": "2026-12-23",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Right to Information Act, 2005, which category of information is exempt from disclosure?",
+   "options": [
+    "Details of public officers' salaries",
+    "Annual accounts of a public sector undertaking",
+    "Records of judicial proceedings",
+    "Minutes of municipal council meetings"
+   ],
+   "answer": 2,
+   "explain": "Section 8(1) of the RTI Act exempts any information that would affect the sovereignty, integrity, security or confidentiality of judicial proceedings.",
+   "topic": "Consumer, RTI & cyber laws",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa2abe5025d",
+   "date": "2026-12-23",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "The DPDP Act, 2023 lists certain data as 'sensitive personal data'. Which of the following is NOT included in that list?",
+   "options": [
+    "Email address",
+    "Financial information",
+    "Health records",
+    "Political opinions"
+   ],
+   "answer": 0,
+   "explain": "The Act treats email address as ordinary personal data; sensitive personal data includes health, financial, biometric and political opinions, among others.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a959b2b02c2",
+   "date": "2026-12-23",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In shorthand, which system uses the principle of phonetics and is widely taught in Indian schools?",
+   "options": [
+    "Teeline shorthand",
+    "Stenotype machine",
+    "Gregg shorthand",
+    "Pitman shorthand"
+   ],
+   "answer": 3,
+   "explain": "Pitman shorthand is based on phonetic symbols and has been the predominant system taught in Indian educational institutions.",
+   "topic": "Stenography & Secretarial Practice",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adbd83988af",
+   "date": "2026-12-23",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which fabric is classified as a natural protein fiber?",
+   "options": [
+    "Linen cloth",
+    "Silk fiber",
+    "Polyester filament",
+    "Cotton yarn"
+   ],
+   "answer": 1,
+   "explain": "Silk is produced by silkworms and consists of fibroin protein, making it a natural protein fiber, unlike cotton, linen, or polyester.",
+   "topic": "Fashion, Tailoring & Cosmetology",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a88c986f161",
+   "date": "2026-12-23",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which line type is used to represent hidden edges in a mechanical drawing?",
+   "options": [
+    "Visible solid line",
+    "Dashed line",
+    "Dotted line",
+    "Chain line"
+   ],
+   "answer": 1,
+   "explain": "Dashed lines (short dashes) indicate features that are not directly visible, such as hidden edges.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a42dd864487",
+   "date": "2026-12-23",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard cement‑to‑sand mix ratio for plastering in residential construction?",
+   "options": [
+    "1:6",
+    "1:3",
+    "1:4",
+    "1:5"
+   ],
+   "answer": 2,
+   "explain": "A 1:4 ratio provides a good balance of strength and workability for interior plaster.",
+   "topic": "Mason, Painter & Building Maintenance",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abfe1753e40",
+   "date": "2026-12-23",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For an ideal gas undergoing a reversible isentropic expansion, which relation between pressure and volume is valid?",
+   "options": [
+    "PV = constant (isothermal)",
+    "PV^γ = constant",
+    "P/T = constant (ideal gas)",
+    "V/T = constant (ideal gas)"
+   ],
+   "answer": 1,
+   "explain": "In a reversible adiabatic (isentropic) process for an ideal gas, PV^γ remains constant, where γ = Cp/Cv.",
+   "topic": "Thermodynamics, fluids & heat transfer",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaf02c633a6",
+   "date": "2026-12-23",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A simply supported beam with a central point load experiences maximum bending stress at which location?",
+   "options": [
+    "Quarter‑span section (25% from each support)",
+    "Support ends (at both bearings)",
+    "Mid‑span section",
+    "One‑eighth span from left support"
+   ],
+   "answer": 2,
+   "explain": "The bending moment is greatest at the mid‑span for a central point load, giving the highest bending stress there.",
+   "topic": "Strength of materials & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae3c3c74fb9",
+   "date": "2026-12-23",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "In a code where each alphabet is replaced by the next alphabet (A→B, B→C, …, Z→A), if \"APPLE\" is written as \"BQQMF\", how will \"GRAPE\" be written?",
+   "options": [
+    "HSBQF",
+    "HSBQFZ",
+    "HSBQFQ",
+    "HSBQFA"
+   ],
+   "answer": 0,
+   "explain": "Each letter is shifted one place forward, so G→H, R→S, A→B, P→Q, E→F giving HSBQF.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8e36f2530c",
+   "date": "2026-12-23",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the value of \\(\\dfrac{7!}{5!\\times2!}\\)?",
+   "options": [
+    "120",
+    "20",
+    "24",
+    "21"
+   ],
+   "answer": 3,
+   "explain": "7! = 5040, 5! = 120 and 2! = 2; 5040 ÷ (120×2) = 5040 ÷ 240 = 21.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab9ca0345cf",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a common‑emitter BJT amplifier, the phase shift between the input voltage and the output voltage is approximately",
+   "options": [
+    "approximately 270° (theoretical)",
+    "90°",
+    "180°",
+    "0°"
+   ],
+   "answer": 2,
+   "explain": "A common‑emitter stage inverts the signal, giving an output that is about 180° out of phase with the input.",
+   "topic": "Analog electronics & communication",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4d98d0ab45",
+   "date": "2026-12-23",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the AVR ATmega328P, which register holds the low byte of the 16‑bit Timer/Counter1?",
+   "options": [
+    "TCNT1L",
+    "TCCR1B (control register)",
+    "TCNT1H",
+    "OCR1A"
+   ],
+   "answer": 0,
+   "explain": "TCNT1L stores the least‑significant 8 bits of the 16‑bit Timer/Counter1 value.",
+   "topic": "Embedded systems & control",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d018386b2c5",
    "date": "2026-12-22",
@@ -357,6 +1177,177 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae47349ef6e",
+   "date": "2026-12-22",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "Which dignitary attended the closing ceremony of the Khelo India Youth Games according to a recent announcement?",
+   "options": [
+    "President of India",
+    "Prime Minister of India",
+    "Union Sports Minister",
+    "Vice-President of India"
+   ],
+   "answer": 0,
+   "explain": "According to the news headline, the President of India attended the closing ceremony of the Khelo India Youth Games. No other dignitaries were mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353455",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly mentions that the President of India attended the closing ceremony.",
+    "Incorrect, the headline states the President of India attended.",
+    "Incorrect, the Union Sports Minister is not mentioned.",
+    "Incorrect, the Vice-President is not mentioned."
+   ]
+  },
+  {
+   "id": "a9ba43fbc92",
+   "date": "2026-12-22",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "The Ministry of Social Justice and Empowerment (MoSJE) is strengthening the educational empowerment of which section of society through the SHRESHTA scheme?",
+   "options": [
+    "Scheduled Tribe (ST) students",
+    "Scheduled Caste (SC) students",
+    "Other Backward Class (OBC) students",
+    "Economically Weaker Section (EWS) students"
+   ],
+   "answer": 1,
+   "explain": "The headline clearly mentions that MoSJE is strengthening the educational empowerment of Scheduled Caste (SC) students through the SHRESHTA scheme. Other categories are not stated.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353534",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline specifies Scheduled Caste students, not ST.",
+    "Correct, the headline states educational empowerment of Scheduled Caste (SC) students.",
+    "Incorrect, OBC students are not mentioned in the headline.",
+    "Incorrect, EWS students are not specified."
+   ]
+  },
+  {
+   "id": "a4af29bda4a",
+   "date": "2026-12-22",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "In which city did the Prime Minister participate in the Nari Samman program and launch the 'CM Kamal Yojana'?",
+   "options": [
+    "Lucknow",
+    "Varanasi",
+    "Ayodhya",
+    "New Delhi"
+   ],
+   "answer": 1,
+   "explain": "The headline reports that the Prime Minister attended the Nari Samman program and launched the CM Kamal Yojana in Varanasi. No other locations are mentioned.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353466",
+   "verified": false,
+   "why": [
+    "Incorrect, Lucknow is not mentioned in the headline.",
+    "Correct, Varanasi is explicitly mentioned as the venue.",
+    "Incorrect, Ayodhya is not mentioned in the headline.",
+    "Incorrect, New Delhi is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a8c598d495e",
+   "date": "2026-12-22",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Who conducted the monthly review of the Indian Council of Agricultural Research (ICAR) in Delhi?",
+   "options": [
+    "Union Agriculture Minister Shivraj Singh Chouhan",
+    "Prime Minister Narendra Modi",
+    "Culture Secretary Vivek Aggarwal",
+    "President of India"
+   ],
+   "answer": 0,
+   "explain": "Union Agriculture Minister Shri Shivraj Singh Chouhan conducted the monthly review of the Indian Council of Agricultural Research in Delhi according to the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353340",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly names Union Agriculture Minister Shivraj Singh Chouhan.",
+    "Incorrect, the Prime Minister is not mentioned for this event.",
+    "Incorrect, Vivek Aggarwal is the Culture Secretary mentioned in another headline.",
+    "Incorrect, the President is not mentioned for this review."
+   ]
+  },
+  {
+   "id": "a6ccb6b003b",
+   "date": "2026-12-22",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "According to a recent release, advanced manufacturing techniques will help enhance the energy density and storage capacity of which type of batteries?",
+   "options": [
+    "Lead-acid batteries",
+    "Nickel-cadmium batteries",
+    "Lithium-ion batteries",
+    "Sodium-ion batteries"
+   ],
+   "answer": 2,
+   "explain": "The headline states that advanced manufacturing technology will help enhance the energy density and storage capacity of lithium-ion batteries. Other battery types are not mentioned.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353441",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline specifies lithium-ion batteries.",
+    "Incorrect, nickel-cadmium batteries are not stated.",
+    "Correct, lithium-ion batteries are specifically mentioned in the headline.",
+    "Incorrect, sodium-ion batteries are not mentioned."
+   ]
+  },
+  {
+   "id": "aa409bdba7a",
+   "date": "2026-12-22",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "Which regulatory authority approved the proposed acquisition of shareholding in SK Finance Limited by Neo Secondaries Fund?",
+   "options": [
+    "Reserve Bank of India (RBI)",
+    "Securities and Exchange Board of India (SEBI)",
+    "Competition Commission of India (CCI)",
+    "Insolvency and Bankruptcy Board of India (IBBI)"
+   ],
+   "answer": 2,
+   "explain": "The Competition Commission of India (CCI / भारतीय प्रतिस्पर्धा आयोग) approved the acquisition of a stake in SK Finance Limited by Neo Secondaries Fund. No other regulator is mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353406",
+   "verified": false,
+   "why": [
+    "Incorrect, RBI is not mentioned in the headline.",
+    "Incorrect, SEBI is not mentioned in the headline.",
+    "Correct, Competition Commission of India is stated in the headline.",
+    "Incorrect, IBBI is not mentioned in the headline."
+   ]
   },
   {
    "id": "d1bb9d8fcc0",
@@ -26376,7 +27367,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-22",
- "subjects_on": "2026-12-22",
- "subjects_n": 5
+ "drafted_on": "2026-12-23",
+ "subjects_on": "2026-12-23",
+ "subjects_n": 26
 };

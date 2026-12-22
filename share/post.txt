@@ -1,29 +1,29 @@
-📚 *Daily Quiz | 22 Dec 2026*
+📚 *Daily Quiz | 23 Dec 2026*
 The Computer Services
 
-*1. Pampore in Jammu & Kashmir is best known for the cultivation of which crop?*
-A) Apple
-B) Walnut
-C) Saffron
-D) Almond
-
-*2. The Reserve Bank of India began operations in which year?*
-A) 1925
-B) 1935
-C) 1947
-D) 1949
-
-*3. Rashtriya Ekta Diwas (31 October) marks the birth anniversary of which leader?*
+*1. Rashtriya Ekta Diwas (31 October) marks the birth anniversary of which leader?*
 A) Jawaharlal Nehru
 B) Sardar Vallabhbhai Patel
 C) Subhas Chandra Bose
 D) Lal Bahadur Shastri
 
-*4. The LCM of 12 and 14 is:*
-A) 168
-B) 84
-C) 105
-D) 126
+*2. The roots of x^2 - 15x + 54 = 0 are:*
+A) 9 and 6
+B) 10 and 6
+C) 9 and 7
+D) -9 and -6
+
+*3. The Reserve Bank of India began operations in which year?*
+A) 1925
+B) 1935
+C) 1947
+D) 1949
+
+*4. Which river flows through the city of Srinagar?*
+A) Chenab
+B) Tawi
+C) Ravi
+D) Jhelum
 
 Reply with your answers. Answers below 👇
 .
@@ -32,7 +32,7 @@ Reply with your answers. Answers below 👇
 .
 .
 
-✅ *Answers:* 1-C, 2-B, 3-B, 4-B
+✅ *Answers:* 1-B, 2-A, 3-B, 4-D
 
 📢 *Exam updates*
 • JKSSB Sub-Inspector exam scheduled for 29 Nov 2026
