@@ -1,7 +1,435 @@
 window.CA_DATA = {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dff07af045d",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of the first 10 terms of the AP 1, 4, 7, ... is:",
+   "options": [
+    "116",
+    "145",
+    "174",
+    "160"
+   ],
+   "answer": 1,
+   "explain": "S = n/2 [2a + (n-1)d] = 145.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d77c7b4a071",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 9 and 12 is:",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "HCF(9,12) = 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d795e5197ee",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 5 numbers is 24. If one number, 39, is removed, the average of the remaining numbers is:",
+   "options": [
+    "25",
+    "20.25",
+    "24",
+    "22.25"
+   ],
+   "answer": 1,
+   "explain": "Sum = 120; remaining sum = 81; average = 20.25.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3e334cda59",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 6x + 13 = 127, the value of x is:",
+   "options": [
+    "21",
+    "19",
+    "18",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "x = (127 - 13)/6 = 19.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "df1957384e0",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two bells ring every 4 minutes and every 6 minutes. If they ring together now, they will ring together again after (minutes):",
+   "options": [
+    "12",
+    "14",
+    "13",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "LCM(4,6) = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4cdd69078a",
+   "date": "2026-12-24",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two angles of a triangle are 41 degrees and 42 degrees. The third angle is:",
+   "options": [
+    "107 degrees",
+    "87 degrees",
+    "117 degrees",
+    "97 degrees"
+   ],
+   "answer": 3,
+   "explain": "180 - 41 - 42 = 97.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc3f4437fb0",
+   "date": "2026-12-24",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Anita says, 'Rakesh is my mother's brother's son.' How is Rakesh related to Anita?",
+   "options": [
+    "Nephew",
+    "Cousin",
+    "Uncle",
+    "Brother"
+   ],
+   "answer": 1,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de329c25cd8",
+   "date": "2026-12-24",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 96, 32, 29, 24",
+   "options": [
+    "24",
+    "32",
+    "29",
+    "96"
+   ],
+   "answer": 2,
+   "explain": "Three numbers are multiples of 8; 29 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1f3542637b",
+   "date": "2026-12-24",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: Green, Blue, Table, Red",
+   "options": [
+    "Table",
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "answer": 0,
+   "explain": "Table is not a colour.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0e4374b454",
+   "date": "2026-12-24",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a certain code, each letter is moved 3 place(s) forward. How is OFFICE written in that code?",
+   "options": [
+    "SJJMGI",
+    "TKKNHJ",
+    "QHHKEG",
+    "RIILFH"
+   ],
+   "answer": 3,
+   "explain": "Move every letter 3 step(s) ahead: O F F I C E gives R I I L F H.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a7c394eaecb",
+   "date": "2026-12-24",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "In volleyball, what is the minimum height of the net for men's competition?",
+   "options": [
+    "2.24 metres",
+    "2.30 metres",
+    "2.50 metres",
+    "2.43 metres"
+   ],
+   "answer": 3,
+   "explain": "The FIVB sets the men's indoor net height at 2.43 m; women's net is 2.24 m.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae28569b0f9",
+   "date": "2026-12-24",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which Indian athlete won the first individual Olympic gold medal for India?",
+   "options": [
+    "Neeraj Chopra",
+    "Abhinav Bindra",
+    "Karnam Malleswari",
+    "Leander Paes"
+   ],
+   "answer": 1,
+   "explain": "Abhinav Bindra secured gold in the 10 m air rifle at the 2008 Beijing Games, India's first solo Olympic gold.",
+   "topic": "Olympics, awards & sports GK",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3e2f217fc7",
+   "date": "2026-12-24",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "In cricket, how many runs are awarded for a boundary hit that touches the ground before crossing the rope?",
+   "options": [
+    "Six runs",
+    "Four runs",
+    "Two runs",
+    "Five runs"
+   ],
+   "answer": 1,
+   "explain": "A ball that bounces before crossing the boundary scores four runs; a clean hit over the rope scores six.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9e8fbd6a33",
+   "date": "2026-12-24",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Sakshya Adhiniyam 2023, which section specifically deals with the admissibility of expert opinion evidence?",
+   "options": [
+    "Section 55",
+    "Section 30",
+    "Section 70",
+    "Section 45"
+   ],
+   "answer": 3,
+   "explain": "Section 45 of the BSA provides that expert opinion is admissible when it is based on specialized knowledge relevant to the facts of the case.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a92ec6a937e",
+   "date": "2026-12-24",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Bharatiya Nagarik Suraksha Sanhita 2023, an \"unlawful assembly\" is defined in which section?",
+   "options": [
+    "Section 160",
+    "Section 150",
+    "Section 141",
+    "Section 170"
+   ],
+   "answer": 2,
+   "explain": "Section 141 defines an unlawful assembly as a group of five or more persons with a common object to commit an offence or to disrupt public peace.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae82bc952b5",
+   "date": "2026-12-24",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In criminal trials, the burden of proving the defence of insanity rests on which party?",
+   "options": [
+    "The prosecution",
+    "The investigating officer",
+    "The accused",
+    "The judge"
+   ],
+   "answer": 2,
+   "explain": "The accused must establish the defence of insanity on a balance of probabilities; the prosecution is not required to disprove it.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9cb6a89b02",
+   "date": "2026-12-24",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "The -3 dB cutoff frequency of a simple RC low‑pass filter with R = 2 kΩ and C = 0.1 µF is closest to:",
+   "options": [
+    "800 Hz",
+    "500 Hz",
+    "250 Hz",
+    "1 kHz"
+   ],
+   "answer": 0,
+   "explain": "f_c = 1/(2πRC) = 1/(2π·2000·0.1×10⁻⁶) ≈ 796 Hz, which rounds to 800 Hz.",
+   "topic": "Analog electronics & communication",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad401b9ac05",
+   "date": "2026-12-24",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In frequency modulation, if the peak frequency deviation is 75 kHz and the modulating signal frequency is 15 kHz, the modulation index is:",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "Modulation index β = Δf / f_m = 75 kHz / 15 kHz = 5.",
+   "topic": "Analog electronics & communication",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "dd3794a9c12",
    "date": "2026-12-23",
@@ -821,6 +1249,173 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afc2684fc4f",
+   "date": "2026-12-23",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Under the 'PM Surya Ghar: Muft Bijli Yojana', what milestone of beneficiary households has recently been achieved according to official reports?",
+   "options": [
+    "50 lakh beneficiary households",
+    "75 lakh beneficiary households",
+    "1 crore beneficiary households",
+    "25 lakh beneficiary households"
+   ],
+   "answer": 1,
+   "explain": "The PM Surya Ghar: Muft Bijli Yojana has reached the target milestone of 75 lakh beneficiary households. This achievement highlights the rapid rollout of the scheme across households.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354183",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifies 75 lakh.",
+    "Correct; the headline states that 75 lakh beneficiary households target was achieved.",
+    "Incorrect; the milestone achieved is 75 lakh, not 1 crore.",
+    "Incorrect; 25 lakh is not the figure mentioned."
+   ]
+  },
+  {
+   "id": "aeb56eb910c",
+   "date": "2026-12-23",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Railways",
+    "Banking"
+   ],
+   "q": "Who among the following has recently taken over as the Chief of Staff of the Western Naval Command?",
+   "options": [
+    "Vice Admiral Anil Jaggi",
+    "Vice Admiral Dinesh Tripathi",
+    "Vice Admiral Suraj Berry",
+    "Vice Admiral Sanjay Singh"
+   ],
+   "answer": 0,
+   "explain": "Vice Admiral Anil Jaggi has assumed the office of Chief of Staff of the Western Naval Command. This official appointment was announced via a government release.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
+   "verified": false,
+   "why": [
+    "Correct; Vice Admiral Anil Jaggi has taken over as Chief of Staff of Western Naval Command.",
+    "Incorrect; not mentioned in the headline.",
+    "Incorrect; not mentioned in the headline.",
+    "Incorrect; not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aab3ad7e53d",
+   "date": "2026-12-23",
+   "subject": "J&K: General Awareness",
+   "exams": [
+    "JKSSB",
+    "JKPSC",
+    "SSC"
+   ],
+   "q": "Union Minister Shivraj Singh Chouhan announced that the Central Government will work in mission mode to give fresh impetus to agriculture, horticulture, and rural development in which region?",
+   "options": [
+    "Jammu and Kashmir",
+    "Ladakh",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": 1,
+   "explain": "Union Minister Shivraj Singh Chouhan stated that the Central Government will work in mission mode for Ladakh. The focus will be on accelerating agriculture, horticulture, and rural development.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354068",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline specifically mentions Ladakh.",
+    "Correct; the Central Government will work in mission mode for agriculture, horticulture, and rural development in Ladakh.",
+    "Incorrect; Himachal Pradesh is not mentioned.",
+    "Incorrect; Uttarakhand is not mentioned."
+   ]
+  },
+  {
+   "id": "acc893dbd9d",
+   "date": "2026-12-23",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "According to the official announcement, the enumeration of disability is scheduled to be carried out in which upcoming census?",
+   "options": [
+    "Census 2025",
+    "Census 2026",
+    "Census 2027",
+    "Census 2031"
+   ],
+   "answer": 2,
+   "explain": "The official headline confirms the enumeration of disability in Census 2027. It ensures the inclusion of disability data in this upcoming national census exercise.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354308",
+   "verified": false,
+   "why": [
+    "Incorrect; the headline mentions Census 2027.",
+    "Incorrect; Census 2026 is not mentioned.",
+    "Correct; the headline explicitly references Census 2027 for disability enumeration.",
+    "Incorrect; Census 2031 is not mentioned."
+   ]
+  },
+  {
+   "id": "abf9399e4f9",
+   "date": "2026-12-23",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "The 'Silk Fab State Handloom Expo' was organized in which of the following cities?",
+   "options": [
+    "Jaipur",
+    "Varanasi",
+    "Lucknow",
+    "Surat"
+   ],
+   "answer": 0,
+   "explain": "The Silk Fab State Handloom Expo was held in Jaipur. This event showcases state handloom products in the city.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354175",
+   "verified": false,
+   "why": [
+    "Correct; the headline specifies Silk Fab State Handloom Expo in Jaipur.",
+    "Incorrect; Varanasi is not mentioned.",
+    "Incorrect; Lucknow is not mentioned.",
+    "Incorrect; Surat is not mentioned."
+   ]
+  },
+  {
+   "id": "abe78ebffe8",
+   "date": "2026-12-23",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "The Central Government has undertaken measures regarding the implementation of which Disaster Management Amendment Act?",
+   "options": [
+    "Disaster Management (Amendment) Act, 2022",
+    "Disaster Management (Amendment) Act, 2023",
+    "Disaster Management (Amendment) Act, 2024",
+    "Disaster Management (Amendment) Act, 2025"
+   ],
+   "answer": 3,
+   "explain": "The headline reports the implementation of the Disaster Management (Amendment) Act, 2025. It indicates recent progress towards putting the 2025 amended act into force.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354260",
+   "verified": false,
+   "why": [
+    "Incorrect; year 2022 is not specified.",
+    "Incorrect; year 2023 is not specified.",
+    "Incorrect; year 2024 is not specified.",
+    "Correct; the headline specifically cites the Disaster Management (Amendment) Act, 2025."
+   ]
   },
   {
    "id": "d018386b2c5",
@@ -27367,7 +27962,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-23",
- "subjects_on": "2026-12-23",
- "subjects_n": 26
+ "drafted_on": "2026-12-24",
+ "subjects_on": "2026-12-24",
+ "subjects_n": 8
 };
