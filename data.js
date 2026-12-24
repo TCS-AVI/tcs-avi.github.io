@@ -1,7 +1,291 @@
 window.CA_DATA = {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d734e6eb52b",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The price of a book rises from Rs 80 by 15%. What is the new price (in Rs)?",
+   "options": [
+    "92",
+    "83",
+    "74",
+    "46"
+   ],
+   "answer": 0,
+   "explain": "New price = 80 x (100+15)/100 = 92.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6738c8aabd",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The population of a town is 50000. If it increases by 5% in a year, the population after one year will be:",
+   "options": [
+    "47250",
+    "52500",
+    "105000",
+    "26250"
+   ],
+   "answer": 1,
+   "explain": "50000 x 105/100 = 52500.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da8a2363bb0",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 14 cm and height 11 cm is (sq cm):",
+   "options": [
+    "77",
+    "38.5",
+    "154",
+    "115.5"
+   ],
+   "answer": 0,
+   "explain": "Area = 1/2 x 14 x 11 = 77.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1fc0de49c1",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 12 years old and his father is 32 years old. After 4 years, the sum of their ages will be:",
+   "options": [
+    "52",
+    "44",
+    "56",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "(12+4) + (32+4) = 52.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d1cef215089",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 4/9 or 5/3?",
+   "options": [
+    "5/3",
+    "Cannot be determined",
+    "Both are equal",
+    "4/9"
+   ],
+   "answer": 0,
+   "explain": "4/9 = 0.444, 5/3 = 1.667.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d15e2bd6550",
+   "date": "2026-12-25",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 6x + 9 = 57, the value of x is:",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "x = (57 - 9)/6 = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3c0bd3824e",
+   "date": "2026-12-25",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A student ranks 13th from the top in a class of 23. What is his rank from the bottom?",
+   "options": [
+    "11th",
+    "12th",
+    "10th",
+    "13th"
+   ],
+   "answer": 0,
+   "explain": "Rank from bottom = 23 - 13 + 1 = 11.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da8c3404bdf",
+   "date": "2026-12-25",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: Mumbai, Ganga, Delhi, Kolkata",
+   "options": [
+    "Mumbai",
+    "Delhi",
+    "Ganga",
+    "Kolkata"
+   ],
+   "answer": 2,
+   "explain": "Ganga is a river; the rest are cities.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da84f9b3153",
+   "date": "2026-12-25",
+   "subject": "Reasoning",
+   "topic": "Direction Sense",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Rohit walks 5 km towards the east and then 3 km towards the west. How far is he from the starting point (in km)?",
+   "options": [
+    "3",
+    "8",
+    "2",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "East and west cancel out: |5 - 3| = 2 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4fdd752576",
+   "date": "2026-12-25",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd number out: 8, 6, 4, 3",
+   "options": [
+    "8",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "3 is odd; the others are even.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a87441f9324",
+   "date": "2026-12-25",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A steel plate 2 m × 1.5 m with a thickness of 10 mm has a circular hole of diameter 200 mm drilled at its centre. Using steel density 7850 kg/m³, what is the weight of the remaining plate (nearest kilogram)?",
+   "options": [
+    "240 kg",
+    "233 kg",
+    "230 kg",
+    "235 kg"
+   ],
+   "answer": 1,
+   "explain": "Total volume = 2 × 1.5 × 0.01 = 0.03 m³. Hole volume = π·(0.1)²·0.01 ≈ 0.000314 m³. Remaining volume = 0.029686 m³. Weight = 0.029686 × 7850 ≈ 233 kg.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab51b80c23e",
+   "date": "2026-12-25",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A room measures 5 m × 4 m × 3 m. Only the four walls are to be painted with two coats, and one litre of paint covers 10 m². How many litres of paint are required (rounded up to the nearest litre)?",
+   "options": [
+    "11 L",
+    "10 L",
+    "12 L",
+    "13 L"
+   ],
+   "answer": 0,
+   "explain": "Wall area = perimeter × height = 2(5+4) × 3 = 54 m². Two coats need 108 m². Paint required = 108/10 = 10.8 L → 11 L.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "dff07af045d",
    "date": "2026-12-24",
@@ -429,6 +713,152 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac1b8e5ba57",
+   "date": "2026-12-24",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Where did Union Home and Cooperation Minister Shri Amit Shah perform the 'Bhoomi Pujan' for India's first Telecom Manufacturing Zone (TMZ)?",
+   "options": [
+    "Gwalior, Madhya Pradesh",
+    "Bhopal, Madhya Pradesh",
+    "Surat, Gujarat",
+    "Varanasi, Uttar Pradesh"
+   ],
+   "answer": 0,
+   "explain": "Union Home and Cooperation Minister Shri Amit Shah performed the Bhoomi Pujan for the country's first Telecom Manufacturing Zone (TMZ). The event took place in Gwalior, Madhya Pradesh.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354891",
+   "verified": false,
+   "why": [
+    "Correct, as the Bhoomi Pujan for the first Telecom Manufacturing Zone (TMZ) took place in Gwalior, Madhya Pradesh.",
+    "Incorrect, Gwalior is the location mentioned in the headline.",
+    "Incorrect, the headline specifically names Gwalior in Madhya Pradesh.",
+    "Incorrect, the event was held in Gwalior, Madhya Pradesh."
+   ]
+  },
+  {
+   "id": "ac4260858ef",
+   "date": "2026-12-24",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the recent event celebrating the PESA Act:\n1. The event marked the completion of 30 years of the PESA Act.\n2. A commemorative postage stamp was released and the PESA App was launched at the event.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The celebration marked the completion of 30 years of the PESA Act. Both a commemorative postage stamp was released and the PESA App was launched during the event.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct as per the headline.",
+    "Incorrect, statement 1 is also correct as per the headline.",
+    "Correct, both statement 1 and statement 2 are accurate based on the headline.",
+    "Incorrect, both statements accurately reflect facts stated in the headline."
+   ]
+  },
+  {
+   "id": "a47198c5737",
+   "date": "2026-12-24",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "Which Indian state has advanced sustainable road infrastructure through a tripartite agreement on ECOFIX® technology?",
+   "options": [
+    "Gujarat",
+    "Rajasthan",
+    "Maharashtra",
+    "Punjab"
+   ],
+   "answer": 0,
+   "explain": "Gujarat has advanced sustainable road infrastructure through a tripartite agreement. This initiative utilizes ECOFIX® technology.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354972",
+   "verified": false,
+   "why": [
+    "Correct, Gujarat signed a tripartite agreement on ECOFIX® technology for sustainable road infrastructure.",
+    "Incorrect, the state specified in the headline is Gujarat.",
+    "Incorrect, Gujarat is the state mentioned in the headline.",
+    "Incorrect, the headline specifies Gujarat."
+   ]
+  },
+  {
+   "id": "a27c3f190ea",
+   "date": "2026-12-24",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "Universities & Entrances"
+   ],
+   "q": "In which city was the First World Girmitiya Games launched?",
+   "options": [
+    "Kolkata",
+    "Cuttack",
+    "Ranchi",
+    "Patna"
+   ],
+   "answer": 0,
+   "explain": "The launch of the First World Girmitiya Games took place in Kolkata. It was highlighted as a major effort to bring Indian heritage to the forefront.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355014",
+   "verified": false,
+   "why": [
+    "Correct, the First World Girmitiya Games were launched in Kolkata.",
+    "Incorrect, the headline states Kolkata as the host city.",
+    "Incorrect, the headline specifies Kolkata.",
+    "Incorrect, Kolkata is the venue mentioned in the headline."
+   ]
+  },
+  {
+   "id": "aeb3d668ee2",
+   "date": "2026-12-24",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which regulatory body released the findings of the 'Independent Drive Test' (IDT) conducted in Tirupati city and surrounding areas?",
+   "options": [
+    "TRAI",
+    "SEBI",
+    "IRDAI",
+    "CCI"
+   ],
+   "answer": 0,
+   "explain": "TRAI released the findings of the 'Independent Drive Test' (IDT). The test was conducted in Tirupati city and surrounding areas.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355001",
+   "verified": false,
+   "why": [
+    "Correct, TRAI released the findings of the Independent Drive Test.",
+    "Incorrect, the headline specifically mentions TRAI.",
+    "Incorrect, TRAI is the agency mentioned in the headline.",
+    "Incorrect, TRAI released these findings according to the headline."
+   ]
   },
   {
    "id": "dd3794a9c12",
@@ -27962,7 +28392,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-24",
- "subjects_on": "2026-12-24",
- "subjects_n": 8
+ "drafted_on": "2026-12-25",
+ "subjects_on": "2026-12-25",
+ "subjects_n": 2
 };
