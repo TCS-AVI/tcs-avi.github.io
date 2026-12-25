@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d147715053c",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The total surface area of a cube of side 7 cm is (sq cm):",
+   "options": [
+    "343",
+    "42",
+    "294",
+    "196"
+   ],
+   "answer": 2,
+   "explain": "TSA = 6a^2 = 294.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d441cda7da8",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 72 and 84 is:",
+   "options": [
+    "11",
+    "7",
+    "12",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "HCF(72,84) = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d15466b53cc",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The price of a book rises from Rs 200 by 15%. What is the new price (in Rs)?",
+   "options": [
+    "253",
+    "230",
+    "115",
+    "184"
+   ],
+   "answer": 1,
+   "explain": "New price = 200 x (100+15)/100 = 230.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d57f556b891",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 523 is divided by 13?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "523 = 13 x 40 + 3.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dbc9210f32d",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 12 cm and height 13 cm is (sq cm):",
+   "options": [
+    "70.2",
+    "93.6",
+    "78",
+    "156"
+   ],
+   "answer": 2,
+   "explain": "Area = 1/2 x 12 x 13 = 78.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d802749db8e",
+   "date": "2026-12-26",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The number of factors of 392 is:",
+   "options": [
+    "13",
+    "11",
+    "14",
+    "12"
+   ],
+   "answer": 3,
+   "explain": "392 = 2^3 x 7^2; factors = (3+1)(2+1) = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d92e045f387",
+   "date": "2026-12-26",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the missing number: 4, 12, 36, 108, 324, ?",
+   "options": [
+    "984",
+    "975",
+    "972",
+    "966"
+   ],
+   "answer": 2,
+   "explain": "Each term is multiplied by 3: 324 x 3 = 972.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d27f20817d8",
+   "date": "2026-12-26",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: 45, 27, 33, 90",
+   "options": [
+    "27",
+    "90",
+    "45",
+    "33"
+   ],
+   "answer": 3,
+   "explain": "Three numbers are multiples of 9; 33 is not.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de7ce934b6e",
+   "date": "2026-12-26",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 27, Mohit is 9th from the top and Sam is 5th from the bottom. How many students are between them?",
+   "options": [
+    "13",
+    "14",
+    "15",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "Between = 27 - (9 + 5) = 13.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db7cfec819f",
+   "date": "2026-12-26",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which number does not belong to the group: 36, 49, 81, 47",
+   "options": [
+    "36",
+    "47",
+    "81",
+    "49"
+   ],
+   "answer": 1,
+   "explain": "47 is not a perfect square; the others are.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d734e6eb52b",
    "date": "2026-12-25",
@@ -285,6 +525,205 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a308004a985",
+   "date": "2026-12-25",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which Indian Standard has been introduced by the Bureau of Indian Standards (BIS) for plastic feeding and drinking utensil products used by children?",
+   "options": [
+    "IS 20326:2026",
+    "IS 10000:2025",
+    "IS 2024:2026",
+    "IS 15000:2026"
+   ],
+   "answer": 0,
+   "explain": "The Bureau of Indian Standards (BIS) has introduced the Indian Standard IS 20326:2026. This standard specifically applies to plastic feeding and drinking utensil products intended for children.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355394",
+   "verified": false,
+   "why": [
+    "Correct, BIS introduced IS 20326:2026 for plastic feeding and drinking utensils for children.",
+    "Incorrect, this standard is not mentioned in the headline.",
+    "Incorrect, this standard is not mentioned in the headline.",
+    "Incorrect, this standard is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a852866dafa",
+   "date": "2026-12-25",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "On the birth anniversary of former Prime Minister Atal Bihari Vajpayee, Union Minister Shivraj Singh Chauhan approved rural roads worth ₹401 crore and 43 bridges for which state?",
+   "options": [
+    "Telangana",
+    "Madhya Pradesh",
+    "Assam",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "explain": "Union Minister Shivraj Singh Chauhan handed over the approval of ₹401 crore rural roads and 43 bridges to Telangana. This announcement was made on the birth anniversary of Atal Bihari Vajpayee.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355309",
+   "verified": false,
+   "why": [
+    "Correct, Telangana was granted the approval of ₹401 crore rural roads and 43 bridges.",
+    "Incorrect, Madhya Pradesh is not the recipient state mentioned in this headline.",
+    "Incorrect, Assam is not the state mentioned for this grant.",
+    "Incorrect, Karnataka is not mentioned in this headline."
+   ]
+  },
+  {
+   "id": "aec13da66b2",
+   "date": "2026-12-25",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "At the Pinchi Parivartan ceremony in Bengaluru, the Vice President highlighted which principles of Jainism as the path to world peace?",
+   "options": [
+    "Ahimsa and Anekantavada",
+    "Satyagraha and Sarvodaya",
+    "Karma and Moksha",
+    "Nirvana and Dharma"
+   ],
+   "answer": 0,
+   "explain": "The Vice President attended the Pinchi Parivartan ceremony in Bengaluru. During the event, he underlined Jainism's principles of Ahimsa and Anekantavada as the path to world peace.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355331",
+   "verified": false,
+   "why": [
+    "Correct, Ahimsa and Anekantavada were highlighted as the path to world peace.",
+    "Incorrect, these principles were not mentioned in the headline.",
+    "Incorrect, these terms were not mentioned in the headline.",
+    "Incorrect, these terms were not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a64f173c291",
+   "date": "2026-12-25",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "The Centre for Trade and Investment Law and Chanakya National Law University organized the first 'India-Peru Joint WTO Chair Program Academic Research Conference' focusing on which topic?",
+   "options": [
+    "Gender and International Trade",
+    "Digital Currency and Governance",
+    "Cross-border Intellectual Property",
+    "Agricultural Tariffs and Subsidies"
+   ],
+   "answer": 0,
+   "explain": "The Centre for Trade and Investment Law and Chanakya National Law University organized the first 'India-Peru Joint WTO Chair Program Academic Research Conference'. The conference was focused on Gender and International Trade.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355277",
+   "verified": false,
+   "why": [
+    "Correct, the conference was organized on Gender and International Trade.",
+    "Incorrect, this topic is not stated in the headline.",
+    "Incorrect, this topic is not stated in the headline.",
+    "Incorrect, this topic is not stated in the headline."
+   ]
+  },
+  {
+   "id": "aecdf5fdc58",
+   "date": "2026-12-25",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Which organization recently conducted successful deep-sea trials of a High Endurance Autonomous Underwater Vehicle?",
+   "options": [
+    "Defence Research and Development Organisation",
+    "Indian Navy",
+    "Hindustan Aeronautics Limited",
+    "Indian Coast Guard"
+   ],
+   "answer": 0,
+   "explain": "The Defence Research and Development Organisation (DRDO) successfully conducted deep-sea trials. The trials were performed for a High Endurance Autonomous Underwater Vehicle.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222",
+   "verified": false,
+   "why": [
+    "Correct, DRDO conducted the deep-sea trials.",
+    "Incorrect, Indian Navy is not named in the headline.",
+    "Incorrect, HAL is not named in the headline.",
+    "Incorrect, Indian Coast Guard is not named in the headline."
+   ]
+  },
+  {
+   "id": "a379ecfdab6",
+   "date": "2026-12-25",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which Union Ministry will celebrate 'Veer Baal Diwas' at the national level and confer the 'Pradhan Mantri Rashtriya Bal Puraskar'?",
+   "options": [
+    "Ministry of Women and Child Development",
+    "Ministry of Home Affairs",
+    "Ministry of Culture",
+    "Ministry of Education"
+   ],
+   "answer": 0,
+   "explain": "The Ministry of Women and Child Development will celebrate 'Veer Baal Diwas' at the national level. The ministry will also confer the 'Pradhan Mantri Rashtriya Bal Puraskar'.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355238",
+   "verified": false,
+   "why": [
+    "Correct, Ministry of Women and Child Development is conducting the national-level celebrations and conferring the awards.",
+    "Incorrect, Ministry of Home Affairs is not mentioned in the headline.",
+    "Incorrect, Ministry of Culture is not mentioned in the headline.",
+    "Incorrect, Ministry of Education is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "abe61b63e60",
+   "date": "2026-12-25",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC",
+    "Railways"
+   ],
+   "q": "The Prime Minister will chair the 6th National Conference of Chief Secretaries on 26-27 December in which city?",
+   "options": [
+    "Delhi",
+    "Bhopal",
+    "Bengaluru",
+    "Neemuch"
+   ],
+   "answer": 0,
+   "explain": "The Prime Minister will chair the 6th National Conference of Chief Secretaries. The conference is scheduled to take place on 26-27 December in Delhi.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355221",
+   "verified": false,
+   "why": [
+    "Correct, the conference will be held in Delhi.",
+    "Incorrect, Bhopal was mentioned for the SSB event.",
+    "Incorrect, Bengaluru was mentioned for other summits/events.",
+    "Incorrect, Neemuch was mentioned for the statue unveiling."
+   ]
   },
   {
    "id": "dff07af045d",
@@ -28392,7 +28831,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-25",
- "subjects_on": "2026-12-25",
- "subjects_n": 2
+ "drafted_on": "2026-12-26",
+ "subjects_on": "2026-12-26",
+ "subjects_n": 0
 };
