@@ -1,7 +1,555 @@
 window.CA_DATA = {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d8835cfd0bc",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The LCM of 15 and 18 is:",
+   "options": [
+    "180",
+    "90",
+    "99",
+    "72"
+   ],
+   "answer": 1,
+   "explain": "LCM = 15 x 18/HCF = 90.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6c891fccad",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "What is the remainder when 157 is divided by 13?",
+   "options": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "157 = 13 x 12 + 1.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3d18ce8f2c",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 38, 14, 30, 39, 18 is:",
+   "options": [
+    "14",
+    "30",
+    "18",
+    "38"
+   ],
+   "answer": 1,
+   "explain": "Sorted: 14, 18, 30, 38, 39; middle = 30.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "de04bad1e2f",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two trains of total length 300 m run in opposite directions at 80 km/h and 40 km/h. The time they take to cross each other is (in seconds):",
+   "options": [
+    "10",
+    "14",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "Relative speed = 120 km/h = 33.33 m/s; time = 300/33.33 = 9 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6283ad81a3",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The compound interest on Rs 20000 at 10% per annum for 2 years (compounded yearly) is (in Rs):",
+   "options": [
+    "8400",
+    "4200",
+    "4620",
+    "5040"
+   ],
+   "answer": 1,
+   "explain": "A = 20000(1+10/100)^2 = 24200; CI = 4200.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd9607cdfc7",
+   "date": "2026-12-27",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 16 years old and his father is 42 years old. After 8 years, the sum of their ages will be:",
+   "options": [
+    "66",
+    "58",
+    "82",
+    "74"
+   ],
+   "answer": 3,
+   "explain": "(16+8) + (42+8) = 74.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db063dda617",
+   "date": "2026-12-27",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A family has a father, a mother, 4 sons and 2 daughter(s). How many people are in the family?",
+   "options": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "2 parents + 4 sons + 2 daughter(s) = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "daca50edec8",
+   "date": "2026-12-27",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If today is Friday, what day of the week will it be after 3 days?",
+   "options": [
+    "Wednesday",
+    "Thursday",
+    "Monday",
+    "Tuesday"
+   ],
+   "answer": 2,
+   "explain": "Friday plus 3 day(s) is Monday.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc2820b8092",
+   "date": "2026-12-27",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a certain code, each letter is moved 2 place(s) forward. How is MOON written in that code?",
+   "options": [
+    "NPPO",
+    "PRRQ",
+    "QSSR",
+    "OQQP"
+   ],
+   "answer": 3,
+   "explain": "Move every letter 2 step(s) ahead: M O O N gives O Q Q P.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2a37f34d00",
+   "date": "2026-12-27",
+   "subject": "Reasoning",
+   "topic": "Syllogism & Logic",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the odd one out: Leopard, Wolf, Tiger, Cow",
+   "options": [
+    "Leopard",
+    "Tiger",
+    "Wolf",
+    "Cow"
+   ],
+   "answer": 3,
+   "explain": "Cow is a domestic animal; the rest are wild.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a8d3435509f",
+   "date": "2026-12-27",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a synchronous generator, the per‑unit value of the internal emf E₀ is calculated using which base quantity?",
+   "options": [
+    "Base current and base reactive power",
+    "Base current and base apparent power",
+    "Base voltage and apparent power",
+    "Base voltage and base reactive power"
+   ],
+   "answer": 2,
+   "explain": "Per‑unit voltage quantities are normalized with the base voltage and base apparent power (or MVA), not with current.",
+   "topic": "Machines & power systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5626451a11",
+   "date": "2026-12-27",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For a series RLC circuit, the quality factor Q at resonance is given by which expression?",
+   "options": [
+    "Q = ω₀L / R",
+    "Q = ω₀R / L",
+    "Q = L / (ω₀R)",
+    "Q = R / ω₀L"
+   ],
+   "answer": 0,
+   "explain": "At resonance, Q = ω₀L / R for a series RLC circuit, where ω₀ = 1/√LC.",
+   "topic": "Circuits, networks & control systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aad5e16d616",
+   "date": "2026-12-27",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a dihybrid cross of heterozygous tall (Tt) and round (Rr) pea plants (TtRr × TtRr), what phenotypic ratio is expected in the F₂ generation?",
+   "options": [
+    "9 tall round : 3 dwarf round : 3 tall wrinkled : 1 dwarf wrinkled",
+    "9 tall round : 3 tall wrinkled : 4 dwarf round : 0 dwarf wrinkled",
+    "9 tall round : 4 tall wrinkled : 3 dwarf round : 0 dwarf wrinkled",
+    "9 tall round : 3 tall wrinkled : 3 dwarf round : 1 dwarf wrinkled"
+   ],
+   "answer": 3,
+   "explain": "A heterozygous dihybrid cross (TtRr × TtRr) yields the classic 9:3:3:1 phenotypic ratio for the two traits.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1d541fcf74",
+   "date": "2026-12-27",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following is a classic example of a keystone species in a temperate forest ecosystem?",
+   "options": [
+    "American beaver",
+    "Red maple",
+    "White‑tailed deer",
+    "Eastern hemlock"
+   ],
+   "answer": 0,
+   "explain": "Beavers create dams that modify water flow and habitat structure, influencing many other species, a hallmark of keystone organisms.",
+   "topic": "Ecology & evolution",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab64f17a617",
+   "date": "2026-12-27",
+   "subject": "Engineering: Computer Science",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "What is the worst‑case time complexity of inserting an element into a binary heap of size n?",
+   "options": [
+    "O(n)",
+    "O(n log n)",
+    "O(1)",
+    "O(log n)"
+   ],
+   "answer": 3,
+   "explain": "Insertion may require percolating the new element up the heap height, which is ⌊log₂ n⌋, giving O(log n) time.",
+   "topic": "Data structures & algorithms",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a310d6cc1f8",
+   "date": "2026-12-27",
+   "subject": "Engineering: Computer Science",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "Which sorting algorithm has the best average‑case time complexity among the following?",
+   "options": [
+    "Quick sort – O(n log n)",
+    "Heap sort – O(n log n)",
+    "Merge sort – O(n log n)",
+    "Bubble sort – O(n²)"
+   ],
+   "answer": 0,
+   "explain": "Quick sort’s average case runs in O(n log n) and is generally faster in practice than merge or heap sort, while bubble sort is O(n²).",
+   "topic": "Data structures & algorithms",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aba580454fb",
+   "date": "2026-12-27",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Bromothymol blue turns yellow in a solution with pH 5.5. Which statement is correct?",
+   "options": [
+    "The solution is neutral.",
+    "The solution is acidic.",
+    "The solution is basic.",
+    "The indicator is unsuitable for this pH."
+   ],
+   "answer": 1,
+   "explain": "Bromothymol blue is yellow below pH 6.0, indicating an acidic medium.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6dfe823e5b",
+   "date": "2026-12-27",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which metal is most commonly extracted by heating its oxide with coke in a blast furnace?",
+   "options": [
+    "Copper",
+    "Aluminium",
+    "Zinc",
+    "Iron"
+   ],
+   "answer": 3,
+   "explain": "Iron oxide is reduced by carbon monoxide generated from coke in a blast furnace to obtain iron.",
+   "topic": "Metals & non-metals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9e0a1b3e98",
+   "date": "2026-12-27",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which river is commonly referred to as the lifeline of the Indo‑Gangetic plains?",
+   "options": [
+    "Brahmaputra",
+    "Godavari",
+    "Ganga",
+    "Yamuna"
+   ],
+   "answer": 2,
+   "explain": "The Ganga provides water for irrigation, drinking and transport across the fertile Indo‑Gangetic plains.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa38906b308",
+   "date": "2026-12-27",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which house of the Indian Parliament has the exclusive power to introduce Money Bills?",
+   "options": [
+    "President of India",
+    "Rajya Sabha",
+    "Supreme Court",
+    "Lok Sabha"
+   ],
+   "answer": 3,
+   "explain": "Only the Lok Sabha can introduce Money Bills; the Rajya Sabha may only suggest amendments.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adc11c63618",
+   "date": "2026-12-27",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In a civil drawing, a scale of 1:200 means that 1 cm on the drawing represents how many metres in reality?",
+   "options": [
+    "2 m",
+    "200 m",
+    "2000 m",
+    "20 m"
+   ],
+   "answer": 0,
+   "explain": "1 cm = 200 cm = 2 m, because the drawing is reduced by a factor of 200.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4ccf454fed",
+   "date": "2026-12-27",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which instrument is primarily used to measure both horizontal and vertical angles in surveying?",
+   "options": [
+    "Total station",
+    "Theodolite",
+    "Plumb bob",
+    "Leveling rod"
+   ],
+   "answer": 1,
+   "explain": "A theodolite is designed to read precise horizontal and vertical angles, unlike the other listed tools.",
+   "topic": "Surveyor",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aad77923a1a",
+   "date": "2026-12-27",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The capacitance of a parallel‑plate capacitor is doubled when a dielectric slab of thickness equal to the plate separation is inserted, provided the dielectric constant of the material is:",
+   "options": [
+    "five",
+    "four",
+    "two",
+    "three"
+   ],
+   "answer": 2,
+   "explain": "When the slab completely fills the space, the capacitance becomes κ times the original; to double it κ must be 2.",
+   "topic": "Electrostatics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaf5ef6c55c",
+   "date": "2026-12-27",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a copper wire of cross‑section 1.0 mm² carrying a current of 5 A, the drift velocity of electrons is approximately:",
+   "options": [
+    "1.0×10⁻⁵ m/s",
+    "1.0×10⁻³ m/s",
+    "1.0×10⁻⁴ m/s",
+    "1.0×10⁻² m/s"
+   ],
+   "answer": 2,
+   "explain": "Using v_d = I/(n e A) with n≈8.5×10²⁸ m⁻³ gives v_d≈4×10⁻⁴ m/s, closest to 1.0×10⁻⁴ m/s.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d147715053c",
    "date": "2026-12-26",
@@ -969,6 +1517,258 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a416e3e42a2",
+   "date": "2026-12-26",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Which tehsil has become the first in India to have 100% of its villages connected with the Piped Natural Gas (PNG) network?",
+   "options": [
+    "Gandhinagar tehsil",
+    "Ahmedabad tehsil",
+    "Surat tehsil",
+    "Vadodara tehsil"
+   ],
+   "answer": 0,
+   "explain": "Gujarat's Gandhinagar tehsil has become the first tehsil in the country where 100% of villages are connected with the Piped Natural Gas (PNG) network. This was officially reported by PIB.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355532",
+   "verified": false,
+   "why": [
+    "Gandhinagar tehsil is explicitly identified as the country's first tehsil with 100% PNG connectivity.",
+    "Ahmedabad is not mentioned as achieving 100% PNG connectivity in its villages.",
+    "Surat is not stated in the headline.",
+    "Vadodara is not stated in the headline."
+   ]
+  },
+  {
+   "id": "ad5460212d6",
+   "date": "2026-12-26",
+   "subject": "Important Days",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Where was the National Veer Baal Diwas 2026 program organised?",
+   "options": [
+    "Vigyan Bhawan, New Delhi",
+    "Bharat Mandapam, New Delhi",
+    "Dehradun, Uttarakhand",
+    "Gandhinagar, Gujarat"
+   ],
+   "answer": 1,
+   "explain": "The National Veer Baal Diwas 2026 event was organised at Bharat Mandapam in New Delhi. No other venue is mentioned for this event in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598",
+   "verified": false,
+   "why": [
+    "Vigyan Bhawan was the venue for the PMRBP ceremony, not the National Veer Baal Diwas 2026 program.",
+    "Bharat Mandapam in New Delhi is explicitly named as the venue for the event.",
+    "Dehradun is where the youth conference was held, not this event.",
+    "Gandhinagar is not the venue for this program."
+   ]
+  },
+  {
+   "id": "a633fd8a98f",
+   "date": "2026-12-26",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In which city did the Ministry of Youth Affairs and Sports organize the 'Uttarakhand MY Bharat Youth Volunteer Conference'?",
+   "options": [
+    "Haridwar",
+    "Rishikesh",
+    "Dehradun",
+    "Nainital"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Youth Affairs and Sports organized the Uttarakhand MY Bharat Youth Volunteer Conference in Dehradun. The headline directly confirms Dehradun as the host city.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355575",
+   "verified": false,
+   "why": [
+    "Haridwar is not mentioned in the headline.",
+    "Rishikesh is not mentioned in the headline.",
+    "Dehradun is explicitly stated as the location of the conference.",
+    "Nainital is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a68cbbd1dbf",
+   "date": "2026-12-26",
+   "subject": "J&K: General Awareness",
+   "exams": [
+    "JKSSB",
+    "JKPSC",
+    "SSC"
+   ],
+   "q": "According to Union Minister Dr. Jitendra Singh, the increase in the honorarium of which of the following reflects Prime Minister Narendra Modi's sensitivity towards Jammu and Kashmir?",
+   "options": [
+    "Special Police Officers (SPOs)",
+    "Village Defence Guards (VDGs)",
+    "Central Reserve Police Force (CRPF)",
+    "Home Guards"
+   ],
+   "answer": 0,
+   "explain": "Union Minister Dr. Jitendra Singh stated that the hike in the honorarium of SPOs (Special Police Officers) reflects Prime Minister Narendra Modi's continuous sensitivity towards Jammu and Kashmir. No other group was mentioned in the statement.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355529",
+   "verified": false,
+   "why": [
+    "SPOs (Special Police Officers) are specifically cited in the headline.",
+    "Village Defence Guards are not mentioned in the headline.",
+    "CRPF is not mentioned in the headline.",
+    "Home Guards are not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a16612efc90",
+   "date": "2026-12-26",
+   "subject": "Awards & Honours",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At which venue did the President of India confer the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026?",
+   "options": [
+    "Bharat Mandapam",
+    "Rashtrapati Bhavan",
+    "Vigyan Bhawan",
+    "National Museum"
+   ],
+   "answer": 2,
+   "explain": "The President of India conferred the Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) 2026 at Vigyan Bhawan. This detail is explicitly stated in the news headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355563",
+   "verified": false,
+   "why": [
+    "Bharat Mandapam hosted the National Veer Baal Diwas program, not this award ceremony.",
+    "Rashtrapati Bhavan is not stated as the venue in the headline.",
+    "Vigyan Bhawan is explicitly mentioned as the venue where the awards were conferred.",
+    "National Museum is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2235fa0482",
+   "date": "2026-12-26",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "Union Home and Cooperation Minister Amit Shah laid the foundation stone of the newly constructed building of Gujarat Arts and Science College in which city?",
+   "options": [
+    "Gandhinagar",
+    "Ahmedabad",
+    "Vadodara",
+    "Surat"
+   ],
+   "answer": 1,
+   "explain": "Union Home and Cooperation Minister Amit Shah laid the foundation stone of the newly constructed building of Gujarat Arts and Science College in Ahmedabad. The headline explicitly mentions Ahmedabad as the location.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583",
+   "verified": false,
+   "why": [
+    "Gandhinagar is not the location for this college building foundation stone.",
+    "Ahmedabad is explicitly mentioned in the headline.",
+    "Vadodara is not mentioned in the headline.",
+    "Surat is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a678e932adf",
+   "date": "2026-12-26",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Universities & Entrances"
+   ],
+   "q": "The Vice President attended the Golden Jubilee celebration of Nehru Memorial College and called upon institutions to prepare students for opportunities in AI and technology. In which state is this college located?",
+   "options": [
+    "Kerala",
+    "Karnataka",
+    "Tamil Nadu",
+    "Andhra Pradesh"
+   ],
+   "answer": 1,
+   "explain": "The headline clearly states that the Vice President attended the Golden Jubilee celebration of Nehru Memorial College in Karnataka. During the event, he urged educational institutions to prepare students for opportunities in AI and technology.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355557",
+   "verified": false,
+   "why": [
+    "Kerala is not mentioned in the headline.",
+    "Karnataka is explicitly mentioned as the state where the college is located.",
+    "Tamil Nadu is not mentioned in the headline.",
+    "Andhra Pradesh is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "ac07f0ac54b",
+   "date": "2026-12-26",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "Consider the following statements regarding the Chaturved Yuva Sammelan:\n1. It was addressed by Union Home and Cooperation Minister Amit Shah.\n2. The event and the release of Chaturved texts took place in Gandhinagar, Gujarat.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Union Home and Cooperation Minister Amit Shah addressed the Chaturved Yuva Sammelan and the release of Chaturved texts in Gandhinagar, Gujarat. Therefore, both statements 1 and 2 are correct according to the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464",
+   "verified": false,
+   "why": [
+    "Statement 1 is correct, but statement 2 is also correct.",
+    "Statement 2 is correct, but statement 1 is also correct.",
+    "Both statements accurately represent the information given in the headline.",
+    "Neither is incorrect because both statements are directly supported by the headline."
+   ]
+  },
+  {
+   "id": "a4743bb10f1",
+   "date": "2026-12-26",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Minister Rajiv Ranjan Singh hosted a ceremony celebrating the achievement of lifting approximately how many citizens out of poverty?",
+   "options": [
+    "10 crore citizens",
+    "25 crore citizens",
+    "50 crore citizens",
+    "100 crore citizens"
+   ],
+   "answer": 2,
+   "explain": "Union Minister Rajiv Ranjan Singh hosted a ceremony to celebrate the historic milestone of lifting nearly 50 crore citizens out of poverty. The headline specifies the figure as approximately 50 crore.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355568",
+   "verified": false,
+   "why": [
+    "10 crore is incorrect according to the headline.",
+    "25 crore is incorrect according to the headline.",
+    "50 crore is explicitly mentioned in the headline.",
+    "100 crore is incorrect according to the headline."
+   ]
   },
   {
    "id": "d734e6eb52b",
@@ -29559,7 +30359,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-26",
- "subjects_on": "2026-12-26",
- "subjects_n": 33
+ "drafted_on": "2026-12-27",
+ "subjects_on": "2026-12-27",
+ "subjects_n": 14
 };
