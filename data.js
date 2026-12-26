@@ -243,6 +243,734 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a96ead95dcd",
+   "date": "2026-12-26",
+   "subject": "Engineering: Electronics & Communication",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For a first‑order low‑pass RC filter with R = 1 kΩ and C = 1 µF, the –3 dB cutoff frequency (bandwidth) is closest to:",
+   "options": [
+    "15.9 kHz",
+    "1.59 kHz",
+    "159 Hz",
+    "159 kHz"
+   ],
+   "answer": 2,
+   "explain": "f_c = 1/(2πRC) = 1/(2π·10³·10⁻⁶) ≈ 159 Hz.",
+   "topic": "Analog, digital & signals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae409cf94ca",
+   "date": "2026-12-26",
+   "subject": "Engineering: Electronics & Communication",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a synchronous 4‑bit binary up‑counter built with JK flip‑flops, the J and K inputs of the least‑significant flip‑flop are permanently tied to:",
+   "options": [
+    "Toggle",
+    "1",
+    "Clock",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "Tying J=K=1 forces the flip‑flop to toggle on every clock pulse, giving the required counting action.",
+   "topic": "Analog, digital & signals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a785be11684",
+   "date": "2026-12-26",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "According to IS 3043, what is the standard colour code for the protective‑earth (PE) conductor in a three‑core cable?",
+   "options": [
+    "Blue",
+    "Yellow‑green",
+    "Red",
+    "Black"
+   ],
+   "answer": 1,
+   "explain": "The Indian standard IS 3043 specifies yellow‑green (alternating) as the colour for the protective‑earth conductor.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a052cd87510",
+   "date": "2026-12-26",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical forward voltage drop of a silicon diode when a forward current of about 10 mA flows through it?",
+   "options": [
+    "1.8 V",
+    "0.7 V",
+    "1.2 V",
+    "0.3 V"
+   ],
+   "answer": 1,
+   "explain": "A silicon diode usually exhibits a forward voltage of roughly 0.6–0.7 V at currents of a few milliamps to tens of milliamps.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a944258576d",
+   "date": "2026-12-26",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A cylindrical rod of 120 mm diameter is to be turned to 80 mm diameter over a length of 500 mm. If the cutting speed required is 150 m/min, what spindle speed (rpm) should be set for the initial diameter?",
+   "options": [
+    "398 rpm",
+    "380 rpm",
+    "350 rpm",
+    "420 rpm"
+   ],
+   "answer": 0,
+   "explain": "Spindle speed N = 1000 × C / (π D) = 1000 × 150 / (π × 120) ≈ 398 rpm.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aea5cac34b2",
+   "date": "2026-12-26",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A cylindrical tank with radius 2.5 m and height 4 m is to be painted on its interior walls. Paint consumption is 0.15 L per m². How many litres of paint are required?",
+   "options": [
+    "7.5 L",
+    "10.2 L",
+    "9.4 L",
+    "12.6 L"
+   ],
+   "answer": 2,
+   "explain": "Interior area = 2πrh = 2 × π × 2.5 × 4 ≈ 62.83 m²; paint needed = 0.15 × 62.83 ≈ 9.4 L.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aaec7f540bc",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a balanced Y‑connected load supplied by a 400 V line‑to‑line system, each phase has an impedance of 10 Ω. What is the magnitude of the line current?",
+   "options": [
+    "115 A",
+    "40 A",
+    "69 A",
+    "23 A"
+   ],
+   "answer": 3,
+   "explain": "Phase voltage = 400 V / √3 ≈ 230.9 V. Line current = V_phase / Z = 230.9 V / 10 Ω ≈ 23 A.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae1036e123c",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A current transformer is rated 5 VA with a 5 A primary. What is the secondary current rating?",
+   "options": [
+    "20 A",
+    "10 A",
+    "1 A",
+    "5 A"
+   ],
+   "answer": 3,
+   "explain": "For a 5 VA CT, secondary current = VA rating / secondary voltage (typically 1 V), giving 5 A; the ratio is 5 A : 5 A (1:1).",
+   "topic": "Power systems & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a27e39f89c3",
+   "date": "2026-12-26",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Under the Apprentices Act, 1961, which authority maintains the National Apprenticeship Promotion Scheme (NAPS) database?",
+   "options": [
+    "Directorate General of Employment and Training, Ministry of Labour",
+    "Ministry of Skill Development and Entrepreneurship",
+    "National Skill Development Corporation",
+    "All India Council for Technical Education"
+   ],
+   "answer": 1,
+   "explain": "NAPS is administered by the Ministry of Skill Development and Entrepreneurship, which keeps the central apprenticeship database.",
+   "topic": "Apprentices Act & NAPS",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aef5f2ce9be",
+   "date": "2026-12-26",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In the National Skills Qualifications Framework (NSQF), which level corresponds to the completion of a typical two‑year ITI program?",
+   "options": [
+    "Level 5",
+    "Level 6",
+    "Level 4",
+    "Level 7"
+   ],
+   "answer": 0,
+   "explain": "NSQF Level 5 represents post‑secondary vocational education such as the standard two‑year ITI courses.",
+   "topic": "NCVT, NSQF & training system",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac4496e3ab2",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the SI unit of catalytic activity?",
+   "options": [
+    "katal (kat)",
+    "mole per second (mol/s)",
+    "joule per mole (J/mol)",
+    "enzyme unit (U)"
+   ],
+   "answer": 0,
+   "explain": "The katal (kat) is the SI unit of catalytic activity, defined as the amount of catalyst that converts one mole of substrate per second.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7132d497a6",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a continuous stirred‑tank reactor (CSTR) at steady state with a first‑order reaction A→B, how is the outlet concentration C_A,out related to the inlet concentration C_A,in?",
+   "options": [
+    "C_A,out = C_A,in·e^(−kτ)",
+    "C_A,out = C_A,in·kτ / (1 + kτ)",
+    "C_A,out = C_A,in / (1 + kτ)",
+    "C_A,out = C_A,in·(1 − kτ)"
+   ],
+   "answer": 2,
+   "explain": "For a CSTR with first‑order kinetics, the steady‑state mass balance gives C_A,out = C_A,in / (1 + kτ).",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acd47f35067",
+   "date": "2026-12-26",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which scheduling algorithm assigns each process a fixed time quantum and cycles through them in order?",
+   "options": [
+    "Priority Scheduling",
+    "Shortest Job First",
+    "First-Come First-Served",
+    "Round Robin"
+   ],
+   "answer": 3,
+   "explain": "Round Robin gives every ready process a set time slice (quantum) and then moves to the next, making it a pre‑emptive, time‑sharing algorithm.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a37c0c95e1c",
+   "date": "2026-12-26",
+   "subject": "ITI: COPA & IT Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In Microsoft Excel, which function directly returns the count of days between two dates?",
+   "options": [
+    "DAYCOUNT()",
+    "DATEDIFF()",
+    "NETWORKDAYS()",
+    "DATEDIF()"
+   ],
+   "answer": 3,
+   "explain": "DATEDIF with the unit \"d\" calculates the total number of days between the start and end dates.",
+   "topic": "COPA & IT basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a96a9f0cb29",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "For a JK flip‑flop, what is the output behavior when both J and K inputs are low?",
+   "options": [
+    "The output holds",
+    "The output sets to high when J=1, K=0",
+    "The output resets to low when J=0, K=1",
+    "The output toggles on each clock pulse"
+   ],
+   "answer": 0,
+   "explain": "When J = K = 0, the JK flip‑flop retains its previous state; this condition is called the hold condition.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aad8f87c510",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the default subnet mask for a Class B IP network?",
+   "options": [
+    "255.255.255.255",
+    "255.255.255.0",
+    "255.255.0.0",
+    "255.0.0.0"
+   ],
+   "answer": 2,
+   "explain": "Class B networks use the default subnet mask 255.255.0.0, allocating the first two octets for the network portion.",
+   "topic": "Programming, networks & databases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4434aee699",
+   "date": "2026-12-26",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A 20‑tooth spur gear has a pitch diameter of 100 mm. What is the module of the gear?",
+   "options": [
+    "5 mm",
+    "10 mm",
+    "2.5 mm",
+    "7.5 mm"
+   ],
+   "answer": 0,
+   "explain": "Module = pitch diameter ÷ number of teeth = 100 mm ÷ 20 = 5 mm.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0df76a9cb3",
+   "date": "2026-12-26",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the most common cement‑sand mortar mix proportion by volume for brick masonry in India?",
+   "options": [
+    "1 : 4",
+    "1 : 8",
+    "1 : 6",
+    "1 : 3"
+   ],
+   "answer": 2,
+   "explain": "Brick‑work mortar is typically mixed in a 1 : 6 ratio (cement : sand) by volume.",
+   "topic": "Mason, Painter & Building Maintenance",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9e35bad373",
+   "date": "2026-12-26",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which organism is considered a keystone species in a marine kelp‑forest ecosystem?",
+   "options": [
+    "Blue whale – oceanic filter feeder",
+    "Mangrove tree – coastal stabilizer",
+    "Coral polyp – reef builder",
+    "Sea otter – kelp forest guardian"
+   ],
+   "answer": 3,
+   "explain": "Sea otters prey on sea urchins, preventing over‑grazing of kelp and thereby maintaining the structure of the kelp forest.",
+   "topic": "Ecology & evolution",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4ff3cb2890",
+   "date": "2026-12-26",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which technique is used to amplify a specific DNA segment in vitro?",
+   "options": [
+    "Southern blot – DNA detection method",
+    "PCR – polymerase chain reaction",
+    "DNA sequencing – nucleotide order determination",
+    "Gel electrophoresis – DNA fragment separation"
+   ],
+   "answer": 1,
+   "explain": "Polymerase chain reaction (PCR) uses primers and a thermostable DNA polymerase to exponentially replicate a target DNA region.",
+   "topic": "Biotechnology & health",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa14ea84627",
+   "date": "2026-12-26",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "At constant temperature and pressure, the standard molar entropy of formation of water(l) is 69.9 J·K⁻¹·mol⁻¹. What is the standard entropy change for the reaction H₂(g) + ½ O₂(g) → H₂O(l)?",
+   "options": [
+    "+285.8 J·K⁻¹·mol⁻¹",
+    "-285.8 J·K⁻¹·mol⁻¹",
+    "+69.9 J·K⁻¹·mol⁻¹",
+    "-69.9 J·K⁻¹·mol⁻¹"
+   ],
+   "answer": 3,
+   "explain": "ΔS° = ΣS°(products) – ΣS°(reactants) = 69.9 – (0 + 0) = –69.9 J·K⁻¹·mol⁻¹.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5b9b864755",
+   "date": "2026-12-26",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the complex ion [Fe(CN)₆]⁴⁻, what is the oxidation state of iron?",
+   "options": [
+    "+6",
+    "+2",
+    "+4",
+    "+3"
+   ],
+   "answer": 1,
+   "explain": "Each cyanide ligand has a –1 charge; 6 × (–1) = –6. The overall charge is –4, so Fe must be +2 to balance.",
+   "topic": "Inorganic chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a82d06d302e",
+   "date": "2026-12-26",
+   "subject": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "The coefficient of permeability (k) for a saturated sandy soil is most directly proportional to:",
+   "options": [
+    "Void ratio of the soil mass",
+    "Degree of saturation of the voids",
+    "Effective grain size (D10)",
+    "Plasticity index of the soil sample"
+   ],
+   "answer": 2,
+   "explain": "Permeability of sands is primarily governed by the effective grain size, especially the D10 value, as expressed in the Kozeny‑Carman equation.",
+   "topic": "Geotechnical, hydraulics & environmental",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa6a47d448e",
+   "date": "2026-12-26",
+   "subject": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In road alignment design, the minimum horizontal curve radius for a design speed of 80 km/h on level terrain, with side friction factor 0.15 and superelevation 6%, is closest to:",
+   "options": [
+    "270 m",
+    "300 m",
+    "240 m",
+    "210 m"
+   ],
+   "answer": 2,
+   "explain": "Using R = V² / [127(e+f)] with V = 80 km/h, e = 0.06 and f = 0.15 gives R ≈ 240 m.",
+   "topic": "Transportation, surveying & estimating",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6b31c53e23",
+   "date": "2026-12-26",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following equations represents a redox reaction?",
+   "options": [
+    "2Mg + O2 → 2MgO",
+    "CaCO3 → CaO + CO2 (decomposition)",
+    "NaCl → Na+ + Cl- (dissociation)",
+    "2H2 + O2 → 2H2O"
+   ],
+   "answer": 0,
+   "explain": "Magnesium loses electrons to oxygen, which gains them; this electron transfer makes the reaction a redox process.",
+   "topic": "Chemical reactions & equations",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae561dde5d8",
+   "date": "2026-12-26",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which metal forms a protective oxide layer when heated in air?",
+   "options": [
+    "Iron (which rusts)",
+    "Aluminium",
+    "Zinc",
+    "Copper"
+   ],
+   "answer": 1,
+   "explain": "Aluminium quickly develops a thin Al₂O₃ film that adheres to its surface, preventing further oxidation.",
+   "topic": "Metals & non-metals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0336551ef0",
+   "date": "2026-12-26",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "Rohit buys 3 notebooks each costing Rs. 40 and 2 pens each costing Rs. 15. If he pays with a Rs. 200 note, how much change does he receive?",
+   "options": [
+    "Rs. 48",
+    "Rs. 52",
+    "Rs. 50",
+    "Rs. 54"
+   ],
+   "answer": 2,
+   "explain": "Total cost = 3×40 + 2×15 = 120 + 30 = Rs. 150; change = 200 – 150 = Rs. 50.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a40a8653f9c",
+   "date": "2026-12-26",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "Which Indian freedom fighter famously declared, \"Swaraj is my birthright\"?",
+   "options": [
+    "Mahatma Gandhi",
+    "Bipin Chandra Pal",
+    "Bal Gangadhar Tilak",
+    "Lala Lajpat Rai"
+   ],
+   "answer": 2,
+   "explain": "Bal Gangadhar Tilak used the slogan \"Swaraj is my birthright\" in his early nationalist speeches.",
+   "topic": "General Knowledge & English",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a701282840b",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "The maximum thermal efficiency of a heat engine operating between a boiler at 500 °C and a condenser at 30 °C (both in °C) is closest to:",
+   "options": [
+    "57%",
+    "62%",
+    "73%",
+    "68%"
+   ],
+   "answer": 1,
+   "explain": "Convert to Kelvin (773 K and 303 K) and use η = 1 – Tc/Th = 1 – 303/773 ≈ 0.608, i.e., about 61 %, nearest to 62 %.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a46c6b98377",
+   "date": "2026-12-26",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Water at 20 °C (kinematic viscosity 1.0 × 10⁻⁶ m²/s) flows through a smooth pipe of diameter 0.05 m at a volumetric flow rate of 1.0 × 10⁻⁵ m³/s. The Reynolds number of the flow is approximately:",
+   "options": [
+    "250",
+    "300",
+    "350",
+    "200"
+   ],
+   "answer": 0,
+   "explain": "Pipe area = πd²/4 ≈ 1.96 × 10⁻³ m², velocity = Q/A ≈ 0.0051 m/s, Re = V·D/ν ≈ 0.0051·0.05/1e‑6 ≈ 255, nearest to 250.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5457906f44",
+   "date": "2026-12-26",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "The Non‑Cooperation Movement was launched in which year?",
+   "options": [
+    "1920",
+    "1922",
+    "1921",
+    "1919"
+   ],
+   "answer": 0,
+   "explain": "Mahatma Gandhi called off the Non‑Cooperation Movement in February 1922, but it was officially launched in 1920.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a055fb937a9",
+   "date": "2026-12-26",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which river is popularly called the lifeline of the Indo‑Gangetic plains?",
+   "options": [
+    "Yamuna",
+    "Ganga",
+    "Godavari",
+    "Brahmaputra"
+   ],
+   "answer": 1,
+   "explain": "The Ganga provides water for irrigation, drinking and transport across the fertile Indo‑Gangetic plains.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad64d7d66f5",
+   "date": "2026-12-26",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the recommended minimum duration for moderate‑intensity aerobic activity for adults according to WHO?",
+   "options": [
+    "Recommended 150 minutes per week",
+    "75 minutes per week",
+    "30 minutes per day",
+    "150 minutes per week"
+   ],
+   "answer": 3,
+   "explain": "WHO advises adults to accumulate at least 150 minutes of moderate‑intensity aerobic exercise each week.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d734e6eb52b",
    "date": "2026-12-25",
    "subject": "Quant",
@@ -28833,5 +29561,5 @@ window.CA_DATA = {
  "news": [],
  "drafted_on": "2026-12-26",
  "subjects_on": "2026-12-26",
- "subjects_n": 0
+ "subjects_n": 33
 };
