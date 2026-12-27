@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dc178c454a9",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 24, 3, 21, 34, 13 is:",
+   "options": [
+    "13",
+    "21",
+    "3",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "Sorted: 3, 13, 21, 24, 34; middle = 21.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8377c72122",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 16 cm and height 11 cm is (sq cm):",
+   "options": [
+    "110",
+    "88",
+    "70.4",
+    "44"
+   ],
+   "answer": 1,
+   "explain": "Area = 1/2 x 16 x 11 = 88.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d53ead94190",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 2400 at a profit of 20%. The cost price (in Rs) is:",
+   "options": [
+    "2200",
+    "4000",
+    "1600",
+    "2000"
+   ],
+   "answer": 3,
+   "explain": "CP = 2400 x 100/120 = 2000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd362914f97",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 70 and 63 is:",
+   "options": [
+    "5",
+    "8",
+    "12",
+    "7"
+   ],
+   "answer": 3,
+   "explain": "HCF(70,63) = 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3b92c40821",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The population of a town is 80000. If it increases by 10% in a year, the population after one year will be:",
+   "options": [
+    "105600",
+    "132000",
+    "88000",
+    "176000"
+   ],
+   "answer": 2,
+   "explain": "80000 x 110/100 = 88000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd163257bff",
+   "date": "2026-12-28",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 9 + 13 x 5 - 7:",
+   "options": [
+    "34",
+    "100",
+    "67",
+    "60"
+   ],
+   "answer": 2,
+   "explain": "Multiply first: 65; then 9 + 65 - 7 = 67.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3002b65378",
+   "date": "2026-12-28",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a certain code, each letter is moved 2 place(s) forward. How is SALARY written in that code?",
+   "options": [
+    "TBMBSZ",
+    "WEPEVC",
+    "UCNCTA",
+    "VDODUB"
+   ],
+   "answer": 2,
+   "explain": "Move every letter 2 step(s) ahead: S A L A R Y gives U C N C T A.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5772de97b7",
+   "date": "2026-12-28",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next number: 15, 47, 19, 43, 23, 39, ?",
+   "options": [
+    "28",
+    "35",
+    "27",
+    "26"
+   ],
+   "answer": 2,
+   "explain": "Two interleaved series: +4 at odd places (15, 19, 23, ...) and -4 at even places. Next is 27.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d72f386f984",
+   "date": "2026-12-28",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Anita says, 'Vikram is my mother's brother's son.' How is Vikram related to Anita?",
+   "options": [
+    "Uncle",
+    "Nephew",
+    "Brother",
+    "Cousin"
+   ],
+   "answer": 3,
+   "explain": "Mother's brother is the maternal uncle; his son is a cousin.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dda3e14930c",
+   "date": "2026-12-28",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Gopal is taller than Ram. Ram is taller than Shyam. Shyam is taller than Sohan. Sohan is taller than Mohan. Who is in the middle when they are arranged by height?",
+   "options": [
+    "Sohan",
+    "Gopal",
+    "Ram",
+    "Shyam"
+   ],
+   "answer": 3,
+   "explain": "Order Gopal > Ram > Shyam > Sohan > Mohan: the third is Shyam.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d8835cfd0bc",
    "date": "2026-12-27",
@@ -549,6 +789,150 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acd0bcc8a3f",
+   "date": "2026-12-27",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "In which city did Union Home and Cooperation Minister Amit Shah perform the 'Bhoomi Pujan' ceremony for the Sindhi Cultural Centre?",
+   "options": [
+    "Gandhinagar",
+    "Ahmedabad",
+    "Surat",
+    "Vadodara"
+   ],
+   "answer": 1,
+   "explain": "Union Home and Cooperation Minister Shri Amit Shah performed the Bhoomi Pujan ceremony of the Sindhi Cultural Centre in Ahmedabad, Gujarat. He also inaugurated and laid the foundation stone of various development projects of the Ahmedabad Municipal Corporation.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355739",
+   "verified": false,
+   "why": [
+    "Incorrect, the ceremony took place in Ahmedabad, not Gandhinagar.",
+    "Correct, Amit Shah performed the Bhoomi Pujan of the Sindhi Cultural Centre in Ahmedabad.",
+    "Incorrect, Surat is not the location mentioned in the headline.",
+    "Incorrect, Vadodara is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a66c1efe383",
+   "date": "2026-12-27",
+   "subject": "J&K: General Awareness",
+   "exams": [
+    "JKSSB",
+    "JKPSC",
+    "Railways",
+    "SSC"
+   ],
+   "q": "Dr. Jitendra Singh proposed the Bilawar-Basaoli-Bani-Bhaderwah rail line to which Union Railway Minister?",
+   "options": [
+    "Shri Piyush Goyal",
+    "Shri Ashwini Vaishnaw",
+    "Shri Nitin Gadkari",
+    "Shri Rajiv Ranjan Singh"
+   ],
+   "answer": 1,
+   "explain": "Dr. Jitendra Singh placed the proposal for the Bilawar-Basaoli-Bani-Bhaderwah rail line before Union Railway Minister Shri Ashwini Vaishnaw.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355704",
+   "verified": false,
+   "why": [
+    "Incorrect, the proposal was put forth before Shri Ashwini Vaishnaw.",
+    "Correct, Dr. Jitendra Singh proposed the rail line to Railway Minister Shri Ashwini Vaishnaw.",
+    "Incorrect, Nitin Gadkari is not mentioned in the headline.",
+    "Incorrect, Rajiv Ranjan Singh is the Union Minister of Fisheries, Animal Husbandry and Dairying."
+   ]
+  },
+  {
+   "id": "a6b428fe218",
+   "date": "2026-12-27",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Consider the following statements regarding 'Dweepotsav 2026':\n1. It is an Island Tourism Festival inaugurated by the Vice President at Sri Vijaya Puram.\n2. The event highlighted the tourism potential of the Andaman and Nicobar Islands.\n\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Vice President inaugurated the Island Tourism Festival - Dweepotsav 2026 at Sri Vijaya Puram. The Vice President highlighted the tourism potential of the Andaman and Nicobar Islands during the event.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355655",
+   "verified": false,
+   "why": [
+    "Incorrect, statement 2 is also correct.",
+    "Incorrect, statement 1 is also correct.",
+    "Correct, both statement 1 and statement 2 are true based on the headline.",
+    "Incorrect, both statements 1 and 2 are correct."
+   ]
+  },
+  {
+   "id": "a851a92f53b",
+   "date": "2026-12-27",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "According to the official appeal issued to citizens regarding digital security and cyber crimes, which of the following is true regarding arrests made via video calls?",
+   "options": [
+    "Agencies can make legal arrests via video call in urgent cases",
+    "No agency arrests anyone on a video call",
+    "Only central agencies are permitted to arrest via video call",
+    "Digital arrests on video calls are permitted for financial crimes"
+   ],
+   "answer": 1,
+   "explain": "The headline explicitly states that no agency arrests anyone on a video call. Citizens have been urged to remain alert against digital arrests, cyber fraud, and deepfakes.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355670",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline clearly states no agency makes arrests on video calls.",
+    "Correct, the headline explicitly clarifies that no agency arrests anyone on a video call.",
+    "Incorrect, no agency is allowed to arrest anyone on a video call according to the headline.",
+    "Incorrect, digital arrests via video calls are not conducted by any agency."
+   ]
+  },
+  {
+   "id": "a7785c10351",
+   "date": "2026-12-27",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Who among the following serves as the MOSJE Secretary who reviewed de-addiction treatment and rehabilitation facilities during a visit to Puducherry?",
+   "options": [
+    "Shri Sudhansh Pant",
+    "Shri Rajiv Ranjan Singh",
+    "Shri Ashwini Vaishnaw",
+    "Dr. Jitendra Singh"
+   ],
+   "answer": 0,
+   "explain": "MOSJE Secretary Shri Sudhansh Pant reviewed de-addiction treatment and rehabilitation facilities during his visit to Puducherry.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355749",
+   "verified": false,
+   "why": [
+    "Correct, Shri Sudhansh Pant is the MOSJE Secretary mentioned in the headline.",
+    "Incorrect, Shri Rajiv Ranjan Singh is the Union Minister for Fisheries, Animal Husbandry and Dairying.",
+    "Incorrect, Shri Ashwini Vaishnaw is the Minister of Railways.",
+    "Incorrect, Dr. Jitendra Singh proposed a rail line project."
+   ]
   },
   {
    "id": "d147715053c",
@@ -30359,7 +30743,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-27",
- "subjects_on": "2026-12-27",
- "subjects_n": 14
+ "drafted_on": "2026-12-28",
+ "subjects_on": "2026-12-28",
+ "subjects_n": 0
 };
