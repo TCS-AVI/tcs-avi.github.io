@@ -1,7 +1,933 @@
 window.CA_DATA = {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d7b942529ef",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 1200 is sold for Rs 1560. The profit percent is:",
+   "options": [
+    "35%",
+    "30%",
+    "60%",
+    "25%"
+   ],
+   "answer": 1,
+   "explain": "Profit = 360; % = 360/1200 x 100 = 30%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc0f4751b75",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "At 10% simple interest per annum, a sum earns Rs 4000 in 5 years. The sum (in Rs) is:",
+   "options": [
+    "16000",
+    "8800",
+    "8000",
+    "10000"
+   ],
+   "answer": 2,
+   "explain": "P = I x 100/(r x t) = 4000 x 100/(10 x 5) = 8000.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da3f46e845c",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 8th term of the arithmetic progression 7, 11, 15, ... is:",
+   "options": [
+    "30",
+    "25",
+    "37",
+    "35"
+   ],
+   "answer": 3,
+   "explain": "a + (n-1)d = 7 + 7 x 4 = 35.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d31b01aa8e0",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Evaluate: (11 + 9) x 7",
+   "options": [
+    "133",
+    "147",
+    "140",
+    "74"
+   ],
+   "answer": 2,
+   "explain": "(20) x 7 = 140.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da7920437fb",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the value of 14 + 9 x 4 - 10:",
+   "options": [
+    "41",
+    "40",
+    "35",
+    "42"
+   ],
+   "answer": 1,
+   "explain": "Multiply first: 36; then 14 + 36 - 10 = 40.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8ad08e3f83",
+   "date": "2026-12-29",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 550 at a profit of 10%. The cost price (in Rs) is:",
+   "options": [
+    "250",
+    "1000",
+    "750",
+    "500"
+   ],
+   "answer": 3,
+   "explain": "CP = 550 x 100/110 = 500.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d748ab45dc7",
+   "date": "2026-12-29",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Find the next term: 216, 343, 512, 729, 1000, ?",
+   "options": [
+    "1340",
+    "1304",
+    "1331",
+    "1358"
+   ],
+   "answer": 2,
+   "explain": "Cubes of consecutive numbers; next is 11^3 = 1331.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8b9dc6d060",
+   "date": "2026-12-29",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Sohan is taller than Gopal. Gopal is taller than Shyam. Shyam is taller than Ram. Ram is taller than Mohan. Who is in the middle when they are arranged by height?",
+   "options": [
+    "Gopal",
+    "Shyam",
+    "Sohan",
+    "Ram"
+   ],
+   "answer": 1,
+   "explain": "Order Sohan > Gopal > Shyam > Ram > Mohan: the third is Shyam.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d05e46902f4",
+   "date": "2026-12-29",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A family has a father, a mother, 3 sons and 3 daughter(s). How many people are in the family?",
+   "options": [
+    "10",
+    "5",
+    "8",
+    "11"
+   ],
+   "answer": 2,
+   "explain": "2 parents + 3 sons + 3 daughter(s) = 8.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3357bb56a9",
+   "date": "2026-12-29",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 3th from the left and 7th from the right. How many people are in the row?",
+   "options": [
+    "9",
+    "7",
+    "10",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "Total = 3 + 7 - 1 = 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a373195cfa1",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8051 microcontroller, which timer mode provides an 8‑bit auto‑reload timer using TH0 as the reload value?",
+   "options": [
+    "Mode 2",
+    "Mode 1",
+    "Mode 0",
+    "Mode 3"
+   ],
+   "answer": 0,
+   "explain": "Timer0 Mode 2 is the 8‑bit auto‑reload mode where TH0 holds the reload value for TL0.",
+   "topic": "Embedded systems & control",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afa28797c98",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "For a PID controller, which term is primarily responsible for eliminating steady‑state error in a type‑0 system?",
+   "options": [
+    "Derivative term",
+    "Proportional term",
+    "Feed‑forward term",
+    "Integral term"
+   ],
+   "answer": 3,
+   "explain": "The integral action accumulates error over time, driving the steady‑state error to zero in a type‑0 system.",
+   "topic": "Embedded systems & control",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9386b1ce4b",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "If the standard deviation of five repeated distance measurements with a steel tape is 2 mm, what is the probable error (PE) of the measurement?",
+   "options": [
+    "2.00 mm",
+    "1.35 mm",
+    "2.68 mm",
+    "3.40 mm"
+   ],
+   "answer": 1,
+   "explain": "Probable error = 0.6745 × SD ≈ 0.6745 × 2 mm = 1.35 mm.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a62d3bae6f5",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "The specific gravity of ordinary Portland cement (OPC) is closest to:",
+   "options": [
+    "3.80",
+    "2.65",
+    "4.10",
+    "3.15"
+   ],
+   "answer": 3,
+   "explain": "OPC typically has a specific gravity of about 3.15.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a79791739ca",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which flip‑flop toggles its output on each clock pulse when the T input is high?",
+   "options": [
+    "SR",
+    "D",
+    "JK",
+    "T"
+   ],
+   "answer": 3,
+   "explain": "A T (toggle) flip‑flop changes state on every clock edge when its T input is asserted (logic 1).",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af9fc6f95d3",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which SQL clause is used to filter rows before any grouping is performed?",
+   "options": [
+    "GROUP BY",
+    "ORDER BY",
+    "HAVING",
+    "WHERE"
+   ],
+   "answer": 3,
+   "explain": "The WHERE clause selects rows that satisfy a condition before the GROUP BY operation is applied.",
+   "topic": "Programming, networks & databases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a330cefa126",
+   "date": "2026-12-29",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "If the code for \"APPLE\" is 1‑16‑16‑12‑5, what is the code for \"GRAPE\"?",
+   "options": [
+    "8‑18‑1‑16‑5",
+    "7‑18‑1‑16‑5",
+    "7‑18‑1‑16‑4",
+    "7‑19‑1‑16‑5"
+   ],
+   "answer": 1,
+   "explain": "G = 7, R = 18, A = 1, P = 16, E = 5, giving 7‑18‑1‑16‑5.",
+   "topic": "Mental ability",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac78b0cc442",
+   "date": "2026-12-29",
+   "subject": "Entrance: AISSEE, NVS, KVS",
+   "exams": [
+    "School Entrances"
+   ],
+   "q": "What is the value of \\(\\frac{7}{8}\\) ÷ \\(\\frac{1}{4}\\)?",
+   "options": [
+    "3.0",
+    "2.75",
+    "3.5",
+    "2.5"
+   ],
+   "answer": 2,
+   "explain": "Dividing by a fraction multiplies by its reciprocal: (7/8) × 4 = 28/8 = 3.5.",
+   "topic": "Mathematics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac391aeaef4",
+   "date": "2026-12-29",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which paint type uses a synthetic resin binder derived from petroleum?",
+   "options": [
+    "Enamel paint",
+    "Lime wash",
+    "Oil paint",
+    "Acrylic paint"
+   ],
+   "answer": 3,
+   "explain": "Acrylic paints contain a synthetic polymer binder made from petrochemical sources, giving them fast drying and water‑resistant properties.",
+   "topic": "Mason, Painter & Building Maintenance",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aae48037f02",
+   "date": "2026-12-29",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "An ideal gas expands reversibly and isentropically from 5 bar and 600 K to 1 bar. The temperature after expansion is closest to:",
+   "options": [
+    "300 K",
+    "380 K",
+    "350 K",
+    "420 K"
+   ],
+   "answer": 1,
+   "explain": "For an isentropic process, T₂ = T₁ (P₂/P₁)^{(k‑1)/k}; with k≈1.4, T₂ ≈ 600·(0.2)^{0.2857} ≈ 380 K.",
+   "topic": "Thermodynamics, fluids & heat transfer",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aedcd49fc08",
+   "date": "2026-12-29",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A simply supported beam 6 m long carries a uniform load of 8 kN/m. The maximum bending moment in the beam is:",
+   "options": [
+    "48 kN·m",
+    "30 kN·m",
+    "36 kN·m",
+    "42 kN·m"
+   ],
+   "answer": 2,
+   "explain": "M_max = wL²/8 = 8·6²/8 = 36 kN·m.",
+   "topic": "Strength of materials & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a435eb94ca7",
+   "date": "2026-12-29",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which colour of light has the shortest wavelength in the visible spectrum?",
+   "options": [
+    "Green colour",
+    "Red colour",
+    "Violet",
+    "Blue colour"
+   ],
+   "answer": 2,
+   "explain": "Violet light occupies the 380–450 nm range, which is the smallest wavelength among visible colours.",
+   "topic": "Light",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa92d0bb95e",
+   "date": "2026-12-29",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A 12 V battery is connected in series with resistors of 4 Ω and 2 Ω. What is the current through the circuit?",
+   "options": [
+    "0.5 A",
+    "1.5 A",
+    "1 A",
+    "2 A"
+   ],
+   "answer": 3,
+   "explain": "Total resistance = 4 Ω + 2 Ω = 6 Ω; current I = V/R = 12 V / 6 Ω = 2 A.",
+   "topic": "Electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a06cc283332",
+   "date": "2026-12-29",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical voltage drop across a standard 250 Ω resistor in a 4‑20 mA loop when the loop current is at its maximum?",
+   "options": [
+    "20 V",
+    "25 V",
+    "10 V",
+    "5 V"
+   ],
+   "answer": 3,
+   "explain": "At 20 mA, V = I·R = 0.020 A × 250 Ω = 5 V. The voltage drop is independent of the loop voltage source.",
+   "topic": "Instrument Mechanic & PLC",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7067971f00",
+   "date": "2026-12-29",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which MPPT technique uses the derivative of power with respect to voltage to locate the maximum power point?",
+   "options": [
+    "Perturb‑Observe",
+    "Inc‑Conductance",
+    "Open‑Circuit",
+    "Const‑Voltage"
+   ],
+   "answer": 1,
+   "explain": "Incremental Conductance compares dP/dV (or dI/dV) to zero; at the maximum power point the condition dI/dV = –I/V holds.",
+   "topic": "Solar Technician & renewable energy",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2cdf77e615",
+   "date": "2026-12-29",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In die making, a \"float\" is used to:",
+   "options": [
+    "Hold the die halves together during machining",
+    "Cool the die during operation with water spray",
+    "Give a smooth finish to the die cavity",
+    "Measure the depth of the die cavity accurately"
+   ],
+   "answer": 2,
+   "explain": "A float is a fine‑grained abrasive tool that smooths the surface of the die cavity after machining.",
+   "topic": "Tool & Die, Grinder & Foundry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aeb31479e1a",
+   "date": "2026-12-29",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the typical linear shrinkage percentage for gray‑iron castings?",
+   "options": [
+    "Roughly 2.0 to 2.5 percent",
+    "Approximately 0.5 to 0.8 percent",
+    "About 1.0 to 1.2 percent",
+    "Nearly 3.0 to 3.5 percent"
+   ],
+   "answer": 2,
+   "explain": "Gray iron contracts about 1 % to 1.2 % on cooling, which is the usual design allowance for such castings.",
+   "topic": "Tool & Die, Grinder & Foundry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad9eed52dad",
+   "date": "2026-12-29",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is the recommended compression depth for adult CPR according to Indian guidelines?",
+   "options": [
+    "5-6 cm",
+    "3-5 cm",
+    "4-5 cm",
+    "2-3 cm"
+   ],
+   "answer": 0,
+   "explain": "The guidelines advise a compression depth of about 5–6 cm (2–2.4 in) for effective adult CPR.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a36ae57faa7",
+   "date": "2026-12-29",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "The Dronacharya Award is presented by the Government of India for excellence in which field?",
+   "options": [
+    "Sports journalism",
+    "Sports coaching",
+    "Sports medicine",
+    "Sports administration"
+   ],
+   "answer": 1,
+   "explain": "The Dronacharya Award recognises outstanding achievement by sports coaches in India.",
+   "topic": "Olympics, awards & sports GK",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7e48bc4c4f",
+   "date": "2026-12-29",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the standard electrode potential for the half‑reaction Cu²⁺ + 2e⁻ → Cu(s)?",
+   "options": [
+    "E° = +0.34 V",
+    "E° = –0.34 V",
+    "E° = –0.51 V",
+    "E° = +0.51 V"
+   ],
+   "answer": 0,
+   "explain": "The standard reduction potential of Cu²⁺/Cu is +0.34 V as given in the standard electrode potential tables.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76376008ce",
+   "date": "2026-12-29",
+   "subject": "School: Class 12 Chemistry",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "For the reaction 2NO + O₂ → 2NO₂, the experimentally determined rate law is rate = k[NO]²[O₂]. What is the overall order of the reaction?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "The overall order is the sum of the exponents in the rate law: 2 (for NO) + 1 (for O₂) = 3.",
+   "topic": "Physical chemistry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a056f6110ca",
+   "date": "2026-12-29",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which river is the longest within the territorial limits of India?",
+   "options": [
+    "Godavari",
+    "Ganga",
+    "Yamuna",
+    "Narmada"
+   ],
+   "answer": 1,
+   "explain": "The Ganga, flowing about 2,525 km in India, is the longest river wholly within the country.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2bd08c6729",
+   "date": "2026-12-29",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which sector is classified as a primary activity in the Indian economy?",
+   "options": [
+    "Banking",
+    "Retail trade",
+    "Agriculture",
+    "Manufacturing"
+   ],
+   "answer": 2,
+   "explain": "Agriculture involves extraction of resources directly from nature, making it a primary activity.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a36c8b30dae",
+   "date": "2026-12-29",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A cylindrical rod of length 120 mm and diameter 40 mm is turned to a final diameter of 38 mm. How much material volume is removed (in mm³)?",
+   "options": [
+    "1.02×10^4 cubic mm",
+    "1.47×10^4 mm³",
+    "2.35×10^4 mm³",
+    "9.86×10^3 mm³"
+   ],
+   "answer": 1,
+   "explain": "Removed volume = π(L)(r₁²‑r₂²) = π·120·(20²‑19²) ≈ 1.471×10⁴ mm³.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a370a4089ac",
+   "date": "2026-12-29",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A steel bar 2.5 m long has a rectangular cross‑section of 20 mm × 30 mm. With steel density 7.85 g/cm³, what is its mass (kg)?",
+   "options": [
+    "10.2 kg",
+    "11.8 kg",
+    "12.5 kg",
+    "9.6 kg"
+   ],
+   "answer": 1,
+   "explain": "Volume = 250 cm × 6 cm² = 1500 cm³; mass = 1500 × 7.85 g = 11775 g = 11.775 kg ≈ 11.8 kg.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3988ca4577",
+   "date": "2026-12-29",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a synchronous generator, the open‑circuit voltage (E₀) is directly proportional to which quantity?",
+   "options": [
+    "Armature resistance",
+    "Load current",
+    "Field current",
+    "Stator reactance"
+   ],
+   "answer": 2,
+   "explain": "E₀ varies linearly with the field (excitation) current, while the other quantities affect voltage drop or impedance.",
+   "topic": "Machines & power systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abe8615d0b0",
+   "date": "2026-12-29",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For a series RLC circuit, the damping factor ζ is given by which expression?",
+   "options": [
+    "R/(2)·√(L/C)",
+    "1/(2R)·√(L/C)",
+    "1/(2R)·√(C/L)",
+    "R/(2)·√(C/L)"
+   ],
+   "answer": 3,
+   "explain": "In a series RLC, ζ = R/(2)·√(C/L); the other forms correspond to different configurations.",
+   "topic": "Circuits, networks & control systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1c3b74673e",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "One mole of an ideal gas at standard temperature and pressure (0 °C, 1 atm) occupies approximately:",
+   "options": [
+    "25.0 L (approx.)",
+    "20.0 L",
+    "24.0 L",
+    "22.4 L"
+   ],
+   "answer": 3,
+   "explain": "At STP, one mole of an ideal gas occupies 22.4 L; this value is derived from the ideal‑gas equation PV = nRT.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a150c78c35f",
+   "date": "2026-12-29",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a shell‑and‑tube heat exchanger, the fluid that flows inside the tubes is called the:",
+   "options": [
+    "primary fluid",
+    "secondary fluid",
+    "tube side fluid",
+    "shell side fluid"
+   ],
+   "answer": 2,
+   "explain": "The fluid inside the tubes is referred to as the tube‑side fluid, while the fluid outside the tubes is the shell‑side fluid.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae4a15c4dd0",
+   "date": "2026-12-29",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In a monohybrid cross of heterozygous tall (Tt) pea plants, what phenotypic ratio is expected in the F₂ generation?",
+   "options": [
+    "Three tall plants to one dwarf plant",
+    "Four tall plants and no dwarf plant",
+    "One tall plant to three dwarf plants",
+    "Two tall plants to two dwarf plants"
+   ],
+   "answer": 0,
+   "explain": "A heterozygous (Tt) × heterozygous (Tt) cross gives a 3:1 phenotypic ratio of tall to dwarf plants in the F₂ generation.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8235a0df65",
+   "date": "2026-12-29",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In human oogenesis, how many functional ova are produced from one primary oocyte?",
+   "options": [
+    "Eight mature ova",
+    "Four mature ova",
+    "One mature ovum",
+    "Two mature ova"
+   ],
+   "answer": 2,
+   "explain": "Each primary oocyte completes meiosis to yield a single mature ovum and typically three polar bodies, so only one functional egg is formed.",
+   "topic": "Reproduction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "dc178c454a9",
    "date": "2026-12-28",
@@ -30880,6 +31806,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-28",
- "subjects_on": "2026-12-28",
- "subjects_n": 6
+ "subjects_on": "2026-12-29",
+ "subjects_n": 31
 };
