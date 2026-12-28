@@ -243,6 +243,142 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "a843b8285e9",
+   "date": "2026-12-28",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For an ideal gas undergoing a reversible isentropic process, which relation between pressure (P) and volume (V) is correct?",
+   "options": [
+    "P/T = constant (ideal gas)",
+    "PV^γ = constant",
+    "PV = constant (isothermal)",
+    "V/T = constant (ideal gas)"
+   ],
+   "answer": 1,
+   "explain": "In an isentropic (adiabatic and reversible) process for an ideal gas, PV^γ remains constant, where γ is the specific heat ratio.",
+   "topic": "Thermodynamics, fluids & heat transfer",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3cf5858e4d",
+   "date": "2026-12-28",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a simply supported beam with a central point load, where does the maximum bending stress occur?",
+   "options": [
+    "At the supports surface",
+    "At the load application point",
+    "At the neutral axis",
+    "At the mid‑span surface"
+   ],
+   "answer": 3,
+   "explain": "The bending moment is greatest at the mid‑span, so the extreme fibers there experience the maximum bending stress.",
+   "topic": "Strength of materials & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a51e0de44fa",
+   "date": "2026-12-28",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the width of a standard badminton court for doubles play?",
+   "options": [
+    "6.4 m",
+    "5.5 m",
+    "5.18 m",
+    "6.1 m"
+   ],
+   "answer": 3,
+   "explain": "The doubles court width is 6.1 m; singles uses the narrower 5.18 m.",
+   "topic": "Games, rules & measurements",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8ea6dd744d",
+   "date": "2026-12-28",
+   "subject": "Physical Education: Sports & Training",
+   "exams": [
+    "Physical Education",
+    "JKSSB",
+    "Universities & Entrances"
+   ],
+   "q": "What is the recommended compression depth for chest compressions during adult CPR according to the latest guidelines?",
+   "options": [
+    "6-7 cm",
+    "3-4 cm",
+    "4-5 cm",
+    "5-6 cm"
+   ],
+   "answer": 3,
+   "explain": "Current CPR guidelines advise a compression depth of 5–6 cm for adult victims.",
+   "topic": "Fitness, nutrition & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a01884ea195",
+   "date": "2026-12-28",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard colour code for the protective earth (PE) conductor in Indian wiring?",
+   "options": [
+    "Blue colour",
+    "Green yellow",
+    "Red colour",
+    "Black colour"
+   ],
+   "answer": 1,
+   "explain": "The protective earth conductor is identified by a green‑yellow colour band as per IS 3048.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afa17b50256",
+   "date": "2026-12-28",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which semiconductor device is commonly used to obtain a fixed 5 V regulated output?",
+   "options": [
+    "LED device",
+    "Zener diode",
+    "MOSFET transistor",
+    "SCR device"
+   ],
+   "answer": 1,
+   "explain": "A Zener diode with a 5 V breakdown voltage is used as a simple voltage regulator.",
+   "topic": "Electronic components & circuits",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d8835cfd0bc",
    "date": "2026-12-27",
    "subject": "Quant",
@@ -30745,5 +30881,5 @@ window.CA_DATA = {
  "news": [],
  "drafted_on": "2026-12-28",
  "subjects_on": "2026-12-28",
- "subjects_n": 0
+ "subjects_n": 6
 };
