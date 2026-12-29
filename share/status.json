@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "ai_fail_days": 1,
- "ai_new": 0,
+ "ai_fail_days": 0,
+ "ai_new": 36,
  "computed_new": 10,
- "total": 1284
+ "total": 1320
 }

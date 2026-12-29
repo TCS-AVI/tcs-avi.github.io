@@ -243,6 +243,606 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "acb89ce9081",
+   "date": "2026-12-30",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which of the following 0.1 M solutions has the highest pH?",
+   "options": [
+    "0.1 M CH₃COOH",
+    "0.1 M HCl",
+    "0.1 M NaOH",
+    "0.1 M NH₃"
+   ],
+   "answer": 2,
+   "explain": "NaOH is a strong base and gives a pH around 13, higher than the acidic or weakly basic solutions listed.",
+   "topic": "Acids, bases & salts",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5b26bb6d46",
+   "date": "2026-12-30",
+   "subject": "School: Class 10 Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which metal will NOT displace copper from CuSO₄ solution?",
+   "options": [
+    "Iron",
+    "Silver",
+    "Aluminium",
+    "Zinc"
+   ],
+   "answer": 1,
+   "explain": "Silver is less reactive than copper in the activity series, so it cannot reduce Cu²⁺ to copper metal.",
+   "topic": "Metals & non-metals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa837f90861",
+   "date": "2026-12-30",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A wire of length L and cross‑section A has resistance R. If its length is doubled and its cross‑section is halved, what is the new resistance?",
+   "options": [
+    "R/2",
+    "4R",
+    "R",
+    "2R"
+   ],
+   "answer": 1,
+   "explain": "Resistance R = ρL/A. New resistance R' = ρ(2L)/(A/2) = 4ρL/A = 4R.",
+   "topic": "Current electricity",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab7733364e9",
+   "date": "2026-12-30",
+   "subject": "School: Class 12 Physics",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A circular loop of radius r rotates with angular speed ω in a uniform magnetic field B, the axis of rotation being perpendicular to the field. What is the maximum emf induced in the loop?",
+   "options": [
+    "2Bπr^2 ω",
+    "Bπr ω",
+    "½Bπr^2 ω",
+    "Bπr^2 ω"
+   ],
+   "answer": 3,
+   "explain": "The magnetic flux is Φ = B·A·cosθ = Bπr²cosθ; emf = |dΦ/dt| = Bπr²ω at θ = 90°, giving the maximum emf Bπr²ω.",
+   "topic": "Magnetism & induction",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae8fd22fce4",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Automobile Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a four‑stroke internal combustion engine, which stroke directly follows the compression stroke?",
+   "options": [
+    "Compression stroke",
+    "Exhaust stroke",
+    "Intake stroke",
+    "Power stroke"
+   ],
+   "answer": 3,
+   "explain": "After the air‑fuel mixture is compressed, the spark ignites it, producing the power (combustion) stroke.",
+   "topic": "Automobile engineering",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a0c486edcf5",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Automobile Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A gear train has a driving gear with 20 teeth and a driven gear with 40 teeth. What is the speed ratio of the driven gear to the driving gear?",
+   "options": [
+    "Double speed",
+    "Quarter speed",
+    "Same speed",
+    "Half speed"
+   ],
+   "answer": 3,
+   "explain": "The speed ratio is the inverse of the tooth count ratio: 20/40 = 0.5, so the driven gear turns at half the speed of the driver.",
+   "topic": "Automobile engineering",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5a8283321f",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "For a passive RC low‑pass filter with R = 1 kΩ and C = 0.1 µF, what is the –3 dB cutoff frequency (in Hz)?",
+   "options": [
+    "1.59 Hz",
+    "15.9 kHz",
+    "1.59 kHz",
+    "159 Hz"
+   ],
+   "answer": 2,
+   "explain": "The cutoff frequency is f_c = 1/(2πRC) = 1/(2π·1000·0.1×10⁻⁶) ≈ 1.59 kHz.",
+   "topic": "Analog electronics & communication",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a58b5d8d929",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Electronics & Communication Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A double‑sideband amplitude‑modulated (DSB‑AM) signal has a carrier of 10 MHz and an audio modulating signal with a maximum frequency of 5 kHz. What is the total bandwidth of the transmitted AM signal?",
+   "options": [
+    "5 kHz",
+    "10 kHz",
+    "20 kHz",
+    "15 kHz"
+   ],
+   "answer": 1,
+   "explain": "AM bandwidth equals twice the highest audio frequency: 2 × 5 kHz = 10 kHz.",
+   "topic": "Analog electronics & communication",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac8f4c778eb",
+   "date": "2026-12-30",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Under the Apprentices Act, 1961, which body maintains the official register of apprentices under the National Apprenticeship Promotion Scheme (NAPS)?",
+   "options": [
+    "National Skill Development Corp.",
+    "Ministry of Skill Development",
+    "Directorate General of Training",
+    "Ministry of Labour"
+   ],
+   "answer": 2,
+   "explain": "The Directorate General of Training (DGT), operating under the Ministry of Skill Development and Entrepreneurship, keeps the central register of all apprentices under NAPS.",
+   "topic": "Apprentices Act & NAPS",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9426b1331c",
+   "date": "2026-12-30",
+   "subject": "ITI: Apprenticeship & Employability",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In the National Skills Qualifications Framework (NSQF), a National Certificate (NC) awarded by NCVT corresponds to which level?",
+   "options": [
+    "Level 5 – Advanced technical qualification",
+    "Level 2 – foundational vocational skills",
+    "Level 4 – National Diploma in a trade",
+    "Level 3 – National Certificate in a trade"
+   ],
+   "answer": 3,
+   "explain": "NCVT’s National Certificate is mapped to NSQF Level 3, while the National Diploma aligns with Level 4.",
+   "topic": "NCVT, NSQF & training system",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aee311d0ab7",
+   "date": "2026-12-30",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "According to the Bharatiya Sakshya Adhiniyam 2023, a confession made to a police officer is inadmissible under which section?",
+   "options": [
+    "Section 45",
+    "Section 32",
+    "Section 55 (as amended)",
+    "Section 25"
+   ],
+   "answer": 3,
+   "explain": "Section 25 of the BSA states that a confession recorded by a police officer cannot be used as evidence in court.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a17f4ebeb04",
+   "date": "2026-12-30",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article of the Indian Constitution guarantees the right to a fair trial?",
+   "options": [
+    "Article 32",
+    "Article 21",
+    "Article 19(1)(d)",
+    "Article 14"
+   ],
+   "answer": 1,
+   "explain": "Article 21, while guaranteeing life and personal liberty, has been interpreted by the Supreme Court to include the right to a fair and speedy trial.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "af96bc252c0",
+   "date": "2026-12-30",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which of the following is NOT a ground for granting anticipatory bail under the Bharatiya Nagarik Suraksha Sanhita 2023?",
+   "options": [
+    "Prior conviction for similar offence",
+    "Threat to life",
+    "Fear of arrest",
+    "Possibility of tampering with evidence"
+   ],
+   "answer": 0,
+   "explain": "A prior conviction is not a statutory ground for anticipatory bail; the grounds focus on fear of arrest, threat to life, and evidence tampering.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a263e194489",
+   "date": "2026-12-30",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which ISO paper size has an area of exactly 1 square metre?",
+   "options": [
+    "A1 (594 mm × 841 mm)",
+    "A3 (297 mm × 420 mm)",
+    "A0",
+    "A2 (420 mm × 594 mm)"
+   ],
+   "answer": 2,
+   "explain": "ISO A0 measures 841 mm × 1189 mm, giving an area of 1 m²; larger sizes are derived by halving the area.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aab10f7ed4f",
+   "date": "2026-12-30",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In the ISO metric thread designation M10×1.5, what does the ‘1.5’ denote?",
+   "options": [
+    "Pitch in millimetres",
+    "Thread depth in millimetres",
+    "Minor diameter of the thread in millimetres",
+    "Major diameter of the thread in millimetres"
+   ],
+   "answer": 0,
+   "explain": "The second number in an ISO metric thread size is the pitch, i.e., the distance between adjacent thread crests, measured in mm.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a585d289954",
+   "date": "2026-12-30",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard pitch (threads per inch) of a 1/2‑inch Whitworth screw thread?",
+   "options": [
+    "8 threads per inch",
+    "12 threads per inch",
+    "10 threads per inch",
+    "14 threads per inch"
+   ],
+   "answer": 1,
+   "explain": "The British Standard Whitworth (BSW) coarse thread for a 1/2‑inch diameter has a pitch of 12 tpi.",
+   "topic": "Fitter & measuring",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7fb9246865",
+   "date": "2026-12-30",
+   "subject": "ITI: Mechanical Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In shielded metal arc welding (SMAW), which electrode coating is designated for general‑purpose welding of mild steel in all positions?",
+   "options": [
+    "E6010",
+    "E7024",
+    "E6011",
+    "E6013"
+   ],
+   "answer": 3,
+   "explain": "E6013 electrodes have a cellulose‑based coating that provides a stable arc and is suitable for all‑position welding of mild steel.",
+   "topic": "Welding & sheet metal",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a125b8c7a83",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "At sea level the speed of sound is about 340 m/s. What Mach number corresponds to a velocity of 170 m/s?",
+   "options": [
+    "2.0 (supersonic)",
+    "0.5",
+    "0.25 (quarter Mach)",
+    "1.0 (sonic)"
+   ],
+   "answer": 1,
+   "explain": "Mach number = object speed / speed of sound = 170 / 340 = 0.5.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab011d5037d",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a balanced three‑phase Y‑connected load, each phase impedance is 10 Ω. If the line‑to‑line voltage is 400 V (rms), what is the magnitude of the line current?",
+   "options": [
+    "28.3 A",
+    "20.0 A",
+    "approximately 34.6 A",
+    "23.1 A"
+   ],
+   "answer": 3,
+   "explain": "Phase voltage = 400 V / √3 ≈ 231 V; line current = 231 V / 10 Ω ≈ 23.1 A.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab687d89946",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "A 3‑phase transformer has a no‑load loss of 1.2 kW and a full‑load loss of 4.8 kW at its rated capacity of 150 kVA. What is its efficiency at full load and unity power factor?",
+   "options": [
+    "about 97.5 %",
+    "96.2 %",
+    "94.0 %",
+    "95.0 %"
+   ],
+   "answer": 1,
+   "explain": "Output power = 150 kW; total loss = 1.2 kW + 4.8 kW = 6 kW; efficiency = 150 / 156 ≈ 96.2 %.",
+   "topic": "Power systems & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a97eacd2e6a",
+   "date": "2026-12-30",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Who commanded the British East India Company forces at the Battle of Plassey in 1757?",
+   "options": [
+    "Robert Clive",
+    "Lord Cornwallis",
+    "Warren Hastings",
+    "William Pitt"
+   ],
+   "answer": 0,
+   "explain": "Robert Clive led the Company troops and secured victory over Siraj‑ud‑daula at Plassey.",
+   "topic": "History",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a58e45cf928",
+   "date": "2026-12-30",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which fundamental right under Part III of the Indian Constitution guarantees equality before the law?",
+   "options": [
+    "Right against Exploitation",
+    "Right to Education",
+    "Right to Equality",
+    "Right to Freedom"
+   ],
+   "answer": 2,
+   "explain": "Article 14 provides that the State shall not deny any person equality before the law or equal protection of the laws.",
+   "topic": "Political science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8209268794",
+   "date": "2026-12-30",
+   "subject": "Engineering: Computer Science",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "What is the worst‑case time complexity of searching for a key in a balanced AVL tree containing n nodes?",
+   "options": [
+    "Θ(n)",
+    "Θ(n log n)",
+    "Θ(log n)",
+    "Θ(1)"
+   ],
+   "answer": 2,
+   "explain": "In a height‑balanced AVL tree the height is O(log n), so a binary‑search lookup takes Θ(log n) time.",
+   "topic": "Data structures & algorithms",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5522f4003a",
+   "date": "2026-12-30",
+   "subject": "Engineering: Computer Science",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "Which statement correctly describes the two‑phase locking (2PL) protocol used in DBMS concurrency control?",
+   "options": [
+    "Locks are released only after all locks have been acquired and the transaction has committed",
+    "Locks are released only after all locks have been acquired",
+    "Locks are never released",
+    "Locks are released immediately after use"
+   ],
+   "answer": 1,
+   "explain": "2PL requires a transaction to acquire all needed locks before releasing any; the release phase begins after the growing phase ends.",
+   "topic": "OS, DBMS & networks",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a08cca2cbd5",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the typical specific gravity of ordinary Portland cement (OPC) used in Indian construction?",
+   "options": [
+    "2.30",
+    "2.65",
+    "3.15",
+    "3.80"
+   ],
+   "answer": 2,
+   "explain": "Ordinary Portland cement has a specific gravity of about 3.15, indicating it is roughly three times as dense as water.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa381c0a999",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "How many address lines are required to uniquely address 64 KB of memory in a byte‑addressable system?",
+   "options": [
+    "18 bits",
+    "20 bits",
+    "16",
+    "17 bits"
+   ],
+   "answer": 2,
+   "explain": "64 KB equals 2^16 bytes, so 16 address lines are needed to address each byte uniquely.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac97e014678",
+   "date": "2026-12-30",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which format specifier is used in C's printf to display a pointer value?",
+   "options": [
+    "%ld",
+    "%s",
+    "%p",
+    "%x"
+   ],
+   "answer": 2,
+   "explain": "%p prints the address stored in a pointer in an implementation‑defined format.",
+   "topic": "Programming, networks & databases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d7b942529ef",
    "date": "2026-12-29",
    "subject": "Quant",
@@ -1455,6 +2055,254 @@ window.CA_DATA = {
     "Incorrect; Delhi High Court did not constitute it.",
     "Incorrect; National Green Tribunal is not mentioned.",
     "Incorrect; Central Vigilance Commission is not mentioned."
+   ]
+  },
+  {
+   "id": "aa34cfe30f5",
+   "date": "2026-12-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "In which city did the President of India attend the convocation ceremony of Biju Patnaik University of Technology?",
+   "options": [
+    "Rourkela",
+    "Bhubaneswar",
+    "Cuttack",
+    "Sambalpur"
+   ],
+   "answer": 0,
+   "explain": "The President of India attended the convocation ceremony of Biju Patnaik University of Technology in Rourkela. No other city is mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811",
+   "verified": false,
+   "why": [
+    "Correct; Rourkela is specifically mentioned in the headline.",
+    "Incorrect; Bhubaneswar is not mentioned in the headline.",
+    "Incorrect; Cuttack is not mentioned in the headline.",
+    "Incorrect; Sambalpur is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a8f0ff03d9c",
+   "date": "2026-12-29",
+   "subject": "J&K: General Awareness",
+   "exams": [
+    "JKSSB",
+    "JKPSC",
+    "SSC"
+   ],
+   "q": "The Ministry of Mines has launched which tranche/phase of limestone block auctions in Jammu and Kashmir?",
+   "options": [
+    "First tranche",
+    "Second tranche",
+    "Third tranche",
+    "Fourth tranche"
+   ],
+   "answer": 2,
+   "explain": "The Ministry of Mines initiated the third phase/tranche of limestone block auctions in Jammu and Kashmir. The headline explicitly identifies it as the third phase.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356810",
+   "verified": false,
+   "why": [
+    "Incorrect; it is not the first phase according to the headline.",
+    "Incorrect; it is not the second phase according to the headline.",
+    "Correct; the headline clearly mentions the third phase of the auction.",
+    "Incorrect; it is not the fourth phase according to the headline."
+   ]
+  },
+  {
+   "id": "a3a6fd713a4",
+   "date": "2026-12-29",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "Banking",
+    "SSC",
+    "Railways"
+   ],
+   "q": "Which pension scheme recently achieved the historic milestone of crossing over 10 crore total enrolments?",
+   "options": [
+    "Pradhan Mantri Shram Yogi Maandhan",
+    "Atal Pension Yojana",
+    "National Pension Scheme",
+    "Pradhan Mantri Vaya Vandana Yojana"
+   ],
+   "answer": 1,
+   "explain": "Atal Pension Yojana achieved a historic milestone by exceeding 10 crore total enrolments. The headline attributes this feat specifically to Atal Pension Yojana.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+   "verified": false,
+   "why": [
+    "Incorrect; PM-SYM is not mentioned in the headline.",
+    "Correct; Atal Pension Yojana reached over 10 crore total enrolments.",
+    "Incorrect; NPS is not mentioned in the headline.",
+    "Incorrect; PMVVY is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2c4c384025",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "JKPSC"
+   ],
+   "q": "The National Human Rights Commission (NHRC) recently took suo motu cognizance of a militant attack in which district of Manipur?",
+   "options": [
+    "Churachandpur",
+    "Kamjong",
+    "Imphal East",
+    "Thoubal"
+   ],
+   "answer": 1,
+   "explain": "The NHRC took suo motu cognizance of reports of a militant attack in Kamjong district of Manipur. The incident led to seven deaths and two injuries.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356757",
+   "verified": false,
+   "why": [
+    "Incorrect; Churachandpur is not mentioned in the headline.",
+    "Correct; the headline specifies Kamjong district in Manipur.",
+    "Incorrect; Imphal East is not mentioned in the headline.",
+    "Incorrect; Thoubal is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a6a735be0b3",
+   "date": "2026-12-29",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Union Minister Shri Manohar Lal chaired the meeting of the Parliamentary Consultative Committee for which initiative?",
+   "options": [
+    "Pradhan Mantri Awas Yojana–Gramin",
+    "Pradhan Mantri Awas Yojana–Urban",
+    "Smart Cities Mission",
+    "AMRUT Mission"
+   ],
+   "answer": 1,
+   "explain": "Union Minister Shri Manohar Lal chaired the meeting of the Parliamentary Consultative Committee on Pradhan Mantri Awas Yojana–Urban. No other housing or urban mission is referenced.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356780",
+   "verified": false,
+   "why": [
+    "Incorrect; the meeting was not held for PMAY-Gramin.",
+    "Correct; the headline explicitly specifies Pradhan Mantri Awas Yojana–Urban.",
+    "Incorrect; Smart Cities Mission is not mentioned in the headline.",
+    "Incorrect; AMRUT Mission is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a7416ebe8fb",
+   "date": "2026-12-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways"
+   ],
+   "q": "In whose memory did the Lok Sabha Speaker recently release a commemorative postage stamp?",
+   "options": [
+    "Shri K. R. Malkani",
+    "Shri Atal Bihari Vajpayee",
+    "Shri Syama Prasad Mookerjee",
+    "Shri Deendayal Upadhyaya"
+   ],
+   "answer": 0,
+   "explain": "A commemorative postage stamp was released by the Lok Sabha Speaker in memory of Shri K. R. Malkani. No other personalities are mentioned in the headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+   "verified": false,
+   "why": [
+    "Correct; the commemorative stamp was released in memory of Shri K. R. Malkani.",
+    "Incorrect; Shri Atal Bihari Vajpayee is not mentioned.",
+    "Incorrect; Shri Syama Prasad Mookerjee is not mentioned.",
+    "Incorrect; Shri Deendayal Upadhyaya is not mentioned."
+   ]
+  },
+  {
+   "id": "acbf64c390a",
+   "date": "2026-12-29",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC"
+   ],
+   "q": "With which company did NIFTEM-Kundli partner to boost skill development and employment opportunities in the food processing sector?",
+   "options": [
+    "Haldiram's",
+    "Bikaji Foods",
+    "Bikanervala",
+    "Balaji Wafers"
+   ],
+   "answer": 1,
+   "explain": "NIFTEM-Kundli partnered with Bikaji Foods to promote skill development and employment opportunities in the food processing sector. Other snack/food brands are not stated.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356775",
+   "verified": false,
+   "why": [
+    "Incorrect; Haldiram's is not mentioned in the headline.",
+    "Correct; Bikaji Foods is explicitly mentioned as the partner entity.",
+    "Incorrect; Bikanervala is not mentioned in the headline.",
+    "Incorrect; Balaji Wafers is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a0080f2013f",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the recent legislative developments:\n1. Parliament passed the National Anti-Doping (Amendment) Bill 2026.\n2. Dr. Mansukh Mandaviya reiterated the government's commitment to clean sports.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Both statements are accurate based on the headline. Parliament passed the National Anti-Doping (Amendment) Bill 2026, and Dr. Mansukh Mandaviya reiterated the Modi government's commitment to clean sports.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747",
+   "verified": false,
+   "why": [
+    "Incorrect; statement 2 is also directly supported by the headline.",
+    "Incorrect; statement 1 is also directly supported by the headline.",
+    "Correct; both statements 1 and 2 reflect facts directly present in the headline.",
+    "Incorrect; neither statement is contradictory to the headline."
+   ]
+  },
+  {
+   "id": "aab7db6bf10",
+   "date": "2026-12-29",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking"
+   ],
+   "q": "Which Union Ministry has strengthened the eldercare ecosystem to address the growing demand for senior citizen care?",
+   "options": [
+    "Ministry of Health and Family Welfare",
+    "Ministry of Social Justice and Empowerment",
+    "Ministry of Women and Child Development",
+    "Ministry of Rural Development"
+   ],
+   "answer": 1,
+   "explain": "The Ministry of Social Justice and Empowerment has strengthened the eldercare ecosystem to meet the rising demand for senior citizens' care. No other ministry is cited.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732",
+   "verified": false,
+   "why": [
+    "Incorrect; the Ministry of Health and Family Welfare is not mentioned.",
+    "Correct; the headline specifies the Ministry of Social Justice and Empowerment.",
+    "Incorrect; the Ministry of Women and Child Development is not mentioned.",
+    "Incorrect; the Ministry of Rural Development is not mentioned."
    ]
   },
   {
@@ -32334,7 +33182,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-29",
+ "drafted_on": "2026-12-30",
  "subjects_on": "2026-12-30",
- "subjects_n": 0
+ "subjects_n": 27
 };
