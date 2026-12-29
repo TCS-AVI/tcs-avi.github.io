@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d6342110d97",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of 5 consecutive integers is 85. The smallest of them is:",
+   "options": [
+    "15",
+    "17",
+    "16",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "Middle = 85/5 = 17; smallest = 15.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d07d23db925",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two angles of a triangle are 58 degrees and 79 degrees. The third angle is:",
+   "options": [
+    "43 degrees",
+    "63 degrees",
+    "53 degrees",
+    "33 degrees"
+   ],
+   "answer": 0,
+   "explain": "180 - 58 - 79 = 43.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0dc29f6098",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 1200 is sold for Rs 1320. The profit percent is:",
+   "options": [
+    "10%",
+    "5%",
+    "15%",
+    "20%"
+   ],
+   "answer": 0,
+   "explain": "Profit = 120; % = 120/1200 x 100 = 10%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da345d825ec",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 4:9 = 20:x, then x equals:",
+   "options": [
+    "50",
+    "45",
+    "35",
+    "47"
+   ],
+   "answer": 1,
+   "explain": "x = 9 x 20/4 = 45.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d5fcd30b6ba",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The sum of the first 10 terms of the AP 5, 8, 11, ... is:",
+   "options": [
+    "278",
+    "166",
+    "204",
+    "185"
+   ],
+   "answer": 3,
+   "explain": "S = n/2 [2a + (n-1)d] = 185.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d177aea5d37",
+   "date": "2026-12-30",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 10 years old and his father is 40 years old. After 8 years, the sum of their ages will be:",
+   "options": [
+    "58",
+    "50",
+    "74",
+    "66"
+   ],
+   "answer": 3,
+   "explain": "(10+8) + (40+8) = 66.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d6da34e9de8",
+   "date": "2026-12-30",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A student ranks 15th from the top in a class of 21. What is his rank from the bottom?",
+   "options": [
+    "8th",
+    "6th",
+    "15th",
+    "7th"
+   ],
+   "answer": 3,
+   "explain": "Rank from bottom = 21 - 15 + 1 = 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2979857726",
+   "date": "2026-12-30",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Ravi is the brother of Anita. Anita is the daughter of Vikram. How is Ravi related to Vikram?",
+   "options": [
+    "Brother",
+    "Son",
+    "Nephew",
+    "Father"
+   ],
+   "answer": 1,
+   "explain": "Ravi is the brother of Vikram's daughter Anita, so Ravi is Vikram's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d7316963491",
+   "date": "2026-12-30",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Chef : Kitchen :: Student : ?",
+   "options": [
+    "Garden",
+    "Classroom",
+    "Office",
+    "Shop"
+   ],
+   "answer": 1,
+   "explain": "Chef goes with Kitchen in the same way that Student goes with Classroom.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d653db9f87e",
+   "date": "2026-12-30",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In the arrangement S Y M C Z I D N, which letter is the 4th from the left?",
+   "options": [
+    "S",
+    "M",
+    "Y",
+    "C"
+   ],
+   "answer": 3,
+   "explain": "Count 4 places from the left: C.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d7b942529ef",
    "date": "2026-12-29",
@@ -32095,6 +32335,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-29",
- "subjects_on": "2026-12-29",
- "subjects_n": 31
+ "subjects_on": "2026-12-30",
+ "subjects_n": 0
 };
