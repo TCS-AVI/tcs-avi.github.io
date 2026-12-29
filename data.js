@@ -929,6 +929,295 @@ window.CA_DATA = {
    "source": "AI-drafted, cross-checked by a second model, unverified"
   },
   {
+   "id": "a16bd6bc384",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Who chaired the meeting on the Mahanadi water sharing dispute between Odisha and Chhattisgarh, held in the presence of Union Jal Shakti Minister C.R. Patil?",
+   "options": [
+    "Narendra Modi",
+    "Amit Shah",
+    "Rajnath Singh",
+    "Nitin Gadkari"
+   ],
+   "answer": 1,
+   "explain": "Union Home and Cooperation Minister Amit Shah chaired the meeting on Mahanadi water sharing between Odisha and Chhattisgarh. The meeting was held in the presence of Union Jal Shakti Minister C.R. Patil.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356173",
+   "verified": false,
+   "why": [
+    "Incorrect; Narendra Modi did not chair this meeting.",
+    "Correct; Amit Shah chaired the meeting between Odisha and Chhattisgarh.",
+    "Incorrect; Rajnath Singh is not mentioned.",
+    "Incorrect; Nitin Gadkari is not mentioned."
+   ]
+  },
+  {
+   "id": "aa6e8ec9dd5",
+   "date": "2026-12-29",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "How much amount was disbursed under various components of the NAMASTE scheme in the year 2026?",
+   "options": [
+    "Rs 51.20 crore",
+    "Rs 75.00 crore",
+    "Rs 91.46 crore",
+    "Rs 112.50 crore"
+   ],
+   "answer": 2,
+   "explain": "According to the official announcement, Rs 91.46 crore was disbursed under various components of the NAMASTE scheme in 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356183",
+   "verified": false,
+   "why": [
+    "Incorrect; Rs 51.20 crore is not the amount disbursed.",
+    "Incorrect; Rs 75.00 crore is not stated in the headline.",
+    "Correct; Rs 91.46 crore was disbursed under the NAMASTE scheme.",
+    "Incorrect; Rs 112.50 crore is incorrect."
+   ]
+  },
+  {
+   "id": "aa594a9dcaa",
+   "date": "2026-12-29",
+   "subject": "Defence",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who recently took charge as the Controller of Personnel Services?",
+   "options": [
+    "Vice Admiral Rahul Vilas Gokhale",
+    "Vice Admiral Dinesh K. Tripathi",
+    "Vice Admiral Sanjay Jasjit Singh",
+    "Vice Admiral Suraj Berry"
+   ],
+   "answer": 0,
+   "explain": "Vice Admiral Rahul Vilas Gokhale has assumed charge as the Controller of Personnel Services.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356192",
+   "verified": false,
+   "why": [
+    "Correct; Vice Admiral Rahul Vilas Gokhale assumed charge as Controller of Personnel Services.",
+    "Incorrect; Not mentioned in the headline.",
+    "Incorrect; Not mentioned in the headline.",
+    "Incorrect; Not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a5332a9de3a",
+   "date": "2026-12-29",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Nasha Mukt Bharat Abhiyaan (NMBA) as per data recorded up to 28 December 2026:\n1. It reached more than 36.82 crore people.\n2. The reach included 14.84 crore youth and 11.78 crore women.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Under the leadership of Prime Minister Narendra Modi, the Nasha Mukt Bharat Abhiyaan (NMBA) reached over 36.82 crore people as per data recorded up to 28 December 2026. This outreach specifically included 14.84 crore youth and 11.78 crore women.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356209",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also correct.",
+    "Incorrect; Statement 1 is also correct.",
+    "Correct; Both statements accurately reflect the official figures.",
+    "Incorrect; Both statements are factually correct as per the headline."
+   ]
+  },
+  {
+   "id": "ac5adfce1db",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 'Prashasan Gaon Ki Ore' 2026 campaign concluded on the occasion of which day?",
+   "options": [
+    "National Panchayati Raj Day",
+    "Civil Services Day",
+    "Good Governance Day",
+    "Constitution Day"
+   ],
+   "answer": 2,
+   "explain": "The 'Prashasan Gaon Ki Ore' 2026 campaign concluded with notable achievements on the occasion of Good Governance Day (सुशासन दिवस).",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356181",
+   "verified": false,
+   "why": [
+    "Incorrect; It was not concluded on National Panchayati Raj Day.",
+    "Incorrect; Civil Services Day is not mentioned.",
+    "Correct; The campaign concluded on the occasion of Good Governance Day.",
+    "Incorrect; Constitution Day is not mentioned."
+   ]
+  },
+  {
+   "id": "a923ae1844e",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Which bill was introduced by the government to strengthen India's design protection framework?",
+   "options": [
+    "Designs (Amendment) Bill, 2026",
+    "Patents (Amendment) Bill, 2026",
+    "Copyright (Amendment) Bill, 2026",
+    "Trademarks (Amendment) Bill, 2026"
+   ],
+   "answer": 0,
+   "explain": "The government introduced the Designs (Amendment) Bill, 2026 to strengthen India's design protection framework.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356134",
+   "verified": false,
+   "why": [
+    "Correct; The Designs (Amendment) Bill, 2026 was introduced.",
+    "Incorrect; Patents (Amendment) Bill is not mentioned.",
+    "Incorrect; Copyright (Amendment) Bill is not mentioned.",
+    "Incorrect; Trademarks (Amendment) Bill is not mentioned."
+   ]
+  },
+  {
+   "id": "a4d3edfdda2",
+   "date": "2026-12-29",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the first virtual PRAVAS meeting:\n1. It was chaired by Minister of State for Civil Aviation, Murlidhar Mohol.\n2. Its objective was to strengthen connectivity and development in Union Territories.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Minister of State for Civil Aviation Murlidhar Mohol chaired the first virtual PRAVAS meeting. The meeting aimed at strengthening connectivity and development across Union Territories.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356099",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also correct.",
+    "Incorrect; Statement 1 is also correct.",
+    "Correct; Both statements are directly supported by the headline.",
+    "Incorrect; Both statements are factually correct."
+   ]
+  },
+  {
+   "id": "a677aadf40d",
+   "date": "2026-12-29",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "According to official announcements, how many downloads has the Aadhaar app achieved?",
+   "options": [
+    "1 crore",
+    "5 crore",
+    "10 crore",
+    "25 crore"
+   ],
+   "answer": 2,
+   "explain": "The Aadhaar app achieved 10 crore downloads, facilitating doorstep and digital services at users' fingertips.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356066",
+   "verified": false,
+   "why": [
+    "Incorrect; 1 crore is not the reported milestone.",
+    "Incorrect; 5 crore is incorrect.",
+    "Correct; The Aadhaar app reached 10 crore downloads.",
+    "Incorrect; 25 crore is not stated in the headline."
+   ]
+  },
+  {
+   "id": "acbafe20105",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the Tobacco Board (Amendment) Bill, 2026:\n1. It was introduced in the Lok Sabha.\n2. It proposes to increase the representation of farmers in the Tobacco Board from six to eight.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "The Tobacco Board (Amendment) Bill, 2026 was introduced in the Lok Sabha. The bill proposes to increase the representation of farmers in the Tobacco Board from six to eight.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356212",
+   "verified": false,
+   "why": [
+    "Incorrect; Statement 2 is also true.",
+    "Incorrect; Statement 1 is also true.",
+    "Correct; Both statements are stated explicitly in the headline.",
+    "Incorrect; Both statements are accurate."
+   ]
+  },
+  {
+   "id": "a8b53f7e68b",
+   "date": "2026-12-29",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "A Special Investigation Commission constituted by which body has invited suggestions and information from the general public regarding matters related to 'Vantara'?",
+   "options": [
+    "Supreme Court",
+    "Delhi High Court",
+    "National Green Tribunal",
+    "Central Vigilance Commission"
+   ],
+   "answer": 0,
+   "explain": "A Special Investigation Commission constituted by the Supreme Court of India has sought suggestions and information from the public on matters related to Vantara.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356021",
+   "verified": false,
+   "why": [
+    "Correct; The Special Investigation Commission was constituted by the Supreme Court.",
+    "Incorrect; Delhi High Court did not constitute it.",
+    "Incorrect; National Green Tribunal is not mentioned.",
+    "Incorrect; Central Vigilance Commission is not mentioned."
+   ]
+  },
+  {
    "id": "dc178c454a9",
    "date": "2026-12-28",
    "subject": "Quant",
@@ -31805,7 +32094,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-28",
+ "drafted_on": "2026-12-29",
  "subjects_on": "2026-12-29",
  "subjects_n": 31
 };
