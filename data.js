@@ -1,7 +1,539 @@
 window.CA_DATA = {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "d84c57ed55b",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "If 7x + 12 = 124, the value of x is:",
+   "options": [
+    "15",
+    "16",
+    "18",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "x = (124 - 12)/7 = 16.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "db23ef6d78c",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two trains of total length 100 m run in opposite directions at 80 km/h and 40 km/h. The time they take to cross each other is (in seconds):",
+   "options": [
+    "2",
+    "8",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "Relative speed = 120 km/h = 33.33 m/s; time = 100/33.33 = 3 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0704aa7e2f",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The HCF of 20 and 12 is:",
+   "options": [
+    "3",
+    "14",
+    "9",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "HCF(20,12) = 4.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3527199c09",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 500 is sold for Rs 625. The profit percent is:",
+   "options": [
+    "25%",
+    "30%",
+    "20%",
+    "50%"
+   ],
+   "answer": 0,
+   "explain": "Profit = 125; % = 125/500 x 100 = 25%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "ddc95273d70",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The area of a triangle with base 8 cm and height 9 cm is (sq cm):",
+   "options": [
+    "26",
+    "36",
+    "38",
+    "37"
+   ],
+   "answer": 1,
+   "explain": "Area = 1/2 x 8 x 9 = 36.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc88b64c7d2",
+   "date": "2026-12-31",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The average of 6 numbers is 20. If one number, 35, is removed, the average of the remaining numbers is:",
+   "options": [
+    "21",
+    "20",
+    "19",
+    "17"
+   ],
+   "answer": 3,
+   "explain": "Sum = 120; remaining sum = 85; average = 17.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d259c23447b",
+   "date": "2026-12-31",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Ravi is the brother of Pooja. Pooja is the daughter of Rakesh. How is Ravi related to Rakesh?",
+   "options": [
+    "Nephew",
+    "Son",
+    "Brother",
+    "Father"
+   ],
+   "answer": 1,
+   "explain": "Ravi is the brother of Rakesh's daughter Pooja, so Ravi is Rakesh's son.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d15690f3a2d",
+   "date": "2026-12-31",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a certain code, each letter is moved 5 place(s) forward. How is STUDY written in that code?",
+   "options": [
+    "YZAJE",
+    "ZABKF",
+    "WXYHC",
+    "XYZID"
+   ],
+   "answer": 3,
+   "explain": "Move every letter 5 step(s) ahead: S T U D Y gives X Y Z I D.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8eceb8c581",
+   "date": "2026-12-31",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A family has a father, a mother, 3 sons and 1 daughter(s). How many people are in the family?",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "2 parents + 3 sons + 1 daughter(s) = 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d8f03fcc8f1",
+   "date": "2026-12-31",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 44, Mohit is 9th from the top and Sam is 7th from the bottom. How many students are between them?",
+   "options": [
+    "26",
+    "29",
+    "30",
+    "28"
+   ],
+   "answer": 3,
+   "explain": "Between = 44 - (9 + 7) = 28.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "adb9be487c9",
+   "date": "2026-12-31",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which ISO paper size is most commonly used for full‑scale site plans in civil drafting?",
+   "options": [
+    "A1",
+    "A2",
+    "A3",
+    "A0"
+   ],
+   "answer": 3,
+   "explain": "A0 (841 mm × 1189 mm) provides the largest drawing area, making it suitable for detailed site plans.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a7414721eda",
+   "date": "2026-12-31",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard cement‑to‑sand ratio for brick masonry mortar in Indian construction practice?",
+   "options": [
+    "1:8 (cement:sand)",
+    "1:4 (cement:sand)",
+    "1:2 (cement:sand)",
+    "1:6 (cement:sand)"
+   ],
+   "answer": 3,
+   "explain": "A 1:6 mix gives adequate workability and strength for brick joints while being economical.",
+   "topic": "Mason, Painter & Building Maintenance",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aed3bbc9ab1",
+   "date": "2026-12-31",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Bharatiya Nyaya Sanhita, which section authorises police to arrest a person without a warrant when a cognizable offence is suspected?",
+   "options": [
+    "Section 46",
+    "Section 44",
+    "Section 48",
+    "Section 41"
+   ],
+   "answer": 3,
+   "explain": "Section 41 of the BNS gives police the power to make an arrest without a warrant for cognizable offences.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a24fafeb86c",
+   "date": "2026-12-31",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which provision of the Bharatiya Nagarik Suraksha Sanhita enables a magistrate to issue a proclamation prohibiting the assembly of persons in a specified area?",
+   "options": [
+    "Section 170",
+    "Section 151",
+    "Section 144",
+    "Section 166"
+   ],
+   "answer": 2,
+   "explain": "Section 144 of the BNSS authorises a magistrate to prohibit the assembly of five or more persons in a particular place.",
+   "topic": "New criminal laws (BNS, BNSS, BSA)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a22eeddfd2f",
+   "date": "2026-12-31",
+   "subject": "Law: Criminal Law",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Code of Criminal Procedure, which section deals with the filing of a charge‑sheet after the investigation is completed?",
+   "options": [
+    "Section 190",
+    "Section 207",
+    "Section 173",
+    "Section 167"
+   ],
+   "answer": 2,
+   "explain": "Section 173 of the CrPC requires the police to submit a charge‑sheet to the magistrate after completing the investigation.",
+   "topic": "General principles & procedure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4ff7ff5455",
+   "date": "2026-12-31",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a balanced three‑phase Y‑connected load, the relationship between line current (I_L) and phase current (I_Ph) is:",
+   "options": [
+    "Line current is √3 times phase current",
+    "Line current equals phase current",
+    "Line current is one‑third of phase current",
+    "Line current is twice the phase current"
+   ],
+   "answer": 1,
+   "explain": "For a Y‑connected balanced load, the line and phase currents are equal because each line conductor carries the current of its corresponding phase.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a42ccea301c",
+   "date": "2026-12-31",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "The unit used to express reactive power in an AC system is:",
+   "options": [
+    "VAR – unit of reactive power",
+    "Volt‑ampere (VA) – apparent power",
+    "Joule – unit of energy",
+    "Watt – unit of real power"
+   ],
+   "answer": 0,
+   "explain": "Reactive power is measured in volt‑ampere reactive (VAR), which represents the portion of power that oscillates between source and load.",
+   "topic": "Power systems & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3cf2f0245a",
+   "date": "2026-12-31",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In die casting, which alloy is most commonly used for producing automotive engine components?",
+   "options": [
+    "Magnesium‑zinc 5% Zn (Mg‑Zn 5)",
+    "Copper‑beryllium 2% Be (Cu‑Be 2)",
+    "Aluminium‑silicon 12% Si (Al‑Si 12)",
+    "Zinc‑aluminium 27% Al (ZA‑27)"
+   ],
+   "answer": 2,
+   "explain": "Al‑Si 12% alloy offers excellent fluidity and low shrinkage, making it the preferred material for die‑cast engine parts in India.",
+   "topic": "Tool & Die, Grinder & Foundry",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acdf4fe77f8",
+   "date": "2026-12-31",
+   "subject": "ITI: Allied & Service Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In shorthand, which system is predominantly taught in Indian schools for English stenography?",
+   "options": [
+    "Stenotype",
+    "Pitman",
+    "Teeline",
+    "Gregg"
+   ],
+   "answer": 1,
+   "explain": "Pitman's phonetic system, with its line‑thickness and position rules, has been the standard curriculum for English stenography across Indian institutions.",
+   "topic": "Stenography & Secretarial Practice",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad354802f36",
+   "date": "2026-12-31",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the maximum thermal efficiency of a Carnot engine operating between a boiler at 500 °C and a condenser at 30 °C?",
+   "options": [
+    "55 %",
+    "70 %",
+    "45 %",
+    "61 %"
+   ],
+   "answer": 3,
+   "explain": "Efficiency = 1 – Tc/Th = 1 – (303 K / 773 K) ≈ 0.608, i.e., about 61 %.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a1d71866603",
+   "date": "2026-12-31",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Water at 20 °C (ρ=998 kg/m³, μ=1.0×10⁻³ Pa·s) flows through a smooth pipe of diameter 0.05 m at a volumetric flow rate of 2×10⁻³ m³/s. What is the Reynolds number of the flow?",
+   "options": [
+    "7.8×10⁴",
+    "2.5×10⁴",
+    "1.0×10⁴",
+    "5.1×10⁴"
+   ],
+   "answer": 3,
+   "explain": "Velocity = Q/A ≈ 1.02 m/s; Re = ρvD/μ ≈ 998·1.02·0.05/1e‑3 ≈ 5.1×10⁴.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a157ccaee13",
+   "date": "2026-12-31",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "Which Indian river originates from the Amarkantak plateau in Madhya Pradesh?",
+   "options": [
+    "Kaveri",
+    "Godavari",
+    "Mahanadi",
+    "Narmada"
+   ],
+   "answer": 3,
+   "explain": "The Narmada River rises from the Amarkantak plateau and flows westward across central India.",
+   "topic": "Geography",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aff7e862a07",
+   "date": "2026-12-31",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In the fiscal year 2022‑23, which sector contributed the largest share to India's Gross Domestic Product (GDP)?",
+   "options": [
+    "Services sector",
+    "Construction sector",
+    "Agriculture sector",
+    "Manufacturing sector"
+   ],
+   "answer": 0,
+   "explain": "The services sector, encompassing trade, transport, finance, and IT, accounted for about 55 % of India's GDP, the highest among all sectors.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "d6342110d97",
    "date": "2026-12-30",
@@ -841,6 +1373,119 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a54f60cfcb7",
+   "date": "2026-12-30",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Under which sub-scheme was an amount of Rs 90.65 lakh approved and released for the rehabilitation of persons engaged in begging in Puducherry?",
+   "options": [
+    "SMILE-Beggary sub-scheme",
+    "PM-AJAY scheme",
+    "PM-SVANidhi scheme",
+    "PM-Vidyalaxmi scheme"
+   ],
+   "answer": 0,
+   "explain": "An amount of Rs 90.65 lakh was approved and released under the SMILE-Beggary sub-scheme. This fund is meant for the rehabilitation of persons engaged in the act of begging in Puducherry.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357471",
+   "verified": false,
+   "why": [
+    "Correct, as the SMILE-Beggary sub-scheme is specifically named in the headline.",
+    "Incorrect, PM-AJAY relates to a hostel project in the headlines, not this release.",
+    "Incorrect, PM-SVANidhi is not mentioned in the headline.",
+    "Incorrect, PM-Vidyalaxmi is not the scheme under which these funds were released."
+   ]
+  },
+  {
+   "id": "a04409e2899",
+   "date": "2026-12-30",
+   "subject": "Economy & Banking",
+   "exams": [
+    "Banking",
+    "SSC",
+    "Railways"
+   ],
+   "q": "The Government of India signed a loan agreement of what amount with the Asian Development Bank (ADB) to improve urban service delivery in Puducherry?",
+   "options": [
+    "$90.65 million",
+    "$139.55 million",
+    "$250.08 million",
+    "$146.00 million"
+   ],
+   "answer": 1,
+   "explain": "The Government of India and the Asian Development Bank (ADB) signed a loan agreement worth $139.55 million. The loan is designated to improve urban service delivery in Puducherry.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357439",
+   "verified": false,
+   "why": [
+    "Incorrect, Rs 90.65 lakh was released for a sub-scheme in Puducherry, not the loan amount.",
+    "Correct, the loan agreement signed with ADB is for $139.55 million.",
+    "Incorrect, Rs 250.08 crore is the cumulative distribution reached by NBA.",
+    "Incorrect, 146,000 kg refers to the quantity of urea seized by DRI."
+   ]
+  },
+  {
+   "id": "a344af1920c",
+   "date": "2026-12-30",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The Directorate of Revenue Intelligence (DRI) seized 146,000 kg of subsidized urea in Chennai that was being illegally exported to which country?",
+   "options": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Maldives",
+    "Nepal"
+   ],
+   "answer": 0,
+   "explain": "The DRI seized 146,000 kg of illegally diverted subsidized urea in Chennai. The operation foiled an attempt to illicitly export the consignment to Sri Lanka.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357461",
+   "verified": false,
+   "why": [
+    "Correct, the headline explicitly mentions an attempt to illegally export to Sri Lanka was foiled.",
+    "Incorrect, Bangladesh is not mentioned in the headline.",
+    "Incorrect, Maldives is not mentioned in the headline.",
+    "Incorrect, Nepal is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a3e5503becf",
+   "date": "2026-12-30",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which report number was submitted by the Law Commission on the sentencing policy in India?",
+   "options": [
+    "Report No. 280",
+    "Report No. 285",
+    "Report No. 290",
+    "Report No. 295"
+   ],
+   "answer": 2,
+   "explain": "The Law Commission submitted Report No. 290. The subject of this report is the sentencing policy in India.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357385",
+   "verified": false,
+   "why": [
+    "Incorrect, the headline specifies Report No. 290.",
+    "Incorrect, the headline mentions Report No. 290.",
+    "Correct, the Law Commission submitted Report No. 290 on sentencing policy.",
+    "Incorrect, this report number is not mentioned in the headline."
+   ]
   },
   {
    "id": "d7b942529ef",
@@ -33182,7 +33827,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-30",
- "subjects_on": "2026-12-30",
- "subjects_n": 27
+ "drafted_on": "2026-12-31",
+ "subjects_on": "2026-12-31",
+ "subjects_n": 13
 };
