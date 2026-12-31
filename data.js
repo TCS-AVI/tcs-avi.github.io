@@ -1,7 +1,247 @@
 window.CA_DATA = {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "dcb61fd460c",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A train 300 m long runs at 36 km/h. The time taken to cross a pole is (in seconds):",
+   "options": [
+    "31",
+    "28",
+    "25",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "Speed = 36 x 5/18 m/s; time = 300/(10) = 30 s.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2e3add4bc3",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The 10th term of the arithmetic progression 7, 13, 19, ... is:",
+   "options": [
+    "122",
+    "61",
+    "67",
+    "30"
+   ],
+   "answer": 1,
+   "explain": "a + (n-1)d = 7 + 9 x 6 = 61.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d049d29c303",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Time, Speed & Distance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A bus travelling at 90 km/h covers how many kilometres in 3 hours?",
+   "options": [
+    "338",
+    "243",
+    "405",
+    "270"
+   ],
+   "answer": 3,
+   "explain": "Distance = 90 x 3 = 270 km.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dfe197bc665",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The price of a book rises from Rs 50 by 15%. What is the new price (in Rs)?",
+   "options": [
+    "57",
+    "71",
+    "28",
+    "51"
+   ],
+   "answer": 0,
+   "explain": "New price = 50 x (100+15)/100 = 57.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2bcc73ab64",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Algebra & Series",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The roots of x^2 - 7x + 6 = 0 are:",
+   "options": [
+    "2 and 6",
+    "1 and 6",
+    "1 and 7",
+    "-1 and -6"
+   ],
+   "answer": 1,
+   "explain": "Sum = 7, product = 6, so roots are 1 and 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d4f758e378c",
+   "date": "2027-01-01",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A man sells a bag for Rs 720 at a profit of 20%. The cost price (in Rs) is:",
+   "options": [
+    "1200",
+    "660",
+    "600",
+    "300"
+   ],
+   "answer": 2,
+   "explain": "CP = 720 x 100/120 = 600.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d56046f6b72",
+   "date": "2027-01-01",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "5 : 10 :: 3 : ?",
+   "options": [
+    "10",
+    "2",
+    "7",
+    "6"
+   ],
+   "answer": 3,
+   "explain": "The second number is the double of the first, so 3 gives 6.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "da9297e76d6",
+   "date": "2027-01-01",
+   "subject": "Reasoning",
+   "topic": "Analogy & Classification",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Doctor : Hospital :: Teacher : ?",
+   "options": [
+    "School",
+    "Office",
+    "Garden",
+    "Library"
+   ],
+   "answer": 0,
+   "explain": "Doctor goes with Hospital in the same way that Teacher goes with School.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d9fe7231026",
+   "date": "2027-01-01",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a row, Ajay is 3th from the left and 17th from the right. How many people are in the row?",
+   "options": [
+    "21",
+    "20",
+    "17",
+    "19"
+   ],
+   "answer": 3,
+   "explain": "Total = 3 + 17 - 1 = 19.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2165a70eec",
+   "date": "2027-01-01",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a code, R = 3, S = 7, Q = 2, P = 9. What is the code for SRP?",
+   "options": [
+    "792",
+    "937",
+    "392",
+    "739"
+   ],
+   "answer": 3,
+   "explain": "Replace each letter with its number: 7 3 9.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
   {
    "id": "d84c57ed55b",
    "date": "2026-12-31",
@@ -33828,6 +34068,6 @@ window.CA_DATA = {
  ],
  "news": [],
  "drafted_on": "2026-12-31",
- "subjects_on": "2026-12-31",
- "subjects_n": 13
+ "subjects_on": "2027-01-01",
+ "subjects_n": 0
 };
