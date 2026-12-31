@@ -243,6 +243,727 @@ window.CA_DATA = {
    "verified": false
   },
   {
+   "id": "aae87f4dd91",
+   "date": "2027-01-01",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In Indian wiring colour code for a three‑phase four‑wire system, what is the colour of the neutral conductor?",
+   "options": [
+    "Black",
+    "Blue",
+    "Red",
+    "Yellow"
+   ],
+   "answer": 0,
+   "explain": "The neutral conductor is identified by black colour as per the Indian standard colour code.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a478e85a4cc",
+   "date": "2027-01-01",
+   "subject": "ITI: Electrical & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A 13 A plug fuse is used on a circuit whose maximum load current is 10 A. Which statement is correct?",
+   "options": [
+    "It may blow unnecessarily under load.",
+    "It will never blow under any load.",
+    "Its rating must match the load exactly.",
+    "It will protect the circuit adequately."
+   ],
+   "answer": 3,
+   "explain": "A fuse rating slightly above the full‑load current (about 125 % of it) provides proper protection; 13 A is acceptable for a 10 A load.",
+   "topic": "Electrician & Wireman theory",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6b09d0ebd6",
+   "date": "2027-01-01",
+   "subject": "School: Class 10 Social Science",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "What is the primary objective of the Reserve Bank of India's monetary policy?",
+   "options": [
+    "Ensuring full employment",
+    "Controlling inflation",
+    "Promoting exports",
+    "Balancing trade deficit"
+   ],
+   "answer": 1,
+   "explain": "The RBI’s monetary policy mainly aims at price stability, i.e., keeping inflation within the target range.",
+   "topic": "Economics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae863fedcb5",
+   "date": "2027-01-01",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In a typical PLC, which sequence correctly describes the scan cycle order?",
+   "options": [
+    "Update outputs → Read inputs → Execute program",
+    "Read inputs → Execute program → Update outputs",
+    "Read inputs → Update outputs → Execute program",
+    "Execute program → Read inputs → Update outputs"
+   ],
+   "answer": 1,
+   "explain": "A PLC first reads all input states, then runs the user program, and finally writes the results to the output devices.",
+   "topic": "Instrument Mechanic & PLC",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a94c3852a60",
+   "date": "2027-01-01",
+   "subject": "ITI: Instrument, Solar & Electronics Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which MPPT technique adjusts the duty cycle based on the instantaneous power change of the solar array?",
+   "options": [
+    "Open‑Circuit Voltage",
+    "Constant Voltage",
+    "Incremental Conductance",
+    "Perturb and Observe"
+   ],
+   "answer": 3,
+   "explain": "Perturb and Observe changes the operating point and observes the resulting power change to move toward the maximum power point.",
+   "topic": "Solar Technician & renewable energy",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a8307f266fb",
+   "date": "2027-01-01",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the slip of a 3‑phase induction motor that runs at 1450 rpm when its synchronous speed is 1500 rpm?",
+   "options": [
+    "0.033 (slip ratio)",
+    "0.33 % (slip)",
+    "3.33 % (slip)",
+    "33 % (slip)"
+   ],
+   "answer": 2,
+   "explain": "Slip = (Ns – N)/Ns = (1500 – 1450)/1500 = 0.0333 = 3.33 %.",
+   "topic": "Circuits & machines",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a389b5d2262",
+   "date": "2027-01-01",
+   "subject": "Polytechnic: Electrical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a single‑phase transformer, the no‑load current is primarily due to:",
+   "options": [
+    "Hysteresis loss in the core",
+    "Core magnetizing current",
+    "Copper losses in the winding",
+    "Leakage reactance of the windings"
+   ],
+   "answer": 1,
+   "explain": "No‑load current supplies the magnetizing flux and is therefore mainly the magnetizing component of the current.",
+   "topic": "Power systems & measurement",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a190ba3422d",
+   "date": "2027-01-01",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a series RLC circuit with R = 10 Ω, L = 100 mH and C = 10 µF, driven at its resonant frequency, what is the magnitude of the total impedance?",
+   "options": [
+    "100 Ω",
+    "10 Ω",
+    "0 Ω",
+    "1 Ω"
+   ],
+   "answer": 1,
+   "explain": "At resonance the inductive and capacitive reactances cancel, leaving only the resistance. Hence the impedance magnitude equals R = 10 Ω.",
+   "topic": "Circuits, networks & control systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a97cba59632",
+   "date": "2027-01-01",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A buck converter has Vin = 30 V, duty cycle D = 0.5 and previously gave Vout = 12 V when Vin was 24 V. What is the new output voltage?",
+   "options": [
+    "15 V",
+    "20 V",
+    "12 V",
+    "18 V"
+   ],
+   "answer": 0,
+   "explain": "For an ideal buck converter Vout = D·Vin. With D = 0.5 and Vin = 30 V, Vout = 0.5 × 30 V = 15 V.",
+   "topic": "Measurements & power electronics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a47acd79ce4",
+   "date": "2027-01-01",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Indian Contract Act, 1872, which of the following is NOT a valid consideration?",
+   "options": [
+    "A benefit already received by the promisor",
+    "A promise to perform a future act",
+    "Forbearance of a legal right enforceable by law",
+    "Payment of money in advance for goods"
+   ],
+   "answer": 0,
+   "explain": "Consideration must be something of future value; a past benefit already received cannot constitute valid consideration.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4edba96445",
+   "date": "2027-01-01",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Under the Protection of Women from Domestic Violence Act, 2005, the court cannot order which of the following reliefs?",
+   "options": [
+    "Transfer of ownership of the family house",
+    "Issuance of a restraining order against the husband",
+    "Award of child custody to the aggrieved woman",
+    "Monetary compensation for injury and loss"
+   ],
+   "answer": 0,
+   "explain": "The Act provides for protection, compensation, and custody, but it does not empower the court to transfer ownership of property.",
+   "topic": "Family & social legislation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae3edff8ab8",
+   "date": "2027-01-01",
+   "subject": "Law: Civil & Other Acts",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "In a sale by installment, when does ownership of the goods pass to the buyer under the Sale of Goods Act, 1930?",
+   "options": [
+    "After the buyer pays the full purchase price",
+    "When the seller hands over a receipt",
+    "On delivery of the goods to the buyer",
+    "When the first installment is received"
+   ],
+   "answer": 2,
+   "explain": "Unless the parties agree otherwise, ownership passes to the buyer at the time the goods are actually delivered.",
+   "topic": "Contract law",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa3bd07f770",
+   "date": "2027-01-01",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the gauge width of the predominant railway track used for passenger and freight services in India?",
+   "options": [
+    "Meter gauge (1000 mm)",
+    "Standard gauge (1435 mm)",
+    "Narrow gauge (762 mm)",
+    "Broad gauge (1676 mm)"
+   ],
+   "answer": 3,
+   "explain": "India mainly uses the broad gauge of 1676 mm for its mainline passenger and freight routes.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acc5512871f",
+   "date": "2027-01-01",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a simply supported beam, the maximum bending moment occurs at",
+   "options": [
+    "mid‑span",
+    "one‑third span",
+    "supports",
+    "quarter‑span"
+   ],
+   "answer": 0,
+   "explain": "For a uniformly loaded simply supported beam, the bending moment diagram is symmetric and peaks at the centre (mid‑span).",
+   "topic": "Structures, concrete & estimation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a9b49f04426",
+   "date": "2027-01-01",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "In humans, the presence of which chromosome determines maleness?",
+   "options": [
+    "Chromosome 21",
+    "X chromosome",
+    "Chromosome 13",
+    "Y chromosome"
+   ],
+   "answer": 3,
+   "explain": "The Y chromosome carries the SRY gene that initiates development of male gonads.",
+   "topic": "Genetics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aba46eeec71",
+   "date": "2027-01-01",
+   "subject": "School: Class 12 Biology",
+   "exams": [
+    "School Boards"
+   ],
+   "q": "A keystone species is one that:",
+   "options": [
+    "exerts a disproportionate effect on ecosystem",
+    "has highest population density",
+    "has the longest lifespan",
+    "is exclusively a top predator"
+   ],
+   "answer": 0,
+   "explain": "Its ecological impact is greater than expected from its abundance, shaping community structure.",
+   "topic": "Ecology & evolution",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a403ec6b9f6",
+   "date": "2027-01-01",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Five friends A, B, C, D, E sit in a row. A sits at an end, B sits immediately to the right of C, and D is not next to E. Which could be the order from left to right?",
+   "options": [
+    "E D C B A",
+    "A C B D E",
+    "C B A D E",
+    "A D C B E"
+   ],
+   "answer": 3,
+   "explain": "Only \"A D C B E\" satisfies all three conditions simultaneously.",
+   "topic": "Comprehension & logic",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ab120c2b269",
+   "date": "2027-01-01",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "In a code language, if the word \"APPLE\" is written as \"BQQMF\", how will \"GRAPE\" be written?",
+   "options": [
+    "HRBQE",
+    "HSBQR",
+    "HSBQF",
+    "HSBQE"
+   ],
+   "answer": 2,
+   "explain": "Each letter is shifted forward by one position in the alphabet; applying the same shift to GRAPE gives HSBQF.",
+   "topic": "Reasoning",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a6d736e6abf",
+   "date": "2027-01-01",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A milling machine is set to a spindle speed of 1200 rpm, feed per tooth 0.15 mm, with a 4‑tooth cutter. The width of cut is 20 mm and depth of cut is 2 mm. What is the material‑removal rate (MRR) in cm³/min?",
+   "options": [
+    "24.5 cm³/min",
+    "32.1 cm³/min",
+    "30.0 cm³/min",
+    "28.8 cm³/min"
+   ],
+   "answer": 3,
+   "explain": "MRR = (N × fz × z × aw × ap)/1000 = (1200 × 0.15 × 4 × 20 × 2)/1000 = 28.8 cm³/min.",
+   "topic": "Workshop calculation",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3c757b6a72",
+   "date": "2027-01-01",
+   "subject": "ITI: Trade Calculation & Drawing",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "A solid steel rod 2.5 m long has a diameter of 30 mm. Given the density of steel as 7.85 g/cm³, what is the weight of the rod (to one decimal place) in kilograms?",
+   "options": [
+    "14.5 kg",
+    "13.9 kg",
+    "12.8 kg",
+    "15.2 kg"
+   ],
+   "answer": 1,
+   "explain": "Volume = π r² L = π (1.5 cm)² × 250 cm ≈ 1766 cm³. Mass = 1766 × 7.85 ≈ 13863 g = 13.9 kg.",
+   "topic": "Mensuration & trade science",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad49698efb9",
+   "date": "2027-01-01",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which article of the Indian Constitution guarantees the right to move any court for the enforcement of fundamental rights?",
+   "options": [
+    "Article 32",
+    "Article 14",
+    "Article 19",
+    "Article 21"
+   ],
+   "answer": 0,
+   "explain": "Article 32 empowers a person to approach the Supreme Court directly for the enforcement of fundamental rights.",
+   "topic": "Fundamental rights & duties",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae7f9ff0c5a",
+   "date": "2027-01-01",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which writ is issued by a higher court to compel a public authority to perform a duty it is obligated to discharge?",
+   "options": [
+    "Prohibition",
+    "Habeas Corpus",
+    "Certiorari",
+    "Mandamus"
+   ],
+   "answer": 3,
+   "explain": "A writ of mandamus commands a public authority to carry out a statutory or constitutional duty.",
+   "topic": "Judiciary, writs & landmark cases",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a45ccf9cfcf",
+   "date": "2027-01-01",
+   "subject": "Law: Constitution",
+   "exams": [
+    "Law",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Which statement is NOT true about the 42nd Amendment (1976) of the Constitution?",
+   "options": [
+    "It added the words “Socialist” and “Secular” to the Preamble.",
+    "It made the President’s power to promulgate ordinances unconditional.",
+    "It extended the term of Lok Sabha from five to six years.",
+    "It introduced the concept of “Fundamental Duties”."
+   ],
+   "answer": 1,
+   "explain": "The 42nd Amendment did not remove the condition that ordinances can be promulgated only when Parliament is not in session; the power remained conditional.",
+   "topic": "Amendments, emergency & federal structure",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aac3c89f1cc",
+   "date": "2027-01-01",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, the concrete operational stage begins at approximately which age?",
+   "options": [
+    "7‑11 years",
+    "4‑7 years",
+    "2‑4 years",
+    "12‑15 years"
+   ],
+   "answer": 0,
+   "explain": "Piaget placed the concrete operational stage from about 7 to 11 years, when children develop logical reasoning about concrete objects.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a089a628678",
+   "date": "2027-01-01",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Vygotsky's concept of the Zone of Proximal Development refers to:",
+   "options": [
+    "Behaviors observed in peer groups during collaboration",
+    "Knowledge a child already mastered",
+    "Skills a child can perform with help",
+    "Tasks a child can solve unaided"
+   ],
+   "answer": 2,
+   "explain": "The ZPD is the gap between what a learner can do independently and what they can achieve with assistance.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a28469ca18d",
+   "date": "2027-01-01",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "In Kohlberg's theory, the stage where moral reasoning is based on social contracts and individual rights is called:",
+   "options": [
+    "Post‑conventional",
+    "Conventional",
+    "Punishment orientation",
+    "Pre‑conventional"
+   ],
+   "answer": 0,
+   "explain": "The post‑conventional stage involves reasoning based on universal ethical principles and social contracts rather than mere conformity.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a57a42436cd",
+   "date": "2027-01-01",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "What is the standard mix ratio by weight for M20 grade concrete?",
+   "options": [
+    "1:1.5:2.5",
+    "1:1.5:3",
+    "1:2:3",
+    "1:2:4"
+   ],
+   "answer": 1,
+   "explain": "M20 concrete is commonly mixed in the proportion 1 part cement : 1.5 parts sand : 3 parts coarse aggregate by weight.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad1fe26e303",
+   "date": "2027-01-01",
+   "subject": "ITI: Draughtsman & Construction Trades",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "In gear design, the term \"module\" is defined as:",
+   "options": [
+    "Pitch circle diameter divided by the number of teeth",
+    "Circular pitch multiplied by π divided by number of teeth",
+    "Number of teeth divided by the pitch circle diameter",
+    "Base circle radius multiplied by the pressure angle"
+   ],
+   "answer": 0,
+   "explain": "Module (m) = Pitch circle diameter (PCD) / Number of teeth; it standardises gear size.",
+   "topic": "Draughtsman (Civil & Mechanical)",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a4654534a07",
+   "date": "2027-01-01",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Under the Right to Education (RTE) Act, 2009, which of the following cannot be used as a ground to deny a child admission in a school?",
+   "options": [
+    "Previous academic performance",
+    "Disability of the child",
+    "Economic status of the family",
+    "Residence within the school's catchment area"
+   ],
+   "answer": 0,
+   "explain": "The RTE Act prohibits denial of admission on the basis of previous academic performance; admission must be based on age and residence criteria.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "acae523d63c",
+   "date": "2027-01-01",
+   "subject": "Teaching: Teaching Aptitude & Policy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Which body is primarily responsible for prescribing the curriculum framework for school education in India?",
+   "options": [
+    "National Council for Teacher Education (NCTE)",
+    "University Grants Commission (UGC)",
+    "All India Council for Technical Education (AICTE)",
+    "NCERT"
+   ],
+   "answer": 3,
+   "explain": "The National Council of Educational Research and Training (NCERT) prepares the National Curriculum Framework and textbooks for schools.",
+   "topic": "Policy, rights & teaching aptitude",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "abd1221df36",
+   "date": "2027-01-01",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "The maximum thermal efficiency of a heat engine operating between a source at 800 K and a sink at 300 K is closest to:",
+   "options": [
+    "57%",
+    "73%",
+    "62%",
+    "68%"
+   ],
+   "answer": 2,
+   "explain": "Carnot efficiency = 1 − Tc/Th = 1 − 300/800 = 0.625 ≈ 62 %.",
+   "topic": "Thermodynamics, fluids & heat transfer",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa1d64727ba",
+   "date": "2027-01-01",
+   "subject": "Engineering: Mechanical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A solid circular shaft of diameter 40 mm is subjected to a torque of 500 N·m. What is the maximum shear stress in the shaft?",
+   "options": [
+    "38 MPa",
+    "44 MPa",
+    "42 MPa",
+    "40 MPa"
+   ],
+   "answer": 3,
+   "explain": "τ = T·c / J; with c = 20 mm and J = πd⁴/32, τ ≈ 3.98×10⁷ Pa ≈ 40 MPa.",
+   "topic": "Strength of materials & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
    "id": "d84c57ed55b",
    "date": "2026-12-31",
    "subject": "Quant",
@@ -773,6 +1494,175 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ac6bf257490",
+   "date": "2026-12-31",
+   "subject": "Sports",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "In which city did the President of India attend the inaugural ceremony of the 25th Tribal National Sports Meet?",
+   "options": [
+    "Bhubaneswar, Odisha",
+    "Ranchi, Jharkhand",
+    "Raipur, Chhattisgarh",
+    "Guwahati, Assam"
+   ],
+   "answer": 0,
+   "explain": "The President of India attended the inaugural ceremony of the 25th Tribal National Sports Meet held in Bhubaneswar, Odisha.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806",
+   "verified": false,
+   "why": [
+    "Correct as the event took place in Bhubaneswar, Odisha.",
+    "Incorrect as Ranchi is not mentioned.",
+    "Incorrect as Raipur is not mentioned.",
+    "Incorrect as Guwahati is not mentioned."
+   ]
+  },
+  {
+   "id": "a8edabee2d4",
+   "date": "2026-12-31",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "The Unique Identification Authority of India (UIDAI) has extended the fee waiver for updating which detail via the Aadhaar mobile app until 31 December 2027?",
+   "options": [
+    "Email address",
+    "Biometric data",
+    "Mobile number",
+    "Residential address"
+   ],
+   "answer": 0,
+   "explain": "UIDAI has extended the fee exemption for updating email addresses through the Aadhaar mobile app until 31 December 2027.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812",
+   "verified": false,
+   "why": [
+    "Correct as the fee waiver applies to updating the email address via the app.",
+    "Incorrect as biometric updates are not mentioned.",
+    "Incorrect as mobile number updates are not mentioned.",
+    "Incorrect as address updates are not specified in the headline."
+   ]
+  },
+  {
+   "id": "ab586c23f86",
+   "date": "2026-12-31",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Which edition of the Enforcement Taskforce meeting was conducted by the Commission for Air Quality Management (CAQM) to review enforcement actions and compliance status in the NCR?",
+   "options": [
+    "146th",
+    "140th",
+    "150th",
+    "136th"
+   ],
+   "answer": 0,
+   "explain": "The Commission for Air Quality Management (CAQM) conducted its 146th Enforcement Taskforce meeting to review enforcement actions and compliance status across the NCR.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944",
+   "verified": false,
+   "why": [
+    "Correct as it was the 146th meeting.",
+    "Incorrect as the headline states 146th, not 140th.",
+    "Incorrect as the headline states 146th, not 150th.",
+    "Incorrect as the headline states 146th, not 136th."
+   ]
+  },
+  {
+   "id": "ad1f611f34a",
+   "date": "2026-12-31",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Who among the following unveiled the Government of India Calendar 2027?",
+   "options": [
+    "Shri Ashwini Vaishnaw",
+    "Shri Jagat Prakash Nadda",
+    "Dr. Jitendra Singh",
+    "Shri Dharmendra Pradhan"
+   ],
+   "answer": 0,
+   "explain": "Union Minister for Information and Broadcasting Shri Ashwini Vaishnaw unveiled the Government of India Calendar 2027.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830",
+   "verified": false,
+   "why": [
+    "Correct as Shri Ashwini Vaishnaw unveiled the calendar.",
+    "Incorrect as Shri Jagat Prakash Nadda did not unveil the calendar.",
+    "Incorrect as Dr. Jitendra Singh is not mentioned for this event.",
+    "Incorrect as Shri Dharmendra Pradhan is not mentioned."
+   ]
+  },
+  {
+   "id": "a218c84b34e",
+   "date": "2026-12-31",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "Banking",
+    "JKPSC"
+   ],
+   "q": "Which edition of the PRAGATI national review meeting was held recently?",
+   "options": [
+    "PRAGATI - 50",
+    "PRAGATI - 45",
+    "PRAGATI - 48",
+    "PRAGATI - 52"
+   ],
+   "answer": 0,
+   "explain": "The headline reports the national review meeting of PRAGATI - 50.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357837",
+   "verified": false,
+   "why": [
+    "Correct as the review meeting was PRAGATI - 50.",
+    "Incorrect as it was the 50th meeting, not 45th.",
+    "Incorrect as it was the 50th meeting, not 48th.",
+    "Incorrect as it was the 50th meeting, not 52nd."
+   ]
+  },
+  {
+   "id": "a2e319227f9",
+   "date": "2026-12-31",
+   "subject": "Science & Tech",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "TRAI assessed mobile network quality in Charkhi Dadri and Bhiwani during October 2026 under which Licensed Service Area (LSA)?",
+   "options": [
+    "Haryana LSA",
+    "Punjab LSA",
+    "Delhi LSA",
+    "Rajasthan LSA"
+   ],
+   "answer": 0,
+   "explain": "TRAI assessed mobile network quality in areas including Charkhi Dadri and Bhiwani in the Haryana LSA during October 2026.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843",
+   "verified": false,
+   "why": [
+    "Correct as the assessment was conducted in the Haryana LSA.",
+    "Incorrect as Punjab LSA is not mentioned.",
+    "Incorrect as Delhi LSA is not mentioned.",
+    "Incorrect as Rajasthan LSA is not mentioned."
+   ]
   },
   {
    "id": "d6342110d97",
@@ -34067,7 +34957,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2026-12-31",
+ "drafted_on": "2027-01-01",
  "subjects_on": "2027-01-01",
- "subjects_n": 0
+ "subjects_n": 32
 };
