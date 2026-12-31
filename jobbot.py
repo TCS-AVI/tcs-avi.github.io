@@ -33,7 +33,8 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; notice-reader; +https://tcs-avi.gi
 WANT = re.compile(r"(advertis|recruit|vacanc|engagement|walk-?in|invit|posts?\b|extension|extended|corrigendum|last date|admit card|"
                   r"exam|schedule|date ?sheet|interview|notification|apprentice|faculty|professor|officer)", re.I)
 SKIP = re.compile(r"(result|answer key|merit|cut-?off|score|counsell?ing|tender|quotation|auction|holiday|transfer|seniority|syllabus|"
-                  r"login|studentlogin|gazette notification of rules)", re.I)
+                  r"login|studentlogin|gazette notification of rules|pension|life cert|inclement weather|my nta profile)", re.I)
+SKIP_SOURCE = re.compile(r"(JKBOTE|GGSIPU|IP Univ|AMU|Jamia|JNU|IGNOU|AILET|JIPMER)", re.I)   # student-exam or out-of-region sources
 TYPES = ["New advertisement", "Last date extended", "Corrigendum", "Exam date", "Admit card", "Other"]
 
 
@@ -188,7 +189,7 @@ def main():
     for n in notices:
         h, t = n.get("h", ""), n.get("t", "")
         if n.get("d", "") < cutoff or lid(h) in done or not h.startswith("http"): continue
-        if SKIP.search(t) or SKIP.search(h) or not WANT.search(t): continue
+        if SKIP_SOURCE.search(str(n.get("n",""))) or SKIP.search(t) or SKIP.search(h) or not WANT.search(t): continue
         todo.append(n)
     skipped_over = max(0, len(todo) - MAX_PER_RUN)
     todo = todo[:MAX_PER_RUN]
