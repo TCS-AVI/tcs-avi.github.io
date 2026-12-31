@@ -1,0 +1,38 @@
+name: Job drafts
+# Runs right after "Watch notices" finishes (every 4 hours), or by hand from the Actions tab.
+# Reads the new official notices, drafts rows into the private Drafts tab. Never publishes anything.
+on:
+  workflow_run:
+    workflows: ["Watch notices"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: job-drafts
+  cancel-in-progress: false
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install the PDF reader
+        run: sudo apt-get update -y && sudo apt-get install -y poppler-utils
+      - name: Read new notices and draft rows
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DRAFTS_URL: ${{ secrets.DRAFTS_URL }}
+          DRAFTS_TOKEN: ${{ secrets.DRAFTS_TOKEN }}
+        run: python3 jobbot.py
+      - name: Save memory
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add watch/jobbot_state.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Job drafts memory" && git pull --rebase origin main && git push)
