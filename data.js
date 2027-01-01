@@ -1,7 +1,712 @@
 window.CA_DATA = {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "seenUrls": [],
  "mcqs": [
+  {
+   "id": "da4315cf6ea",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Simple & Compound Interest",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The compound interest on Rs 4000 at 10% per annum for 2 years (compounded yearly) is (in Rs):",
+   "options": [
+    "420",
+    "924",
+    "840",
+    "756"
+   ],
+   "answer": 2,
+   "explain": "A = 4000(1+10/100)^2 = 4840; CI = 840.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc1ccc9d302",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Mensuration & Geometry",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Two angles of a triangle are 49 degrees and 41 degrees. The third angle is:",
+   "options": [
+    "100 degrees",
+    "110 degrees",
+    "80 degrees",
+    "90 degrees"
+   ],
+   "answer": 3,
+   "explain": "180 - 49 - 41 = 90.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d2db3f247ec",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "The median of the data 11, 4, 19, 12, 29 is:",
+   "options": [
+    "19",
+    "12",
+    "11",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "Sorted: 4, 11, 12, 19, 29; middle = 12.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d92b5deb19e",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Percentage, Profit & Loss",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "An article bought for Rs 200 is sold for Rs 260. The profit percent is:",
+   "options": [
+    "25%",
+    "35%",
+    "60%",
+    "30%"
+   ],
+   "answer": 3,
+   "explain": "Profit = 60; % = 60/200 x 100 = 30%.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d727552e0d2",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Average & Ratio",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A boy is 10 years old and his father is 40 years old. After 4 years, the sum of their ages will be:",
+   "options": [
+    "54",
+    "58",
+    "62",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "(10+4) + (40+4) = 58.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dc16d947ee4",
+   "date": "2027-01-02",
+   "subject": "Quant",
+   "topic": "Number System",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Which of the following fractions is larger: 5/4 or 2/7?",
+   "options": [
+    "2/7",
+    "Cannot be determined",
+    "5/4",
+    "Both are equal"
+   ],
+   "answer": 2,
+   "explain": "5/4 = 1.250, 2/7 = 0.286.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dcf00d4258d",
+   "date": "2027-01-02",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "How many days are there in February of the year 1996?",
+   "options": [
+    "29",
+    "31",
+    "30",
+    "28"
+   ],
+   "answer": 0,
+   "explain": "1996 is a leap year, so February has 29 days.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d0110f7820b",
+   "date": "2027-01-02",
+   "subject": "Reasoning",
+   "topic": "Blood Relations",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "A family has a father, a mother, 2 sons and 3 daughter(s). How many people are in the family?",
+   "options": [
+    "7",
+    "10",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "2 parents + 2 sons + 3 daughter(s) = 7.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "d3341bc3a89",
+   "date": "2027-01-02",
+   "subject": "Reasoning",
+   "topic": "Series & Coding",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "Complete the series: 3, 5, 8, 12, 17, ?",
+   "options": [
+    "26",
+    "19",
+    "27",
+    "23"
+   ],
+   "answer": 3,
+   "explain": "Differences are 2, 3, 4, 5 (rising by 1); next difference 6, so 23.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "dd58e1cf178",
+   "date": "2027-01-02",
+   "subject": "Reasoning",
+   "topic": "Ranking & Arrangement",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB"
+   ],
+   "q": "In a class of 43, Mohit is 5th from the top and Sam is 5th from the bottom. How many students are between them?",
+   "options": [
+    "35",
+    "33",
+    "34",
+    "32"
+   ],
+   "answer": 1,
+   "explain": "Between = 43 - (5 + 5) = 33.",
+   "source": "Daily practice (computed)",
+   "sourceUrl": "",
+   "verified": false
+  },
+  {
+   "id": "a7c35373627",
+   "date": "2027-01-02",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "A sum of Rs. 12,000 is compounded annually at 5% per annum. What will be the amount after 2 years?",
+   "options": [
+    "Rs. 13,200",
+    "Rs. 13,200 (approx)",
+    "Rs. 13,250",
+    "Rs. 13,230"
+   ],
+   "answer": 3,
+   "explain": "Amount = 12,000 × (1.05)² = 12,000 × 1.1025 = Rs. 13,230.",
+   "topic": "Quantitative",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad8b08cd65b",
+   "date": "2027-01-02",
+   "subject": "UPSC: CSAT",
+   "exams": [
+    "UPSC"
+   ],
+   "q": "Statement: All engineers are logical. Some logical persons are artists.\nConclusion I: Some engineers are artists.\nConclusion II: All artists are logical.\nWhich conclusion(s) is/are true?",
+   "options": [
+    "Only II is true",
+    "Neither I nor II is true",
+    "Only I is true",
+    "Both conclusions I and II are true"
+   ],
+   "answer": 1,
+   "explain": "From the premises we cannot deduce any engineer is an artist, nor that every artist is logical; therefore both conclusions are unsupported.",
+   "topic": "Comprehension & logic",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "adfc1622301",
+   "date": "2027-01-02",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "According to Piaget, at what age does the concrete‑operational stage typically begin?",
+   "options": [
+    "Around 2 to 4 years of age",
+    "Around 7 to 11 years of age",
+    "Around 16 to 18 years of age",
+    "Around 12 to 15 years of age"
+   ],
+   "answer": 1,
+   "explain": "Piaget placed the concrete‑operational stage between 7 and 11 years, when children begin logical thinking about concrete events.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a71731c9d07",
+   "date": "2027-01-02",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Vygotsky’s ‘zone of proximal development’ (ZPD) is best described as:",
+   "options": [
+    "Tasks a child cannot solve even with help, reflecting future potential",
+    "Tasks a child can solve with assistance, reflecting potential development",
+    "Tasks a child solves spontaneously, reflecting innate ability",
+    "Tasks a child can solve unaided, reflecting current competence"
+   ],
+   "answer": 1,
+   "explain": "The ZPD comprises tasks a learner can perform only with guidance, indicating the distance between actual and potential development.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aec874d1ae4",
+   "date": "2027-01-02",
+   "subject": "Teaching: Child Development & Pedagogy",
+   "exams": [
+    "Teaching",
+    "JKSSB"
+   ],
+   "q": "Kohlberg’s ‘Law‑and‑order’ stage belongs to which level of moral reasoning?",
+   "options": [
+    "Post‑conventional level",
+    "Conventional level",
+    "Pre‑operational level",
+    "Pre‑conventional level"
+   ],
+   "answer": 1,
+   "explain": "The ‘Law‑and‑order’ stage is the second stage of the conventional level, where individuals uphold social rules and authority.",
+   "topic": "Child development & learning theories",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a929d50ff7a",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a shell‑and‑tube heat exchanger, which flow arrangement generally provides the highest overall heat‑transfer coefficient?",
+   "options": [
+    "Co‑current flow",
+    "Parallel‑flow design",
+    "Cross‑flow arrangement",
+    "Counter‑current flow"
+   ],
+   "answer": 3,
+   "explain": "Counter‑current flow maintains the largest temperature difference between the streams along the exchanger, maximizing the driving force for heat transfer.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5ec237afed",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Chemical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which of the following is NOT considered a unit operation in chemical engineering?",
+   "options": [
+    "Distillation",
+    "Catalysis",
+    "Absorption",
+    "Filtration"
+   ],
+   "answer": 1,
+   "explain": "Catalysis is a chemical reaction phenomenon, whereas distillation, filtration, and absorption are physical unit operations used in process design.",
+   "topic": "Chemical engineering basics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a019b85b5f9",
+   "date": "2027-01-02",
+   "subject": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In differential leveling, the back‑sight (BS) reading is 1.45 m and the fore‑sight (FS) reading is 0.78 m. The change in elevation of the point is:",
+   "options": [
+    "0.23 m rise",
+    "0.67 m rise",
+    "0.23 m fall",
+    "0.67 m fall"
+   ],
+   "answer": 1,
+   "explain": "ΔE = BS – FS = 1.45 m – 0.78 m = 0.67 m; a positive value indicates a rise.",
+   "topic": "Transportation, surveying & estimating",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ad7288af686",
+   "date": "2027-01-02",
+   "subject": "Engineering: Civil",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "For a high‑strength deformed bar with yield stress 415 MPa and E = 200 GPa, the strain at yield is:",
+   "options": [
+    "2.075×10⁻² (approx.)",
+    "2.075×10⁻⁵ (approx.)",
+    "2.075×10⁻⁴ (approx.)",
+    "2.075×10⁻³"
+   ],
+   "answer": 3,
+   "explain": "Strain ε = σ/E = 415 MPa / 200 GPa = 2.075×10⁻³ (unitless).",
+   "topic": "Structures & concrete design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a76c48f3f37",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In a theodolite, what does the term 'index error' refer to?",
+   "options": [
+    "Deviation of the graduated circle reading from true zero position",
+    "Error caused by temperature expansion of the instrument parts",
+    "Misalignment of the telescope axis with the horizontal plane",
+    "Inaccuracy due to improper collimation of the line of sight"
+   ],
+   "answer": 0,
+   "explain": "Index error is the difference between the zero reading on the graduated circle and the true zero when the instrument is levelled.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aff0f50d034",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Civil Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "Which brick type generally possesses the highest compressive strength?",
+   "options": [
+    "Fly ash brick made from industrial waste and clay",
+    "Concrete brick formed from cement and aggregates",
+    "Common burnt clay brick produced by traditional firing",
+    "Engineering brick with high compressive strength"
+   ],
+   "answer": 3,
+   "explain": "Engineering bricks are fired at higher temperatures and have low water absorption, giving them the greatest compressive strength among common bricks.",
+   "topic": "Surveying & building materials",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a5c79535b91",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "For an ideal gas undergoing a reversible isentropic expansion from 5 bar and 300 K to 1 bar, the temperature at the final state is closest to:",
+   "options": [
+    "≈ 240 K",
+    "≈ 190 K",
+    "≈ 210 K",
+    "≈ 270 K"
+   ],
+   "answer": 1,
+   "explain": "Using T₂ = T₁(P₂/P₁)^{(k‑1)/k} with k≈1.4 gives T₂≈300×0.2^{0.286}≈190 K.",
+   "topic": "Thermodynamics & fluids",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afc7d6b2517",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Mechanical Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In turning of mild steel with a high‑speed steel (HSS) tool, which cutting speed range is generally recommended?",
+   "options": [
+    "150–200 m/min",
+    "30–50 m/min",
+    "80–120 m/min",
+    "250–300 m/min"
+   ],
+   "answer": 1,
+   "explain": "HSS tools for mild steel are typically used at 30–50 m/min to avoid excessive tool wear.",
+   "topic": "Manufacturing & machine design",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "afedbc26984",
+   "date": "2027-01-02",
+   "subject": "Engineering: Electronics & Communication",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "According to the Nyquist criterion, the minimum sampling frequency required to reconstruct a band‑limited signal of maximum frequency 5 kHz without aliasing is:",
+   "options": [
+    "10 kHz",
+    "5 kHz",
+    "7.5 kHz",
+    "12.5 kHz"
+   ],
+   "answer": 0,
+   "explain": "Nyquist states Fs ≥ 2·B; with B = 5 kHz the minimum Fs is 10 kHz.",
+   "topic": "Analog, digital & signals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a2d9d476d48",
+   "date": "2027-01-02",
+   "subject": "Engineering: Electronics & Communication",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "A 12‑bit successive‑approximation ADC has a full‑scale range of 0 V to 5 V. What is the voltage represented by one least‑significant bit (LSB)?",
+   "options": [
+    "Exactly 9.77 mV",
+    "≈ 1.22 mV",
+    "≈ 4.88 mV",
+    "≈ 2.44 mV"
+   ],
+   "answer": 1,
+   "explain": "LSB = (V_FS‑V_min)/(2^12‑1) = 5 V/4095 ≈ 1.22 mV.",
+   "topic": "Analog, digital & signals",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a49b7899da0",
+   "date": "2027-01-02",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Which hand tool is primarily used to cut thin metal sheets up to about 2 mm thick?",
+   "options": [
+    "Hacksaw",
+    "Metal file",
+    "Tin snips",
+    "Cold chisel"
+   ],
+   "answer": 2,
+   "explain": "Tin snips have sharp, offset blades that shear thin metal sheets cleanly, making them ideal for cuts up to 2 mm.",
+   "topic": "Hand tools & measuring instruments",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aee29b8fb0d",
+   "date": "2027-01-02",
+   "subject": "ITI: Workshop Practice & Safety",
+   "exams": [
+    "ITI & Apprenticeship"
+   ],
+   "q": "Class B fire extinguishers are most suitable for which type of fire?",
+   "options": [
+    "Wood and paper",
+    "Electrical equipment",
+    "Cooking oil",
+    "Flammable liquids"
+   ],
+   "answer": 3,
+   "explain": "Class B extinguishers are designed to suppress fires involving flammable liquids such as gasoline, kerosene, and oil.",
+   "topic": "Safety, fire & first aid",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "ae2d11d7081",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "What is the minimum number of flip‑flops required to design a 4‑bit binary up‑counter?",
+   "options": [
+    "Three flip‑flops",
+    "Two flip‑flops",
+    "Four flip‑flops",
+    "Five flip‑flops"
+   ],
+   "answer": 2,
+   "explain": "A binary up‑counter needs one flip‑flop for each bit; therefore a 4‑bit counter uses four flip‑flops.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a26abbe97cd",
+   "date": "2027-01-02",
+   "subject": "Polytechnic: Computer & Electronics Engineering",
+   "exams": [
+    "Polytechnic"
+   ],
+   "q": "In the 8085 microprocessor, the instruction 'LXI H, 0x1234' loads the immediate word into which register pair?",
+   "options": [
+    "Stack Pointer",
+    "HL",
+    "DE",
+    "BC"
+   ],
+   "answer": 1,
+   "explain": "The LXI instruction with the H operand loads the 16‑bit immediate value into the H‑L register pair.",
+   "topic": "Digital electronics & microprocessors",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "aa8feefe578",
+   "date": "2027-01-02",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "In a synchronous machine, the synchronous reactance X_s is approximated by:",
+   "options": [
+    "R_a + X_d",
+    "X_d",
+    "X_d - R_a",
+    "R_a"
+   ],
+   "answer": 1,
+   "explain": "Because the armature resistance R_a is very small, X_s ≈ X_d (the d‑axis synchronous reactance).",
+   "topic": "Machines & power systems",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a3986fe3001",
+   "date": "2027-01-02",
+   "subject": "Engineering: Electrical",
+   "exams": [
+    "Engineering (GATE / JE)"
+   ],
+   "q": "The average DC output voltage of a three‑phase full‑wave uncontrolled rectifier (diode bridge) is:",
+   "options": [
+    "V_dc = (3√2/π) V_LL",
+    "V_dc = (3√2/π) × V_LL (ideal diode)",
+    "V_dc = (π/3) V_LL",
+    "V_dc = (2√3/π) V_LL"
+   ],
+   "answer": 0,
+   "explain": "Integrating the line‑to‑line voltage over one cycle gives V_dc = (3√2/π) V_LL for a three‑phase diode bridge.",
+   "topic": "Measurements & power electronics",
+   "sourceUrl": "",
+   "verified": false,
+   "draft": true,
+   "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
   {
    "id": "dcb61fd460c",
    "date": "2027-01-01",
@@ -962,6 +1667,264 @@ window.CA_DATA = {
    "verified": false,
    "draft": true,
    "source": "AI-drafted, cross-checked by a second model, unverified"
+  },
+  {
+   "id": "a24d72fe796",
+   "date": "2027-01-01",
+   "subject": "Environment",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "Consider the following statements regarding the cheetah population in India as per recent reports:\n1. Five cheetah cubs were born at Kuno National Park on New Year's Day.\n2. With this birth, the total cheetah population in India has reached 68.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": 2,
+   "explain": "Five cheetah cubs were born at Kuno National Park on the first day of the New Year. As stated in the news, this has increased the total count of cheetahs in India to 68.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309",
+   "verified": false,
+   "why": [
+    "Incorrect because statement 2 is also correct.",
+    "Incorrect because statement 1 is also correct.",
+    "Correct because both statements accurately reflect the facts stated in the headline.",
+    "Incorrect because both statements are factual as per the headline."
+   ]
+  },
+  {
+   "id": "a5d479f40e4",
+   "date": "2027-01-01",
+   "subject": "International",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "As per recent news, Prime Minister Narendra Modi thanked which Prime Minister of Bangladesh for New Year wishes while reaffirming commitment to bilateral relations?",
+   "options": [
+    "Tariq Rahman",
+    "Muhammad Yunus",
+    "Sheikh Hasina",
+    "Khaleda Zia"
+   ],
+   "answer": 0,
+   "explain": "Prime Minister Narendra Modi thanked Bangladesh Prime Minister Tariq Rahman for his New Year wishes. During this exchange, he reiterated India's commitment to strengthening bilateral ties.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358323",
+   "verified": false,
+   "why": [
+    "Correct as Tariq Rahman is explicitly named as the Prime Minister of Bangladesh in the headline.",
+    "Incorrect as Muhammad Yunus is not mentioned in the headline.",
+    "Incorrect as Sheikh Hasina is not mentioned in the headline.",
+    "Incorrect as Khaleda Zia is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a6c4d4bef28",
+   "date": "2027-01-01",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "How much amount was disbursed by IEPFA in two months after settling pending dividend payment cases?",
+   "options": [
+    "Rs 188 crore",
+    "Rs 150 crore",
+    "Rs 200 crore",
+    "Rs 100 crore"
+   ],
+   "answer": 0,
+   "explain": "IEPFA settled pending dividend payment cases. A total amount of Rs 188 crore was disbursed within two months.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358344",
+   "verified": false,
+   "why": [
+    "Correct as Rs 188 crore is the exact amount stated in the headline.",
+    "Incorrect as Rs 150 crore is not mentioned in the headline.",
+    "Incorrect as Rs 200 crore is not mentioned in the headline.",
+    "Incorrect as Rs 100 crore is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a7ac7c295ee",
+   "date": "2027-01-01",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "In which city was the 'Safai Mitra Suraksha Evam Samman Program' held, where Union Minister Dr. Virendra Kumar emphasized safai mitras' safety and dignity?",
+   "options": [
+    "Ludhiana, Punjab",
+    "Amritsar, Punjab",
+    "Jaipur, Rajasthan",
+    "Bhopal, Madhya Pradesh"
+   ],
+   "answer": 0,
+   "explain": "Union Minister Dr. Virendra Kumar attended the 'Safai Mitra Suraksha Evam Samman Program' organized in Ludhiana, Punjab. The event focused on the safety, dignity, and empowerment of safai mitras.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358338",
+   "verified": false,
+   "why": [
+    "Correct as Ludhiana, Punjab is the exact venue stated in the headline.",
+    "Incorrect as Amritsar is not mentioned.",
+    "Incorrect as Jaipur is not mentioned.",
+    "Incorrect as Bhopal is not mentioned."
+   ]
+  },
+  {
+   "id": "a8876b61cd2",
+   "date": "2027-01-01",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "What figure did India's coal dispatch reach in December 2026 after registering a growth of 16.46 percent?",
+   "options": [
+    "104.95 million tonnes",
+    "116.46 million tonnes",
+    "98.50 million tonnes",
+    "120.10 million tonnes"
+   ],
+   "answer": 0,
+   "explain": "Coal dispatch in December 2026 registered a remarkable growth of 16.46 percent. The total dispatch reached 104.95 million tonnes.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306",
+   "verified": false,
+   "why": [
+    "Correct as 104.95 million tonnes is the exact figure provided in the headline.",
+    "Incorrect as 116.46 represents the percentage growth figure confused as tonnage.",
+    "Incorrect as 98.50 million tonnes is not mentioned.",
+    "Incorrect as 120.10 million tonnes is not mentioned."
+   ]
+  },
+  {
+   "id": "a5845b3d048",
+   "date": "2027-01-01",
+   "subject": "National",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKSSB",
+    "JKPSC"
+   ],
+   "q": "The President of India attended various programs on the occasion of New Year in Rairangpur. In which state is Rairangpur located?",
+   "options": [
+    "Odisha",
+    "Jharkhand",
+    "West Bengal",
+    "Chhattisgarh"
+   ],
+   "answer": 0,
+   "explain": "The President of India attended various events on New Year's Day in Rairangpur. Rairangpur is located in Odisha as specified in the news headline.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387",
+   "verified": false,
+   "why": [
+    "Correct as Rairangpur, Odisha is explicitly mentioned in the headline.",
+    "Incorrect as Jharkhand is not mentioned in the headline.",
+    "Incorrect as West Bengal is not mentioned in the headline.",
+    "Incorrect as Chhattisgarh is not mentioned in the headline."
+   ]
+  },
+  {
+   "id": "a2a6975dbd7",
+   "date": "2027-01-01",
+   "subject": "Economy & Banking",
+   "exams": [
+    "SSC",
+    "Banking",
+    "Railways"
+   ],
+   "q": "Proposed amendments in which type of insurance seek to reward responsible driving and strengthen road safety?",
+   "options": [
+    "Third-party motor insurance",
+    "Comprehensive life insurance",
+    "Health insurance",
+    "Personal accident insurance"
+   ],
+   "answer": 0,
+   "explain": "Amendments have been proposed in third-party motor insurance. These changes aim to reward responsible driving and enhance road safety.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358341",
+   "verified": false,
+   "why": [
+    "Correct as third-party motor insurance is explicitly stated in the headline.",
+    "Incorrect as comprehensive life insurance is not mentioned.",
+    "Incorrect as health insurance is not mentioned.",
+    "Incorrect as personal accident insurance is not mentioned."
+   ]
+  },
+  {
+   "id": "a45eb7d1675",
+   "date": "2027-01-01",
+   "subject": "Schemes & Policies",
+   "exams": [
+    "SSC",
+    "Railways",
+    "JKPSC"
+   ],
+   "q": "How many Scheduled Caste (SC) youth in Kerala enrolled in skill development training programs through NSFDC over the last five financial years?",
+   "options": [
+    "428",
+    "500",
+    "350",
+    "482"
+   ],
+   "answer": 0,
+   "explain": "Over the last five financial years, 428 Scheduled Caste youth in Kerala were enrolled in skill development training programs. This was achieved through the NSFDC.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358334",
+   "verified": false,
+   "why": [
+    "Correct as 428 is the exact number specified in the headline.",
+    "Incorrect as 500 is not mentioned.",
+    "Incorrect as 350 is not mentioned.",
+    "Incorrect as 482 is a transposition of digits and not in the headline."
+   ]
+  },
+  {
+   "id": "a3e302ac0d0",
+   "date": "2027-01-01",
+   "subject": "Polity & Governance",
+   "exams": [
+    "SSC",
+    "JKPSC",
+    "Universities & Entrances"
+   ],
+   "q": "Who wrote letters to the Lok Sabha Speaker and Assembly Speakers of States/UTs regarding the nomination of associate members?",
+   "options": [
+    "Chairperson Justice Satish Chandra Sharma (Retd)",
+    "Justice D.Y. Chandrachud",
+    "Justice Sanjiv Khanna",
+    "Justice B.R. Gavai"
+   ],
+   "answer": 0,
+   "explain": "Chairperson Justice Satish Chandra Sharma (Retd) wrote letters to the Lok Sabha Speaker as well as Assembly Speakers of States and UTs. The letter pertained to the nomination of associate members.",
+   "source": "PIB",
+   "sourceUrl": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315",
+   "verified": false,
+   "why": [
+    "Correct as Chairperson Justice Satish Chandra Sharma (Retd) is directly named in the headline.",
+    "Incorrect as Justice D.Y. Chandrachud is not mentioned.",
+    "Incorrect as Justice Sanjiv Khanna is not mentioned.",
+    "Incorrect as Justice B.R. Gavai is not mentioned."
+   ]
   },
   {
    "id": "d84c57ed55b",
@@ -34957,7 +35920,7 @@ window.CA_DATA = {
   }
  ],
  "news": [],
- "drafted_on": "2027-01-01",
- "subjects_on": "2027-01-01",
- "subjects_n": 32
+ "drafted_on": "2027-01-02",
+ "subjects_on": "2027-01-02",
+ "subjects_n": 21
 };
