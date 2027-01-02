@@ -14,7 +14,7 @@ Nothing is stored in this public repo except a list of hashes of notices already
 Environment: GEMINI_API_KEY and/or GROQ_API_KEY (already set for the other bots), DRAFTS_URL, DRAFTS_TOKEN.
 Without DRAFTS_URL it runs as a dry run: prints the drafts and changes nothing.
 """
-import csv, hashlib, io, json, os, re, ssl, subprocess, sys, tempfile, time, urllib.request
+import csv, hashlib, io, json, os, re, ssl, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 
@@ -42,6 +42,7 @@ TYPES = ["New advertisement", "Last date extended", "Corrigendum", "Exam date", 
 def fetch_bytes(url, limit=15_000_000):
     ctx = ssl.create_default_context()
     ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE   # many government sites have broken certificates
+    url = urllib.parse.quote(url, safe=":/?&=%#+;,@!$'()*~[]")   # notice links often contain spaces
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=40, context=ctx) as r:
         return r.read(limit), (r.headers.get("Content-Type") or "")
@@ -151,19 +152,44 @@ def load_jobs_index():
         rows = list(csv.reader(io.StringIO(raw.decode("utf-8", "replace"))))
     except Exception as e:
         print("[info] could not read the Jobs tab for duplicate check:", str(e)[:80]); return set(), set()
-    advt, titles = set(), set()
-    for r in rows[1:]:
-        if len(r) > 12 and r[12].strip(): advt.add(re.sub(r"[^a-z0-9]", "", r[12].lower()))
+    advt, titles = {}, set()
+    for i, r in enumerate(rows[1:], 2):
+        if len(r) > 12 and r[12].strip():
+            advt[re.sub(r"[^a-z0-9]", "", r[12].lower())] = (i, (r[0] if r else "")[:50], (r[5] if len(r) > 5 else "").strip()[:10])
         if r and r[0].strip(): titles.add(re.sub(r"[^a-z0-9]", "", r[0].lower())[:60])
     return advt, titles
+
+
+def advt_key(text):
+    """'Advt No. 11 of 2026 (Item 265)' -> '11of2026', so 1 of 2026 never matches 11 of 2026."""
+    m = re.search(r"(\d{1,3})\s*(?:/|of)\s*(20\d\d)", text or "", re.I)
+    return f"{int(m.group(1))}of{m.group(2)}" if m else None
 
 
 def already_listed(d, idx):
     advt, titles = idx
     a = re.sub(r"[^a-z0-9]", "", (d.get("advt_no") or "").lower())
-    if len(a) >= 6 and any(a in x or x in a for x in advt if len(x) >= 6): return True
+    ak = advt_key(d.get("advt_no"))
+    if len(a) >= 6 and any(((ak == advt_key(x)) if (ak and advt_key(x)) else (a in x or x in a)) for x in advt if len(x) >= 6): return True
     t = re.sub(r"[^a-z0-9]", "", (d.get("title") or "").lower())[:60]
     return len(t) >= 20 and t in titles
+
+
+def link_to_listed(d, idx):
+    """If this notice is about an advertisement already in Jobs, say which row and whether the last date differs."""
+    advt = idx[0]
+    a = re.sub(r"[^a-z0-9]", "", (d.get("advt_no") or "").lower())
+    if len(a) < 6: return None
+    ak = advt_key(d.get("advt_no"))
+    for x, (row, title, last) in advt.items():
+        xk = advt_key(x)
+        hit = (ak == xk) if (ak and xk) else (a in x or x in a)
+        if len(x) >= 6 and hit:
+            msg = f"Matches Jobs row {row} ({title})"
+            if d.get("last_date") and last and d["last_date"] != last:
+                msg += f": notice says last date {d['last_date']}, sheet says {last}. CHECK AND UPDATE"
+            return msg
+    return None
 
 
 # ---------- sending ----------
@@ -177,11 +203,27 @@ def post(url, payload):
 def lid(u): return hashlib.md5(u.encode()).hexdigest()[:14]
 
 
+def load_relay(url, token):
+    """New notice links found by the Apps Script relay (Google's servers can open sites that block GitHub). Same shape as notices.json."""
+    try:
+        q = url + ("&" if "?" in url else "?") + "kind=relay&days=%d&token=%s" % (LOOKBACK_DAYS, urllib.parse.quote(token))
+        with urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": UA["User-Agent"]}), timeout=60) as r:
+            res = json.loads(r.read().decode("utf-8", "replace") or "{}")
+        return res.get("rows", []) if res.get("ok") else []
+    except Exception as e:
+        print("[info] relay not available:", str(e)[:90]); return []
+
+
 def main():
     today = datetime.now(IST).date().isoformat()
     url, token = os.environ.get("DRAFTS_URL"), os.environ.get("DRAFTS_TOKEN")
     dry = not (url and token)
     notices = json.load(open(NOTICES, encoding="utf-8")) if os.path.exists(NOTICES) else []
+    if not dry:
+        have = {n.get("h") for n in notices}
+        extra = [r for r in load_relay(url, token) if r.get("h") and r["h"] not in have]
+        print(f"relay links added: {len(extra)}")
+        notices = notices + extra
     st = json.load(open(STATE)) if os.path.exists(STATE) else {"done": [], "tries": {}}
     done, tries = set(st.get("done", [])), st.get("tries", {})
     cutoff = (datetime.now(IST).date() - timedelta(days=LOOKBACK_DAYS)).isoformat()
@@ -213,6 +255,8 @@ def main():
                 d = parse_json(ask_ai(PROMPT.format(today=today, site=n.get("n", ""), title=t, types=", ".join(TYPES), text=text)))
                 flags, conf = check(d, today)
                 if already_listed(d, idx): flags.append("Already in the Jobs tab"); stats["duplicates"] += 1
+                lk = link_to_listed(d, idx)
+                if lk: flags.insert(0, lk)
             stats["read"] += 1
             row = {k: d.get(k) for k in ("type", "title", "organization", "post", "vacancies", "qualification", "last_date", "opens_on", "fee",
                                          "age_limit", "pay", "advt_no", "exam_date", "notice_date", "summary")}
